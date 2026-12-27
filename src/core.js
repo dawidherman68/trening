@@ -1,7 +1,7 @@
 const KEY='trening.v1',WOLNE='wolne',DN=['ND','PN','WT','ŚR','CZW','PT','SOB'];
 const STANY=['Dobry dzień','Średni dzień','Zły dzień','Brak sił','Mało czasu','Boli palec','Boli łokieć lub bark','Chory','Deload','Po przerwie'];
 const PLANOWO='Według planu';
-let S={plan:null,days:{},backup:0,timers:[],goals:{},baldy:[],lzej:{}};
+let S={plan:null,days:{},backup:0,timers:[],goals:{},baldy:[],lzej:{},cele:{}};
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
 let saveBad=false;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));saveBad=false;return true}catch(e){if(!saveBad)toast('Uwaga: zapis nie działa. Zrób kopię.');saveBad=true;return false}}

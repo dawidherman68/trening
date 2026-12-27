@@ -3352,7 +3352,8 @@
     "teraz": "2 s",
     "t8": "3–4 s",
     "t17": "3 razy po 5 s",
-    "test": "Test: waga i rozkrok"
+    "test": "Test: waga i rozkrok",
+    "p": "k"
    },
    {
     "id": "szmata",
@@ -3360,7 +3361,8 @@
     "teraz": "robisz, ale ciężko",
     "t8": "płynnie z małą pomocą",
     "t17": "2–4 powtórzenia na rękę",
-    "test": "Test: szmata"
+    "test": "Test: szmata",
+    "p": "k"
    },
    {
     "id": "blok",
@@ -3368,7 +3370,8 @@
     "teraz": "zmierz w teście",
     "t8": "kilka sekund więcej",
     "t17": "pewny blok na projekcie",
-    "test": "Test: przyblok"
+    "test": "Test: przyblok",
+    "p": "k"
    },
    {
     "id": "rozkrok",
@@ -3376,7 +3379,8 @@
     "teraz": "zmierz w teście",
     "t8": "więcej cm niż w teście",
     "t17": "stopa wyżej, biodra bliżej ściany",
-    "test": "Test: waga i rozkrok"
+    "test": "Test: waga i rozkrok",
+    "p": "k"
    },
    {
     "id": "mistress",
@@ -3384,7 +3388,8 @@
     "teraz": "nie ruszone",
     "t8": "próby w T4 i T8",
     "t17": "top",
-    "test": ""
+    "test": "",
+    "p": "k"
    }
   ],
   "duze": [
@@ -3393,35 +3398,40 @@
     "n": "Disturbia extension",
     "w": "8A+/8B",
     "kiedy": "T11–T13",
-    "o": "25 ruchów, sprawdzian przed Ali Babą"
+    "o": "25 ruchów, sprawdzian przed Ali Babą",
+    "p": "p"
    },
    {
     "id": "dist",
     "n": "Disturbia",
     "w": "8B",
     "kiedy": "T11–T13",
-    "o": "Krótsza i mocniejsza, przyblok na małych krawądkach"
+    "o": "Krótsza i mocniejsza, przyblok na małych krawądkach",
+    "p": "p"
    },
    {
     "id": "ali",
     "n": "Ali Baba",
     "w": "8B+",
     "kiedy": "T15–T17 albo jesień",
-    "o": "Ponad 40 ruchów, stromo, dużo haczenia. Sprawdź dostęp i wilgoć do końca lutego"
+    "o": "Ponad 40 ruchów, stromo, dużo haczenia. Sprawdź dostęp i wilgoć do końca lutego",
+    "p": "g"
    },
    {
     "id": "fenix",
     "n": "Fénixovy slzy",
     "w": "8a+",
     "kiedy": "wiosna",
-    "o": "Sklapsko, plan B gdy jaskinia mokra albo zamknięta"
+    "o": "Sklapsko, plan B gdy jaskinia mokra albo zamknięta",
+    "p": "p"
    },
    {
     "id": "iluzja",
     "n": "Iluzja",
     "w": "8a",
     "kiedy": "kiedy się trafi",
-    "o": "Szybki cel na dobry humor"
+    "o": "Szybki cel na dobry humor",
+    "p": "p"
    }
   ]
  },

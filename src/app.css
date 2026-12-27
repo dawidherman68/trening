@@ -141,3 +141,5 @@ main{position:relative}.tlo{position:absolute;z-index:-1;top:0;left:0;right:0;he
 .odst{height:calc(170px + var(--st))}
 .zf .hero{height:calc(400px + var(--st))}.zf .hero:after{display:none}.zf .hero.sm{height:auto!important;min-height:92px;padding:0 18px;margin-top:16px!important;overflow:visible}.zf .hero.sm .in{position:static}.zf .hero.sm>svg.plama{top:0}
 .zf .tabs{margin-top:0;background:rgba(31,31,29,.9)}.zf .odst+div{padding-top:0!important}.zf main h1{text-shadow:0 1px 6px #000}.zf .hero h1{text-shadow:none}
+.ed{width:46px;min-height:46px;padding:0;background:none;color:var(--dim);flex:none}
+.item h3,.item p,.hero h1,dl.k dd{overflow-wrap:anywhere}
