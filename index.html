@@ -167,7 +167,7 @@ const subM=i=>{const r=mut(i);r.dane=r.dane||{};return r.dane[session(i)]=r.dane
 function view(i){const w=week(i),x=sub(i);return{w,ses:session(i),stan:rec(i).stan||'Dobry dzień',ex:calc(session(i),w?w.krok:1,rec(i).stan||'Dobry dzień',x.subs)}}
 const isLight=s=>s===WOLNE||s==='Mobility'||s.startsWith('Lekko:');
 function warnings(i){const out=[],s=session(i);
-  if(s.startsWith('Palce + waga')&&!isLight(session(add(i,-1))))out.push('Palce + waga + szmata mają być po dniu wolnym, a dzień wcześniej masz sesję.');
+  if(s.startsWith('Palce')&&!isLight(session(add(i,-1))))out.push('Sesja palców ma być po dniu wolnym, a dzień wcześniej masz sesję.');
   let a=i,b=i;if(!isLight(s)){while(!isLight(session(add(a,-1))))a=add(a,-1);while(!isLight(session(add(b,1))))b=add(b,1);if(a<add(b,-1))out.push('Masz więcej niż 2 dni treningu z rzędu. Plan mówi: maks. 2.')}
   return out}
 const doneDays=()=>Object.keys(S.days).filter(i=>S.days[i].koniec).sort();
@@ -264,31 +264,33 @@ function vAsk(){return`<h1>Co zmienić w planie?</h1><p>Opisz to po ludzku. Appk
 function askText(){const t=today(),d=doneDays().filter(i=>i>=add(t,-13)),nx=[];for(let k=0;k<14;k++){const i=add(t,k);nx.push(`${dayName(i)} ${dm(i)}: ${session(i)}${rec(i).zmiana?' (zmienione w appce)':''}`)}
   return[`Zmień mój plan w appce treningowej (repo dawidherman68/trening, plik moj-plan.json).`,ask.t.length?'Temat: '+ask.t.join(', '):'',ask.txt.trim()?'Prośba: '+ask.txt.trim():'','Najpierw powiedz krótko, co zmienisz i czy to ma sens. Po moim OK wrzuć do repo.','','NAJBLIŻSZE 14 DNI',...nx,'','OSTATNIE TRENINGI',d.length?d.map(summary).join('\n\n'):'brak wpisów'].filter((x,i)=>x!==''||i>3).join('\n')}
 /* ---- timer na chwyto ---- */
-const PRE=[{n:'Zrywanie listwy',w:5,r:5,p:5,s:3,b:240,h:1,z:'MATI'},{n:'Zwisy 7/53',w:7,r:53,p:3,s:3,b:300,h:0,z:'MATI, HÖRST'},{n:'Max hangs 10 s',w:10,r:0,p:1,s:3,b:180,h:0,z:'LÓPEZ'},{n:'Repeaters 7:3',w:7,r:3,p:5,s:6,b:180,h:0,z:'LATTICE'},{n:'Lekkie ciągnięcia',w:5,r:1,p:5,s:3,b:60,h:0,z:'HOOPER, przerwa między seriami moja ⚠'}];
+const PRE=[{n:'Zrywanie listwy',w:5,r:5,p:5,s:3,b:240,h:1,z:'MATI'},{n:'Zwisy 7/53',w:7,r:53,p:3,s:3,b:300,h:0,z:'MATI, HÖRST'},{n:'Max hangs 10 s',w:10,r:0,p:1,s:3,b:180,h:0,z:'LÓPEZ'},{n:'Repeaters 7:3',w:7,r:3,p:5,s:6,b:180,h:0,z:'LATTICE'},{n:'Lekkie ciągnięcia',w:5,r:1,p:5,s:3,b:60,h:0,z:'HOOPER, przerwa między seriami moja ⚠'},{n:'Palce z pinem',w:3,r:5,p:5,s:3,b:180,h:2,z:'HÖRST, 5 s na zmianę ręki moje ⚠'}];
 const POLA=[['w','Zwis',1,1,600,'t'],['r','Luz między zwisami',1,0,600,'t'],['p','Zwisy w serii',1,1,30,''],['s','Serie',1,1,20,''],['b','Przerwa między seriami',15,0,1200,'t']];
 const ile=(n,a,b,c)=>n+' '+(n===1?a:n%10>1&&n%10<5&&(n%100<10||n%100>20)?b:c);
 const mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
 const fmt=s=>s<60?s+' s':mmss(s);
 const tdesc=c=>`${c.p} × ${fmt(c.w)}${c.r?' / '+fmt(c.r):''}`;
-const SUBT={'Zwisy jednorącz 7/53':1,'Max hangs 10 s':2,'Repeaters 7:3':3,'Lekkie ciągnięcia':4};
+const SUBT={'Zwisy jednorącz 7/53':1,'Max hangs 10 s':2,'Repeaters 7:3':3,'Lekkie ciągnięcia':4,'Zrywanie listwy':0};
 function exTimer(e){if(e.skip)return null;const s=prog(e).n;
-  if(e.sub in SUBT)return{...PRE[SUBT[e.sub]],s,h:e.sub.includes('jednorącz')?1:0};
+  if(e.sub in SUBT)return{...PRE[SUBT[e.sub]],s,h:e.sub.includes('jednorącz')||e.sub==='Zrywanie listwy'?1:0};
   if(e.sub)return null;
   if(e.name==='Zrywanie listwy')return{...PRE[0],s};
+  if(e.name==='Palce z pinem'){const m=e.dose.match(/× (\d+)/);return{...PRE[5],s,p:m?+m[1]:5}}
   if(e.name==='Interwały 10:10'||e.name==='Symulacja 4 części'){const m=e.dose.match(/× (\d+)/);return{n:e.name,w:60,r:0,p:m?+m[1]:10,s,b:600,h:0,emom:1}}
   return null}
 const HANDS=30;
 function phases(c){const f=[{k:'prep',l:'Przygotuj się',s:10}];
-  for(let s=1;s<=c.s;s++){const H=c.h?['Lewa','Prawa']:[''];
+  for(let s=1;s<=c.s;s++){if(c.h===2)for(let p=1;p<=c.p;p++)['Lewa','Prawa'].forEach((h,i)=>{f.push({k:'work',l:h,s:c.w,ser:s,rep:p});if(c.r&&!(p===c.p&&i))f.push({k:'rest',l:'Zmiana ręki',s:c.r,ser:s,rep:p})});
+    else{const H=c.h?['Lewa','Prawa']:[''];
     H.forEach((h,hi)=>{for(let p=1;p<=c.p;p++){f.push({k:'work',l:c.emom?'Wstawka '+p:h||'Wisisz',s:c.w,ser:s,rep:p});if(c.r&&p<c.p)f.push({k:'rest',l:'Luz',s:c.r,ser:s,rep:p})}
-      if(hi<H.length-1)f.push({k:'rest',l:'Zmiana ręki',s:HANDS,ser:s})});
+      if(hi<H.length-1)f.push({k:'rest',l:'Zmiana ręki',s:HANDS,ser:s})})}
     f[f.length-1].end=s;if(s<c.s&&c.b)f.push({k:'long',l:'Przerwa',s:c.b,ser:s})}
   return f}
 const total=c=>phases(c).reduce((a,f)=>a+f.s,0);
 function vTimer(){const lf=lastFinger(add(today(),1)),hurt=rec(today()).stan==='Boli palec';
   const w=hurt||lf?`<div class="warn">${hurt?'Dziś masz włączone Boli palec. Zero listwy.':`Ostatnio palec ${lf[1]}/10. Boli przy chwycie? Dziś bez listwy.`}</div>`:'';
   if(cfg){return`<h1>${esc(cfg.n)}</h1>${cfg.z?`<p class="dim">Źródło: ${esc(cfg.z)}</p>`:''}${w}${POLA.map(([k,l,st,a,b,t])=>`<div class="step"><span class="l">${l}</span><button data-a="st" data-k="${k}" data-v="${-st}" aria-label="${l}, mniej">−</button><output>${t?fmt(cfg[k]):cfg[k]}</output><button data-a="st" data-k="${k}" data-v="${st}" aria-label="${l}, więcej">+</button></div>`).join('')}
-<label class="sw"><input type="checkbox" data-c="hand" ${cfg.h?'checked':''}>Każda ręka osobno, ${HANDS} s na zmianę</label><p class="dim">Całość ok. ${Math.ceil(total(cfg)/60)} min</p>
+<label for="hand">Ręce</label><select id="hand" data-c="hand">${['Obie naraz','Najpierw lewa, potem prawa, '+HANDS+' s na zmianę','Na zmianę po każdym powtórzeniu'].map((o,i)=>`<option value="${i}" ${(cfg.h||0)===i?'selected':''}>${o}</option>`).join('')}</select><p class="dim">Całość ok. ${Math.ceil(total(cfg)/60)} min</p>
 <button class="main" data-a="tgo">Start</button><h2>Zapisz jako swój</h2><label for="tn">Nazwa</label><input id="tn" maxlength="40" autocomplete="off" value="${cfg.own?esc(cfg.n):''}"><div class="row"><button data-a="tback">Wróć</button><button data-a="tsave">Zapisz timer</button></div>${cfg.own?'<button class="quiet" data-a="tdel">Usuń ten timer</button>':''}`}
   const L=(a,own)=>a.map((c,i)=>`<button class="pre" data-a="tcfg" data-v="${i}" data-own="${own}"><span>${esc(c.n)}<small>${tdesc(c)}, ${ile(c.s,'seria','serie','serii')}, przerwa ${fmt(c.b)}</small></span></button>`).join('');
   return`<h1>Timer na chwyto</h1><p>Wybierz, ustaw przerwy i wisisz. Najpierw rozgrzewka.</p>${w}${S.timers.length?'<h2>Twoje</h2>'+L(S.timers,1)+'<h2>Gotowe</h2>':''}${L(PRE,0)}<div style="margin-top:18px"><button class="main" data-a="tnew">Ustaw własny</button></div>`}
@@ -312,7 +314,7 @@ function tick(){const now=Date.now();
 function drawRun(now){const p=R.f[R.i],left=Math.max(0,Math.ceil((R.end-now)/1000)),nx=R.f[R.i+1],c=R.c;
   if(left<=3&&left>0&&left<R.last&&p.s>3){if(R.last<99)beep(880,.09);}R.last=left;
   const el=$('#run');el.style.setProperty('--rc',{prep:'#ffc165',work:'#3fd68a',rest:'#8cc6ff',long:'#c9dedb'}[p.k]);
-  $('#rs').textContent=p.ser?`Seria ${p.ser} z ${c.s}`:c.n;$('#ra').textContent=p.rep&&c.p>1?`${c.emom?'Wstawka':'Zwis'} ${p.rep} z ${c.p}`:'';
+  $('#rs').textContent=p.ser?`Seria ${p.ser} z ${c.s}`:c.n;$('#ra').textContent=p.rep&&c.p>1?`${c.emom?'Wstawka':c.h===2?'Powtórzenie':'Zwis'} ${p.rep} z ${c.p}`:'';
   $('#rl').textContent=p.l;$('#rt').textContent=left>=60?mmss(left):left;$('#rt').className=left>=60?'min':'';$('#rn').textContent=nx?`Potem: ${nx.l.toLowerCase()}, ${fmt(nx.s)}`:'To już ostatnie';
   $('#rb').style.width=100*(1-(R.end-now)/1000/p.s)+'%'}
 setInterval(()=>{tick();if(shown!==today()){if(cur===shown&&!form&&!R&&!ask){cur=today();act=null}shown=today();if(!R&&!ask&&!form&&!cfg)render(true)}},200);
@@ -380,7 +382,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&
 document.addEventListener('input',e=>{const c=e.target.dataset.c;if(c==='val'){const x=subM(cur);x.vals=x.vals||{};x.vals[e.target.dataset.n]=e.target.value;save()}if(c==='note')form.notatka=e.target.value;if(c==='ask')ask.txt=e.target.value});
 document.addEventListener('change',e=>{const c=e.target.dataset.c,v=e.target.value;
   if(c==='stan'){mut(cur).stan=v;act=null;save();render(true)}
-  if(c==='hand'){cfg.h=e.target.checked?1:0;const n=$('#tn').value;render(true);$('#tn').value=n}
+  if(c==='hand'){cfg.h=+v;const n=$('#tn').value;render(true);$('#tn').value=n}
   if(c==='ses'){setDay(cur,v);act=null;save();render()}
   if(c==='sub'){const x=subM(cur),n=+e.target.dataset.n;x.subs=x.subs||{};if(v)x.subs[n]=v;else delete x.subs[n];if(x.sets)delete x.sets[n];if(x.extra)delete x.extra[n];if(x.vals)delete x.vals[n];act=n;save();render(true)}});
 document.addEventListener('toggle',e=>{const i=e.target.dataset&&e.target.dataset.id;if(i)e.target.open?open.add(i):open.delete(i)},true);

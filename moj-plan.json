@@ -25,14 +25,14 @@
    "nazwa": "T1",
    "blok": "SIŁA",
    "krok": 1,
-   "cel": "Ustal kg z zapasem."
+   "cel": "Lekki start palców. Ustal kg z zapasem."
   },
   {
    "start": "2027-01-11",
    "nazwa": "T2",
    "blok": "SIŁA",
    "krok": 2,
-   "cel": "Mały krok: +kg albo +1 powtórzenie."
+   "cel": "Palec czysty? Mały krok w kg. Nie? Zostajesz na lekko."
   },
   {
    "start": "2027-01-18",
@@ -156,33 +156,33 @@
   "2027-01-02": "TEST żelazo",
   "2027-01-03": "wolne",
   "2027-01-04": "wolne",
-  "2027-01-05": "Kilter limit",
+  "2027-01-05": "Kilter + siłka A",
   "2027-01-06": "wolne",
-  "2027-01-07": "Interwały 10:10",
+  "2027-01-07": "Interwały + siłka B",
   "2027-01-08": "wolne",
-  "2027-01-09": "Palce + waga + szmata",
-  "2027-01-10": "Statyka + pośladki",
+  "2027-01-09": "Palce z pinem + siłka",
+  "2027-01-10": "Lekko: biodra (opcja)",
   "2027-01-11": "wolne",
-  "2027-01-12": "Kilter limit",
+  "2027-01-12": "Kilter + siłka A",
   "2027-01-13": "wolne",
-  "2027-01-14": "Interwały 10:10",
+  "2027-01-14": "Interwały + siłka B",
   "2027-01-15": "wolne",
-  "2027-01-16": "Palce + waga + szmata",
-  "2027-01-17": "Statyka + pośladki",
+  "2027-01-16": "Palce z pinem + siłka",
+  "2027-01-17": "Lekko: biodra (opcja)",
   "2027-01-18": "wolne",
-  "2027-01-19": "Kilter limit",
+  "2027-01-19": "Kilter + siłka A",
   "2027-01-20": "wolne",
-  "2027-01-21": "Interwały 10:10",
+  "2027-01-21": "Interwały + siłka B",
   "2027-01-22": "wolne",
-  "2027-01-23": "Palce + waga + szmata",
-  "2027-01-24": "Statyka + pośladki",
+  "2027-01-23": "Palce z pinem + siłka",
+  "2027-01-24": "Lekko: biodra (opcja)",
   "2027-01-25": "wolne",
-  "2027-01-26": "Kilter limit",
+  "2027-01-26": "Kilter + siłka A",
   "2027-01-27": "wolne",
-  "2027-01-28": "Interwały 10:10",
+  "2027-01-28": "Interwały + siłka B",
   "2027-01-29": "wolne",
-  "2027-01-30": "Palce + waga + szmata",
-  "2027-01-31": "Statyka + pośladki",
+  "2027-01-30": "Palce z pinem + siłka",
+  "2027-01-31": "Lekko: biodra (opcja)",
   "2027-02-01": "wolne",
   "2027-02-02": "Kilter limit",
   "2027-02-03": "wolne",
@@ -1066,6 +1066,126 @@
     "10#min",
     "10#min"
    ]
+  ],
+  "Kilter + siłka A": [
+   [
+    "Rozgrzewka",
+    "25#min",
+    "25#min",
+    "25#min",
+    "25#min"
+   ],
+   [
+    "Limit: 2 trudne baldy",
+    "45#min",
+    "45#min",
+    "45#min",
+    "30#min"
+   ],
+   [
+    "Pełna waga",
+    "3#× 2 po 2 s",
+    "3#× 3 po 2 s",
+    "3#× 4 po 2 s",
+    "2#× 2 po 2 s"
+   ],
+   [
+    "Wyciskanie leżąc",
+    "3#× 3–5 szybko",
+    "3#× 3–5 szybko",
+    "3#× 3–5 szybko",
+    "1#× 3–5 szybko"
+   ]
+  ],
+  "Interwały + siłka B": [
+   [
+    "Rozgrzewka",
+    "20#min",
+    "20#min",
+    "20#min",
+    "20#min"
+   ],
+   [
+    "Interwały 10:10",
+    "2#× 10 baldów",
+    "2#× 10 baldów",
+    "2#× 10 baldów",
+    "1#× 10 baldów"
+   ],
+   [
+    "Martwy ciąg",
+    "3#× 5",
+    "3#× 5",
+    "3#× 4",
+    "1#× 3"
+   ],
+   [
+    "Wyciskanie żołnierskie",
+    "3#× 5",
+    "3#× 5",
+    "3#× 4",
+    "1#× 3"
+   ],
+   [
+    "ACT: barki i prostowniki",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
+  ],
+  "Palce z pinem + siłka": [
+   [
+    "Rozgrzewka na siłce",
+    "15#min",
+    "15#min",
+    "15#min",
+    "15#min"
+   ],
+   [
+    "Palce z pinem",
+    "3#× 8 na rękę, lekko",
+    "3#× 5 na rękę",
+    "3#× 5 na rękę",
+    "2#× 5 na rękę"
+   ],
+   [
+    "Szmata płynnie",
+    "4#× 1 na rękę",
+    "4#× 1 na rękę",
+    "5#× 1 na rękę",
+    "2#× 1 na rękę"
+   ],
+   [
+    "Podciąganie z ciężarem",
+    "3#× 3",
+    "3#× 3",
+    "4#× 3",
+    "2#× 3"
+   ],
+   [
+    "Hip thrust jednonóż",
+    "3#× 8 na nogę",
+    "3#× 8 na nogę",
+    "3#× 8 na nogę",
+    "2#× 8 na nogę"
+   ],
+   [
+    "ACT: barki i prostowniki",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
+  ],
+  "Lekko: biodra (opcja)": [
+   [
+    "Biodra rozkrok",
+    "20#min",
+    "20#min",
+    "20#min",
+    "10#min"
+   ]
   ]
  },
  "cwiczenia": {
@@ -1523,6 +1643,58 @@
    "Boli łokieć lub bark": "X",
    "Chory": "X",
    "odniesienie": "12.2026: waga 2 s"
+  },
+  "Palce z pinem": {
+   "grupa": "Palce",
+   "stale": "N",
+   "przerwa": "3–5 min",
+   "jak": "Przenośna krawądka 20 mm, pin i talerze. Prosta ręka, aktywny bark, podnosisz nogami kilka cm i trzymasz ok. 3 s. Ręce na zmianę. T1: ok. 50% szacowanego maksa, ma być łatwo. Od T2 cięższe tylko, gdy palec jest czysty w trakcie i następnego dnia, wtedy zostaw 1 powtórzenie zapasu. Czujesz palec? Zostajesz na lekko albo odpuszczasz.",
+   "zrodlo": "HÖRST (3 × 5, ok. 3 s), HOOPER (start od 50%), warunek palca ⚠",
+   "Brak sił": "X",
+   "Mało czasu": "CALE",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "odniesienie": ""
+  },
+  "Limit: 2 trudne baldy": {
+   "grupa": "Limit",
+   "stale": "N",
+   "przerwa": "3–5 min",
+   "jak": "Dwa trudne baldy w różnym stylu albo jeden, jeśli to projekt. Ok. 20 min i 4–6 dobrych prób na bald. Wybieraj takie z haczeniem. Dwie słabsze próby z rzędu = koniec. Palec czuły = zero krawądek.",
+   "zrodlo": "MOJA GEAR (próby i czas), dwa baldy zamiast 3–4 bo jest siłka ⚠",
+   "Brak sił": "20–30 min łatwo albo dom",
+   "Mało czasu": "POL",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "30 min łatwo",
+   "odniesienie": ""
+  },
+  "Rozgrzewka na siłce": {
+   "grupa": "Rozgrzewka",
+   "stale": "T",
+   "przerwa": "",
+   "jak": "1. Skakanka albo pajacyki 3–5 min. 2. Guma na barki 10–12, krążenia ramion. 3. Tendon glides 10 na rękę, strzepywanie palców 30 razy. 4. Łatwe zwisy na drążku i podciągnięcia. 5. Krawądka z pinem: 2–3 serie, coraz ciężej, od bardzo lekko.",
+   "zrodlo": "HÖRST, HOOPER, łączny czas ⚠",
+   "Brak sił": "CALE",
+   "Mało czasu": "CALE",
+   "Boli palec": "Bez krawądki",
+   "Boli łokieć lub bark": "Bez drążka i krawądki",
+   "Chory": "CALE",
+   "odniesienie": ""
+  },
+  "ACT: barki i prostowniki": {
+   "grupa": "BHP",
+   "stale": "T",
+   "przerwa": "1 min",
+   "jak": "2 rundy. Prostowniki palców z gumą: otwierasz i rozstawiasz palce, 12–25. Sword pull: guma nisko z boku, ciągniesz po skosie w górę jak miecz, bark nisko, 12–20 na rękę. Wall slides: przedramiona po ścianie góra i dół, barki nisko, 12–20.",
+   "zrodlo": "ACT (Schöffl, Korb, Matros), str. 21, 24, 25. Skrót do 10 min ⚠",
+   "Brak sił": "1 runda, lekko",
+   "Mało czasu": "X",
+   "Boli palec": "Prostowniki tylko bez bólu",
+   "Boli łokieć lub bark": "Tylko bez bólu",
+   "Chory": "X",
+   "odniesienie": ""
   }
  },
  "zamienniki": [
@@ -2405,6 +2577,26 @@
    "zasada z TESTY",
    "T",
    "T"
+  ],
+  [
+   "Palce",
+   "Zrywanie listwy",
+   "nie masz pina",
+   "3 × 5 na rękę",
+   "Listwa ok. 20 mm przy ścianie, łokieć zablokowany. 5 s ciągniesz samymi palcami, 5 s luzu.",
+   "MATI",
+   "N",
+   "N"
+  ],
+  [
+   "BHP",
+   "Kettlebell do góry dnem",
+   "masz kettla",
+   "2 × 6–12 na rękę",
+   "Kula u góry, nadgarstek prosto, wyciskasz i trzymasz 5 s.",
+   "ACT, str. 27, serie ⚠",
+   "T",
+   "N"
   ]
  ],
  "zasady": {
