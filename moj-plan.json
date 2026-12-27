@@ -109,7 +109,7 @@
    "nazwa": "T13",
    "blok": "FORMA: strzał 1",
    "krok": 3,
-   "cel": "Celuj w krótsze 8B z CELE."
+   "cel": "Celuj w krótsze 8B z listy celów."
   },
   {
    "start": "2027-04-05",
@@ -1013,7 +1013,7 @@
    "grupa": "Rozgrzewka",
    "stale": "T",
    "przerwa": "",
-   "jak": "1. 100 pajacyków albo skakanka 5 min. 2. Krążenia ramion 10 w każdą stronę, guma na barki 10–12. 3. Strzepywanie palców 30 razy, tendon glides 10 na rękę. 4. 8–12 łatwych baldów (ok. 100 ruchów), coraz trudniej. 5. Przed mocną listwą: 3 serie 5 × 5 s, stopy na ziemi, coraz mocniej. Palce 3 na 5? Weź Lekkie ciągnięcia.",
+   "jak": "1. 100 pajacyków albo skakanka 5 min. 2. Krążenia ramion 10 w każdą stronę, guma na barki 10–12. 3. Strzepywanie palców 30 razy, tendon glides 10 na rękę. 4. 8–12 łatwych baldów (ok. 100 ruchów), coraz trudniej. 5. Przed mocną listwą: 3 serie 5 × 5 s, stopy na ziemi, coraz mocniej. Czujesz palec? Zamiast krawądki lekkie ciągnięcia.",
    "zrodlo": "HÖRST, HOOPER, SCHWEIZER (100 ruchów), łączny czas ⚠",
    "Brak sił": "CALE",
    "Mało czasu": "CALE",
@@ -1351,7 +1351,7 @@
    "grupa": "Skały",
    "stale": "N",
    "przerwa": "10 min",
-   "jak": "Najpierw patenty i trudne miejsca, potem łączysz części. Najdłuższy link wpisz w Cele.",
+   "jak": "Najpierw patenty i trudne miejsca, potem łączysz części. Najdłuższy link wpisz w Celach.",
    "zrodlo": "⚠",
    "Brak sił": "CALE",
    "Mało czasu": "CALE",
@@ -1377,7 +1377,7 @@
    "grupa": "Skały",
    "stale": "N",
    "przerwa": "do pełna",
-   "jak": "Coś łatwiejszego albo inny styl. Palce 3 na 5 lub gorzej = odpuszczasz i masz wolne.",
+   "jak": "Coś łatwiejszego albo inny styl. Czujesz palec = odpuszczasz i masz wolne.",
    "zrodlo": "⚠",
    "Brak sił": "X",
    "Mało czasu": "X",
@@ -1390,7 +1390,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Jednorącz, 20 mm, half crimp. Dokładasz kg, aż nie utrzymasz 7 s. Tylko przy palcach 4–5 na 5. Wynik wpisz niżej.",
+   "jak": "Jednorącz, 20 mm, half crimp. Dokładasz kg, aż nie utrzymasz 7 s. Tylko przy czystym palcu. Wynik wpisz niżej.",
    "zrodlo": "MATI, HÖRST",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1820,7 +1820,7 @@
   [
    "Symulacja",
    "Kilter 50° zamiast panelu",
-   "panel zajęty, palce 5 na 5",
+   "panel zajęty, a palec czysty",
    "jak w planie",
    "4 własne baldy zapisane w apce, duże chwyty.",
    "MATI",
@@ -1910,7 +1910,7 @@
   [
    "Palce",
    "Wskok na listwę",
-   "od T5 i palce 5 na 5",
+   "od T5 i palec jest czysty",
    "3 × 3–5",
    "Listwa 15–20 mm. Wskok i od razu zrywasz. Zwalniasz = koniec.",
    "MATI",
@@ -1920,7 +1920,7 @@
   [
    "Palce",
    "Lekkie ciągnięcia",
-   "palce 3 na 5",
+   "palce są zmęczone",
    "3 × 5 × 5 s",
    "Stopy na ziemi, 5 s średnio mocno, 1 s luzu. Zero bólu.",
    "HOOPER",
@@ -2160,7 +2160,7 @@
   [
    "Statyka",
    "Duże chwyty, wolno",
-   "palce 3 na 5",
+   "palce są zmęczone",
    "jak w planie",
    "Klamy i oble, blok 2–3 s, zero krawądek.",
    "⚠",
@@ -2180,7 +2180,7 @@
   [
    "Statyka",
    "Campus statycznie",
-   "palce 5 na 5",
+   "palec jest czysty",
    "3–4 serie",
    "Duże listwy, 1-2-3 z zatrzymaniem 2–3 s, bez przeskoków.",
    "PLAN ZIMA, serie ⚠",
@@ -2402,7 +2402,7 @@
    "Zamknięte: inny cel z CELE",
    "brak dostępu do jaskini",
    "2–4 próby",
-   "Bierzesz bald z listy B.",
+   "Bierzesz inny bald z listy celów.",
    "⚠",
    "N",
    "N"
@@ -2430,7 +2430,7 @@
   [
    "Test",
    "Przełóż test",
-   "palce poniżej 4 albo zmęczony",
+   "czujesz palec albo jesteś zmęczony",
    "nowy termin",
    "Testujesz tylko na świeżo. Dziś zamiast tego Biodra krótko.",
    "zasada z TESTY",
@@ -2540,7 +2540,7 @@
   [
    "Blok",
    "Campus statycznie",
-   "palce 5 na 5",
+   "palec jest czysty",
    "3–4 serie",
    "Duże listwy, 1-2-3 z zatrzymaniem 2–3 s, bez przeskoków.",
    "PLAN ZIMA, serie ⚠",
@@ -2696,5 +2696,261 @@
     "o": "Szybki cel na dobry humor"
    }
   ]
- }
+ },
+ "bloki": [
+  {
+   "k": "sila",
+   "n": "Siła",
+   "kiedy": "4.01 do 31.01, T1–T4",
+   "o": "Statyka na świeżo, waga, szmata i spokojne palce z pinem. T4 lżejszy."
+  },
+  {
+   "k": "moc",
+   "n": "Moc",
+   "kiedy": "1.02 do 28.02, T5–T8",
+   "o": "Szmata ze wskoku, cięższe serie i pierwsza symulacja Ali Baby. T8 lżejszy, na koniec retest."
+  },
+  {
+   "k": "symulacje",
+   "n": "Symulacje",
+   "kiedy": "1.03 do 14.03, T9–T10",
+   "o": "Wytrzymałość na długie baldy 2 razy w tygodniu, siła tylko podtrzymana."
+  },
+  {
+   "k": "taper",
+   "n": "Taper",
+   "kiedy": "15.03 do 21.03, T11",
+   "o": "Mniej roboty, trudność zostaje. W weekend pierwsze próby."
+  },
+  {
+   "k": "forma",
+   "n": "Forma",
+   "kiedy": "22.03 do 2.05, T12–T17",
+   "o": "Dwa okna na skałę, a między nimi T14, czyli jeden normalny tydzień treningu."
+  }
+ ],
+ "daty": [
+  {
+   "d": "2026-12-28",
+   "n": "Start testów, zero ściany do 5 stycznia"
+  },
+  {
+   "d": "2027-01-05",
+   "n": "Pierwsza sesja planu, limit"
+  },
+  {
+   "d": "2027-01-25",
+   "n": "T4: lżej i próba w Mistress before Sister"
+  },
+  {
+   "d": "2027-02-27",
+   "n": "Retest. Do końca lutego sprawdź dostęp do jaskini i wilgoć"
+  },
+  {
+   "d": "2027-03-20",
+   "n": "Pierwsze próby w skale"
+  },
+  {
+   "d": "2027-03-28",
+   "n": "Wielkanoc"
+  },
+  {
+   "d": "2027-04-05",
+   "n": "T14: tydzień doładowania"
+  },
+  {
+   "d": "2027-05-02",
+   "n": "Koniec sezonu, potem tydzień luzu"
+  }
+ ],
+ "coGdyby": [
+  {
+   "n": "Zero sił albo motywacji",
+   "teraz": "Umowa ze sobą: rozgrzewka i 10 minut. Potem decyzja.",
+   "potem": "Ruszyło? Połowa serii. Nie ruszyło? Do domu i dzień zaliczony.",
+   "uwaga": "Kilka razy z rzędu to już spadek formy, nie lenistwo.",
+   "zr": "zasada własna ⚠",
+   "a": [
+    "stan",
+    "Brak sił",
+    "Włącz tryb minimum"
+   ]
+  },
+  {
+   "n": "Mam mało czasu",
+   "teraz": "Rozgrzewka i pierwsze ważne ćwiczenie. Reszta wypada bez żalu.",
+   "potem": "Następna sesja normalnie, niczego nie doklejasz.",
+   "uwaga": "Rozgrzewki nie skracasz, palce Ci za to nie podziękują.",
+   "zr": "PLAN ZIMA",
+   "a": [
+    "stan",
+    "Mało czasu",
+    "Skróć dzisiejszą sesję"
+   ]
+  },
+  {
+   "n": "Wypadła 1 sesja",
+   "teraz": "Nie nadrabiasz. Robisz następną z planu.",
+   "potem": "Wypadła sobota? Możesz ją zrobić w niedzielę zamiast interwałów.",
+   "uwaga": "Nigdy dwie ciężkie sesje jednego dnia.",
+   "zr": "PLAN ZIMA, zamiana ⚠",
+   "a": [
+    "plan",
+    "zamien",
+    "Przestaw dni"
+   ]
+  },
+  {
+   "n": "Mam tylko 2 albo 3 dni",
+   "teraz": "2 dni: statyka i palce z pinem. 3 dni: dokładasz limit.",
+   "potem": "W kolejnym tygodniu wracasz do 4 dni.",
+   "uwaga": "Od T9 ważniejsze są symulacja i linki.",
+   "zr": "kolejność ⚠",
+   "a": [
+    "plan",
+    "",
+    "Otwórz tydzień"
+   ]
+  },
+  {
+   "n": "Palec ciągnie albo lekko boli",
+   "teraz": "Zero ściany, krawądek i dynamicznego łapania.",
+   "potem": "Wracasz, gdy nie boli przy chwycie i następnego dnia. Najpierw duże chwyty, krawądka na końcu.",
+   "uwaga": "Wraca drugi raz? Fizjo, nie czekasz.",
+   "zr": "HOOPER, próg ⚠",
+   "a": [
+    "stan",
+    "Boli palec",
+    "Włącz Boli palec"
+   ]
+  },
+  {
+   "n": "Palec strzelił albo spuchł",
+   "teraz": "Koniec sesji. Nie sprawdzasz siły na chwycie.",
+   "potem": "Fizjo albo ortopeda od ręki, najlepiej z USG. Do diagnozy zero obciążania palców.",
+   "uwaga": "Ścięgno odstaje przy zginaniu? Lekarz od razu.",
+   "zr": "HOOPER",
+   "a": [
+    "stan",
+    "Boli palec",
+    "Włącz Boli palec"
+   ]
+  },
+  {
+   "n": "Boli łokieć albo bark",
+   "teraz": "Zero wagi, szmaty i ściany.",
+   "potem": "Wracasz bez bólu, od połowy serii. Szmata na końcu.",
+   "uwaga": "Ból w codziennych ruchach albo ponad 2 tygodnie? Fizjo.",
+   "zr": "HÖRST, próg 2 tygodni ⚠",
+   "a": [
+    "stan",
+    "Boli łokieć lub bark",
+    "Włącz ten tryb"
+   ]
+  },
+  {
+   "n": "Boli biodro, pachwina albo kolano",
+   "teraz": "Odpuszczasz rozkrok i klinowanie kolan.",
+   "potem": "Zostaje krótki zestaw na biodra, bez bólu.",
+   "uwaga": "Kłucie albo ponad 2 tygodnie? Fizjo.",
+   "zr": "CLIMBING DOCTOR, próg ⚠",
+   "a": null
+  },
+  {
+   "n": "Jestem chory",
+   "teraz": "Gorączka, kaszel, ból mięśni albo klatka: wolne. Sam katar: bardzo lekko albo wolne.",
+   "potem": "Min. 24 godziny bez gorączki. Potem tyle dni spokojnego powrotu, ile trwała przerwa.",
+   "uwaga": "Ból w klatce, kołatanie serca albo duża zadyszka: nie trenujesz, idziesz do lekarza.",
+   "zr": "zalecenia sportowo-medyczne, dowody słabe",
+   "a": [
+    "stan",
+    "Chory",
+    "Włącz tryb Chory"
+   ]
+  },
+  {
+   "n": "Wracam po tygodniu przerwy",
+   "teraz": "Pierwsza sesja na połowie serii, zero maksów.",
+   "potem": "Lecisz dalej z kalendarzem. Przerwa 2 albo 3 tygodnie? Cały tydzień spokojnie i cofasz plan.",
+   "uwaga": "Siła zwykle trzyma się do ok. 4 tygodni, więc bez paniki.",
+   "zr": "Mujika i Padilla 2001, reszta ⚠",
+   "a": [
+    "stan",
+    "Po przerwie",
+    "Włącz tryb Po przerwie"
+   ]
+  },
+  {
+   "n": "2 złe dni z rzędu",
+   "teraz": "Weź dodatkowy dzień wolny.",
+   "potem": "Następna sesja spokojniej, potem normalnie.",
+   "uwaga": "Sprawdź sen, jedzenie i stres.",
+   "zr": "LATTICE, dzień wolny ⚠",
+   "a": [
+    "rest",
+    "",
+    "Dziś wolne"
+   ]
+  },
+  {
+   "n": "Forma spada mimo treningu",
+   "teraz": "3 do 7 dni bez wspinania i treningu.",
+   "potem": "Tydzień stopniowego powrotu, o 1 dzień krócej.",
+   "uwaga": "Nie mija po 2 tygodniach? Lekarz.",
+   "zr": "HÖRST, próg 2 tygodni ⚠",
+   "a": [
+    "ask",
+    "Za ciężko",
+    "Napisz do Claude"
+   ]
+  },
+  {
+   "n": "Stoję w miejscu 3 tygodnie",
+   "teraz": "Zrób lżejszy tydzień, połowa serii.",
+   "potem": "Potem mały krok w kg albo inne ćwiczenie z listy Co zamiast.",
+   "uwaga": "Patrz w zapisane kg, nie w odczucia.",
+   "zr": "LATTICE, LOW, 3 tygodnie ⚠",
+   "a": [
+    "stan",
+    "Deload",
+    "Włącz lżejszy dzień"
+   ]
+  },
+  {
+   "n": "Wyjazd bez ściany",
+   "teraz": "Drążek: waga 3 serie, szmata 3–5 × 1. Do tego pompki, martwy na jednej nodze z plecakiem i biodra.",
+   "potem": "Po powrocie normalnie, jeśli przerwa była krótsza niż tydzień.",
+   "uwaga": "Nie ma drążka? Nogi, brzuch, biodra i luz.",
+   "zr": "HÖRST, zestaw ⚠",
+   "a": [
+    "ask",
+    "Wyjazd",
+    "Napisz do Claude"
+   ]
+  },
+  {
+   "n": "Wypad w skały w środku bloku",
+   "teraz": "1 dzień zastępuje niedzielę. Cały weekend zastępuje sobotę i niedzielę.",
+   "potem": "Poniedziałek wolny, wtorek według palców.",
+   "uwaga": "Skały nie są dodatkiem do planu.",
+   "zr": "PLAN ZIMA, zamiana ⚠",
+   "a": [
+    "plan",
+    "",
+    "Otwórz tydzień"
+   ]
+  },
+  {
+   "n": "Jaskinia mokra albo zamknięta",
+   "teraz": "Symulację robisz na panelu. Próby przechodzą na Fénixovy slzy i Iluzję.",
+   "potem": "Sprawdzasz znowu za kilka dni.",
+   "uwaga": "Mokre chwyty to kiepskie próby i łatwa kontuzja.",
+   "zr": "zasada własna ⚠",
+   "a": [
+    "ask",
+    "Inne dni",
+    "Napisz do Claude"
+   ]
+  }
+ ]
 }
