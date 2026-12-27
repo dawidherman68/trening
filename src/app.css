@@ -96,3 +96,12 @@ dialog{border:0;color:inherit;background:var(--s1);width:100%;max-width:600px;ma
 #fin{z-index:9;justify-content:flex-end;padding:0 20px calc(24px + var(--sb));overflow:hidden}#fin>svg,#fin canvas{position:absolute;inset:0;width:100%;height:100%}#fin:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(transparent 20%,var(--bg) 74%)}#fin>div{position:relative;z-index:2;max-width:560px;width:100%;margin:0 auto}#fin h1{font-size:46px}
 #toast{position:fixed;inset:auto 16px calc(100px + var(--sb));max-width:540px;margin:0 auto;border:0;background:var(--txt);color:var(--ink);font-weight:650;border-radius:18px;padding:14px 18px;z-index:20}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* kalendarz */
+.kalh{display:grid;grid-template-columns:52px 1fr 52px;align-items:center;margin-top:16px}.kalh h2{margin:0;text-align:center}.kalh button:disabled{opacity:.25}
+.kal{display:grid;grid-template-columns:34px repeat(7,1fr);gap:4px;margin-top:12px}.kal .h{text-align:center;font-size:13px;color:var(--dim)}
+.kal button{min-height:58px;padding:0;border-radius:14px}.tw{flex-direction:column;gap:2px;background:none;font-size:13px;font-weight:700;border-left:4px solid var(--c);border-radius:4px!important;color:var(--txt)}.tw svg.i{width:15px;height:15px;color:#7fe6bd}
+.kd{flex-direction:column;gap:4px;background:var(--s1);border:2px solid transparent}.kd b{font-size:13px;font-weight:600;color:var(--dim)}.kd i{display:grid;place-items:center;height:24px;color:var(--c)}.kd i svg.i{width:22px;height:22px}.kd i.w:after{content:"";width:5px;height:5px;border-radius:50%;background:#33406a}
+.kd.t b{color:var(--ink);background:var(--acc);border-radius:10px;padding:0 7px}.kd.on{border-color:var(--acc)}.kd.x i{opacity:.35}.kd.l{background:#17403a}
+.cgj{margin:12px 0 0;display:grid;grid-template-columns:52px 1fr;gap:10px 8px}.cgj dt{color:var(--dim);font-size:15px;padding-top:1px}.cgj dd{margin:0}.cgj dd div{display:flex;justify-content:space-between;gap:12px;padding-bottom:6px}.cgj dd div span+span{color:var(--dim);text-align:right;flex:none;max-width:58%}
+.leg em{font-style:normal;color:var(--dim);margin-left:6px}.leg svg.i{width:18px;height:18px;vertical-align:-4px}

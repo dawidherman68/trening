@@ -3104,5 +3104,95 @@
     "Napisz do Claude"
    ]
   }
- ]
+ ],
+ "opisy": {
+  "Kilter krótko": {
+   "g": "Kilter",
+   "j": "Baldy na 1–4 prób. Kończysz z zapasem."
+  },
+  "Siła krótko": {
+   "g": "Siłka przy ściance",
+   "j": "Krótko i ciężko, żeby siła nie uciekła."
+  },
+  "Linki ciągiem": {
+   "g": "Panel, a gdy sucho, skała",
+   "j": "Łączysz części Ali Baby bez schodzenia."
+  },
+  "Lekko: haczenia + mobility": {
+   "g": "Panel na dużych chwytach",
+   "j": "Lekki ruch przed skałą. Zero zmęczenia."
+  },
+  "ATAK w skale": {
+   "g": "Skała",
+   "j": "Długa rozgrzewka i kilka dobrych prób."
+  },
+  "Drugi dzień w skale": {
+   "g": "Skała",
+   "j": "Luźny cel. Czujesz palec? Odpuszczasz."
+  },
+  "Mobility": {
+   "g": "Dom",
+   "j": "Spokojnie, biodra i spacer."
+  },
+  "Fun + BHP": {
+   "g": "Dowolna ściana",
+   "j": "Baldy dla zabawy, kończysz przed zajazdem."
+  },
+  "Statyka lekko": {
+   "g": "Panel albo Kilter",
+   "j": "Krótko i spokojnie, blok co drugi ruch."
+  },
+  "Dzień bez palców": {
+   "g": "Siłka przy ściance",
+   "j": "Nogi, klata i biodra. Palce mają wolne."
+  },
+  "RETEST": {
+   "g": "Siłka przy ściance",
+   "j": "Te same testy co na początku. Tylko na świeżo."
+  },
+  "Limit + siłka A": {
+   "g": "Kilter albo panel, potem siłka",
+   "j": "2 trudne baldy na świeżo i długie przerwy. Potem waga i szybkie wyciskanie."
+  },
+  "Statyka + biodra": {
+   "g": "Panel albo Beastmaker, potem siłka",
+   "j": "Wolno i bez dynamiki, chwyt trzymasz 5–7 s. Na koniec biodra."
+  },
+  "Statyka + biodra (moc)": {
+   "g": "Panel albo Beastmaker, potem siłka",
+   "j": "Co drugi ruch blok 2–3 s. Na koniec biodra."
+  },
+  "Palce z pinem + siłka B": {
+   "g": "Siłka przy ściance",
+   "j": "Krawądka z ziemi, szmata, podciąganie i martwy. Zero ściany."
+  },
+  "Interwały + ACT": {
+   "g": "Panel, nie Kilter",
+   "j": "Co minutę wstawka na dużych chwytach. Nie spadasz."
+  },
+  "Limit + siłka A (moc)": {
+   "g": "Kilter albo panel, potem siłka",
+   "j": "2 trudne baldy na świeżo. Potem waga dłużej i szybkie wyciskanie."
+  },
+  "Palce z pinem + siłka B (moc)": {
+   "g": "Siłka przy ściance",
+   "j": "Mniejsza krawądka, szmata ze wskoku i cięższe serie."
+  },
+  "Symulacja + ACT": {
+   "g": "Panel, nie Kilter",
+   "j": "Ali Baba w 4 częściach. Co minutę jedna część."
+  },
+  "TEST 1: waga, rozkrok, szmata": {
+   "g": "Dom albo siłka",
+   "j": "Potrzebujesz drążka, stopera i metrówki. Zero ściany."
+  },
+  "TEST 2: przyblok, podciąganie": {
+   "g": "Siłka przy ściance",
+   "j": "Drążek i talerze. Zero ściany."
+  },
+  "TEST 3: żelazo": {
+   "g": "Siłka przy ściance",
+   "j": "Ustalasz kg na start. To nie są maksy."
+  }
+ }
 }

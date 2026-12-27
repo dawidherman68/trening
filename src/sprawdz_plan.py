@@ -27,6 +27,8 @@ for n,w in S.items():
 for n,w in S.items():
     x=[r[0] for r in w]
     if 'TEST' not in n and any(q.startswith(('Palce z pinem','Zrywanie')) for q in x) and any(q.startswith(('Limit','Kilter','Baldy statycznie','Izometria')) for q in x):E(f'{n}: ciężkie palce i ciężka ściana w jednej sesji')
+for n in S:
+    if not all(P['opisy'].get(n,{}).get(k) for k in 'gj'):E(f'{n}: kalendarz nie wie, gdzie albo jak')
 for i in list(P['dni'])+list(P['zmiany']):
     if ses(i)!='wolne' and ses(i) not in S:E(f'{i}: nieznana sesja {ses(i)}')
 # 2. tydzień, odpoczynek, deload
