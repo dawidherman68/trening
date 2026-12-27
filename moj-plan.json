@@ -1,6 +1,6 @@
 {
  "typ": "trening-plan",
- "wersja": 1,
+ "wersja": 2,
  "cel": {
   "nazwa": "Ali Baba 8B+",
   "data": "2027-03-20"
@@ -186,28 +186,28 @@
   "2027-02-01": "wolne",
   "2027-02-02": "Limit + siłka A (moc)",
   "2027-02-03": "wolne",
-  "2027-02-04": "Statyka + biodra",
+  "2027-02-04": "Statyka + biodra (moc)",
   "2027-02-05": "wolne",
   "2027-02-06": "Palce z pinem + siłka B (moc)",
   "2027-02-07": "Symulacja + ACT",
   "2027-02-08": "wolne",
   "2027-02-09": "Limit + siłka A (moc)",
   "2027-02-10": "wolne",
-  "2027-02-11": "Statyka + biodra",
+  "2027-02-11": "Statyka + biodra (moc)",
   "2027-02-12": "wolne",
   "2027-02-13": "Palce z pinem + siłka B (moc)",
   "2027-02-14": "Symulacja + ACT",
   "2027-02-15": "wolne",
   "2027-02-16": "Limit + siłka A (moc)",
   "2027-02-17": "wolne",
-  "2027-02-18": "Statyka + biodra",
+  "2027-02-18": "Statyka + biodra (moc)",
   "2027-02-19": "wolne",
   "2027-02-20": "Palce z pinem + siłka B (moc)",
   "2027-02-21": "Symulacja + ACT",
   "2027-02-22": "wolne",
   "2027-02-23": "Limit + siłka A (moc)",
   "2027-02-24": "wolne",
-  "2027-02-25": "Statyka + biodra",
+  "2027-02-25": "Statyka + biodra (moc)",
   "2027-02-26": "wolne",
   "2027-02-27": "RETEST",
   "2027-02-28": "Lekko: haczenia + mobility",
@@ -704,6 +704,43 @@
     "10#min"
    ]
   ],
+  "Statyka + biodra (moc)": [
+   [
+    "Rozgrzewka",
+    "25#min",
+    "25#min",
+    "25#min",
+    "25#min"
+   ],
+   [
+    "Izometria na baldach",
+    "30#min",
+    "35#min",
+    "40#min",
+    "20#min"
+   ],
+   [
+    "Blok i dotknięcie",
+    "2#× 4 na stronę",
+    "3#× 4 na stronę",
+    "3#× 5 na stronę",
+    "2#× 4 na stronę"
+   ],
+   [
+    "Wyciskanie żołnierskie",
+    "3#× 5",
+    "3#× 5",
+    "3#× 4",
+    "1#× 3"
+   ],
+   [
+    "Biodra rozkrok",
+    "20#min",
+    "20#min",
+    "20#min",
+    "10#min"
+   ]
+  ],
   "Palce z pinem + siłka B": [
    [
     "Rozgrzewka na siłce",
@@ -1065,7 +1102,7 @@
    "grupa": "Rozkrok",
    "stale": "N",
    "przerwa": "30–60 s",
-   "jak": "Po kolei: Cossack 3 × 4, półszpagat 3 × 30 s na stronę, horse stance 3 × 30 s, szeroki rozkrok 3 × 30 s, Copenhagen 2 × 2 × 15 s.",
+   "jak": "Po kolei: Cossack 3 × 4, półszpagat 3 × 30 s na stronę, horse stance 3 × 30 s, szeroki rozkrok 3 × 30 s, Copenhagen 2 × 2 × 15 s. T1–T4 bez ciężaru, Copenhagen z ugiętym kolanem. Od T5 lekki ciężar w horse stance i Copenhagen na prostej nodze, jeśli nic nie kłuje.",
    "zrodlo": "LATTICE",
    "Brak sił": "X",
    "Mało czasu": "X",
@@ -1234,7 +1271,7 @@
    "grupa": "Statyka",
    "stale": "N",
    "przerwa": "3–4 min",
-   "jak": "Twój minus nr 1, dlatego na świeżo. Panel albo Beastmaker, zero dynamiki. Chwyt trzymasz 5–7 s, gdy ustawiasz ciało. Wybieraj ustawienia z wysoką nogą. T1–T2 duże chwyty, od T3 mniejsze, tylko gdy palec jest czysty.",
+   "jak": "Twój minus nr 1, dlatego na świeżo. Panel albo Beastmaker, zero dynamiki. Chwyt trzymasz 5–7 s, gdy ustawiasz ciało. Wybieraj ustawienia z wysoką nogą. T1–T2 duże chwyty, od T3 mniejsze, tylko gdy palec jest czysty. Od T5 zmiana bodźca: blok na baldach.",
    "zrodlo": "MATI, dobór chwytów ⚠",
    "Brak sił": "20 min łatwo albo dom",
    "Mało czasu": "POL",
@@ -1247,7 +1284,7 @@
    "grupa": "Statyka",
    "stale": "N",
    "przerwa": "do pełna",
-   "jak": "Co drugi ruch blok 2–3 s, min. 2 razy na stronę. Baldy trochę poniżej limitu.",
+   "jak": "Co drugi ruch blok 2–3 s, min. 2 razy na stronę. Baldy bez dynamiki, trochę poniżej limitu. Różne kąty: wysoko, 90 stopni, nisko.",
    "zrodlo": "PLAN ZIMA",
    "Brak sił": "20 min łatwo albo dom",
    "Mało czasu": "POL",
@@ -1468,7 +1505,7 @@
    "grupa": "Palce",
    "stale": "N",
    "przerwa": "3–5 min",
-   "jak": "Przenośna krawądka 20 mm, pin i talerze. Prosta ręka, aktywny bark, podnosisz nogami kilka cm i trzymasz ok. 3 s. Ręce na zmianę. T1: ok. 50% szacowanego maksa, ma być łatwo. Od T2 cięższe tylko, gdy palec jest czysty w trakcie i następnego dnia, wtedy zostaw 1 powtórzenie zapasu. Czujesz palec? Zostajesz na lekko albo odpuszczasz. Od T5 możesz zejść na mniejszą krawądkę z mniejszym ciężarem, bo na 20 mm jesteś mocny.",
+   "jak": "Przenośna krawądka 20 mm, pin i talerze. Prosta ręka, aktywny bark, podnosisz nogami kilka cm i trzymasz ok. 3 s. Ręce na zmianę. T1: ok. 50% szacowanego maksa, ma być łatwo. Od T2 cięższe tylko, gdy palec jest czysty w trakcie i następnego dnia, wtedy zostaw 1 powtórzenie zapasu. Czujesz palec? Zostajesz na lekko albo odpuszczasz. Od T5 mniejsza krawądka i mniejszy ciężar, jeśli palec jest czysty. Kg ustalasz wtedy od nowa.",
    "zrodlo": "HÖRST (3 × 5, ok. 3 s), HOOPER (start od 50%), warunek palca ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -2599,22 +2636,137 @@
    {
     "n": "Statyka i przyblok",
     "co": "Baldy statycznie, blok i dotknięcie, waga",
-    "kiedy": "CZW na świeżo, WT"
+    "kiedy": "CZW na świeżo, WT",
+    "cw": [
+     "Baldy statycznie",
+     "Izometria na baldach",
+     "Blok i dotknięcie",
+     "Pełna waga"
+    ],
+    "test": "Test: przyblok",
+    "miara": "Test przybloku, średnia z rąk, s",
+    "styl": "statyka",
+    "b": [
+     {
+      "od": 2,
+      "do": 3,
+      "o": "Baldy statycznie na dużych chwytach, chwyt 5–7 s"
+     },
+     {
+      "od": 4,
+      "do": 5,
+      "o": "Baldy statycznie na mniejszych chwytach, jeśli palec czysty"
+     },
+     {
+      "od": 6,
+      "do": 9,
+      "o": "Blok 2–3 s co drugi ruch, waga dłużej"
+     },
+     {
+      "od": 10,
+      "do": 18,
+      "o": "Podtrzymanie: waga krótko, reszta na projektach"
+     }
+    ]
    },
    {
     "n": "Biodra i wysoka noga",
     "co": "Zestaw Rozkrok, ustawienia z wysoką nogą",
-    "kiedy": "CZW, ND"
+    "kiedy": "CZW, ND",
+    "cw": [
+     "Biodra rozkrok"
+    ],
+    "test": "Test: waga i rozkrok",
+    "ix": 1,
+    "miara": "Rozkrok, cm między piętami",
+    "styl": "wysoka noga",
+    "b": [
+     {
+      "od": 1,
+      "do": 5,
+      "o": "Zestaw Rozkrok bez ciężaru"
+     },
+     {
+      "od": 6,
+      "do": 9,
+      "o": "Lekki ciężar i prosta noga w Copenhagen"
+     },
+     {
+      "od": 10,
+      "do": 18,
+      "o": "Krótki zestaw, przed skałą bez mocnego rozciągania"
+     }
+    ]
    },
    {
     "n": "Małe krawądki",
     "co": "Jeden bald limitowy na krawądkach, od T5 mniejsza krawądka z pinem",
-    "kiedy": "WT, SOB"
+    "kiedy": "WT, SOB",
+    "cw": [
+     "Palce z pinem",
+     "Limit: 2 trudne baldy"
+    ],
+    "test": "Palce z pinem",
+    "miara": "Krawądka z pinem, średnia z rąk, kg",
+    "styl": "krawądki",
+    "b": [
+     {
+      "od": 2,
+      "do": 2,
+      "o": "Pin na ok. 50%, palec ma odpocząć"
+     },
+     {
+      "od": 3,
+      "do": 5,
+      "o": "Pin 3 × 5 ciężej na 20 mm, jeden bald na krawądkach"
+     },
+     {
+      "od": 6,
+      "do": 9,
+      "o": "Mniejsza krawądka i mniejszy ciężar"
+     },
+     {
+      "od": 10,
+      "do": 18,
+      "o": "Podtrzymanie: jedna krótka, ciężka sesja"
+     }
+    ]
    },
    {
     "n": "Długie baldy pod Ali Babę",
     "co": "Interwały, od T5 symulacja, od T9 linki",
-    "kiedy": "ND, od T9 też CZW"
+    "kiedy": "ND, od T9 też CZW",
+    "cw": [
+     "Interwały 10:10",
+     "Symulacja 4 części",
+     "Linki ciągiem",
+     "Próby w skale"
+    ],
+    "test": "Linki ciągiem",
+    "miara": "Najdłuższy link, ruchy",
+    "styl": "",
+    "b": [
+     {
+      "od": 2,
+      "do": 5,
+      "o": "Interwały na dużych chwytach"
+     },
+     {
+      "od": 6,
+      "do": 9,
+      "o": "Symulacja Ali Baby w 4 częściach"
+     },
+     {
+      "od": 10,
+      "do": 11,
+      "o": "Symulacja i linki ciągiem"
+     },
+     {
+      "od": 12,
+      "do": 18,
+      "o": "Linki i próby w skale"
+     }
+    ]
    }
   ],
   "male": [
