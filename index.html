@@ -39,6 +39,14 @@ label,.lab{display:block;font-size:15px;color:var(--dim);margin:14px 0 5px}
 .board{display:block;width:calc(100% + 32px);margin:14px -16px 6px;background:var(--wood);touch-action:manipulation}
 .board [data-a]{cursor:pointer}.board .cur{animation:puls 1.6s ease-in-out infinite}
 @keyframes puls{50%{stroke-opacity:.25}}
+.strip{display:flex;gap:2px;margin:-4px -8px 12px}.strip button{flex:1;background:none;padding:6px 0 8px;min-height:52px;font-size:14px;color:var(--dim);border-radius:12px}
+.strip i{display:block;width:12px;height:12px;border-radius:50%;margin:5px auto 0;border:3px solid var(--b)}.strip i.w{width:4px;height:4px;border:0;background:var(--line);margin-top:9px}.strip i.z{background:var(--g);border-color:var(--g)}
+.strip .tod{color:var(--wood)}.strip .sel{background:var(--up);color:var(--txt)}
+.meta{display:flex;align-items:center;gap:12px;margin:10px 0}.meta select{width:auto;max-width:52%;background:var(--up);border:0;font-weight:700;border-radius:24px;padding:10px 14px}.meta span{color:var(--dim);font-size:15px;flex:1}
+.ex.open button.next{background:var(--c);color:var(--bg);width:100%;min-height:62px;font-size:19px;font-weight:800;border-radius:18px;margin:6px 0}
+.ex.fin:not(.open) .exh{min-height:48px;padding:7px 0}.ex.fin:not(.open) .n span{display:none}.ex.fin:not(.open) .n{color:var(--dim);font-weight:600}
+button.main[data-a=finish]{margin-top:18px}
+.zmien{margin-top:30px;border-top:1px solid var(--line);padding-top:6px}
 /* lista ćwiczeń */
 .ex{border-bottom:1px solid var(--line)}
 .exh{display:flex;gap:12px;align-items:center;width:100%;background:none;border-radius:0;padding:12px 0;text-align:left;min-height:64px;font-weight:400}
@@ -54,7 +62,7 @@ label,.lab{display:block;font-size:15px;color:var(--dim);margin:14px 0 5px}
 .hold{width:60px;height:60px;border-radius:50%;padding:0;border:5px solid var(--c);background:transparent;font-weight:800;font-size:19px}
 .hold.on{background:var(--c);color:var(--bg)}
 .hold.plus{border:2px dashed var(--line);color:var(--dim)}
-.ex.open button:not(.hold):not(.exh){background:#2b4d53}
+.ex.open button:not(.hold):not(.exh):not(.next){background:#2b4d53}
 summary{min-height:44px;display:flex;align-items:center;color:var(--dim);cursor:pointer;list-style-position:inside}
 /* tydzień */
 .day{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:none;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0;font-weight:400;min-height:58px}
@@ -193,37 +201,40 @@ function board(ex,ak){const n=ex.length;let dots='';for(let y=16;y<190;y+=26)for
     h+=d?'<path d="M-8 1l5 6 11-13" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>':`<g transform="rotate(${i*47})"><path d="M-13-3C-12-11-2-12 6-10s9 8 6 14-11 8-18 5-8-6-7-12z" fill="#2c2620"/><circle cx="0" cy="-1" r="2.6" fill="#8d8377"/></g>`;
     h+='</g>'});
   return h+'</svg>'}
-function vDay(){const v=view(cur),r=rec(cur),t=today(),isT=cur===t,ak=active(v.ex);
-  const left=Math.round((D(S.plan.cel.data)-D(t))/864e5);
-  let h=isT?'':`<button data-a="today">Wróć do dziś</button>`;
-  h+=`<p class="dim">${isT?'Dziś, ':''}${dayName(cur)} ${dm(cur)}${v.w?`, ${esc(v.w.nazwa)}: ${esc(v.w.blok)}`:', poza planem'}</p><h1>${v.ses===WOLNE?'Wolne':esc(v.ses)}</h1>`;
+/* szacunek minut: czas z planu albo serie razy (robota + środek widełek przerwy) */
+function mins(e,sets){if(e.skip)return 0;const m=e.dose.match(/^(\d+) min/);if(m)return sets?+m[1]:0;const c=exTimer(e);if(c)return sets?total({...c,s:sets})/60:0;
+  const q=e.rest.match(/(\d+)(?:–(\d+))? (min|s)\b/),rs=q?(+q[1]+ +(q[2]||q[1]))/2*(q[3]==='min'?1:1/60):2;return sets*((/na (rękę|nogę|stronę)/.test(e.dose)?1.5:.75)+rs)}
+const round5=m=>Math.max(5,Math.round(m/5)*5);
+const okres=w=>w?(w.blok.startsWith(w.nazwa)?w.blok:w.nazwa+', '+w.blok):'poza planem';
+function strip(){const m=add(cur,-((D(cur).getDay()+6)%7));let h='<div class="strip">';for(let k=0;k<7;k++){const i=add(m,k),s=session(i),z=rec(i).koniec;h+=`<button data-a="day" data-v="${i}" class="${i===cur?'sel':''} ${i===today()?'tod':''}" ${i===cur?'aria-current="date"':''} aria-label="${dayName(i)} ${dm(i)}, ${esc(s)}${z?', zrobione':''}">${dayName(i)}<i class="${z?'z':s===WOLNE?'w':'t'}"></i></button>`}return h+'</div>'}
+function vDay(){const v=view(cur),r=rec(cur),t=today(),isT=cur===t,ak=active(v.ex),left=Math.round((D(S.plan.cel.data)-D(t))/864e5),cel=left>0?`${esc(S.plan.cel.nazwa)} za ${left} dni`:'';
+  let h=strip()+`<p class="dim">${isT?'Dziś, ':''}${dm(cur)}, ${esc(okres(v.w))}</p><h1>${v.ses===WOLNE?'Wolne':esc(v.ses)}</h1>`;
   if(v.ses===WOLNE){let n='';for(let k=1;k<=14;k++){const x=add(cur,k);if(session(x)!==WOLNE){n=x;break}}
     if(!n)return h+'<p>Nic więcej w planie na 2 tygodnie.</p>'+vChange();
-    const nx=view(n);return h+`<p>Odpoczynek też robi formę.${left>0?` ${esc(S.plan.cel.nazwa)} za ${left} dni.`:''}</p><h2>Następna: ${esc(nx.ses)}</h2><p class="dim">${dayName(n)} ${dm(n)}, ${ile(nx.ex.length,'ćwiczenie','ćwiczenia','ćwiczeń')}</p><div data-a="day" data-v="${n}">${board(nx.ex.map(e=>({...e,dose:'x',nr:'p'+e.nr})),-1)}</div><button class="main" data-a="day" data-v="${n}">Podejrzyj sesję</button>`+vChange()}
-  h+=board(v.ex,ak);
-  const todo=v.ex.filter(e=>!e.skip),dn=todo.filter(isDone).length;
-  h+=`<p class="dim">Zrobione ${dn} z ${todo.length}${isT&&left>0?`. ${esc(S.plan.cel.nazwa)} za ${left} dni`:''}</p>`;
-  if(r.koniec)h+=`<h2>Zapisane, palec ${r.koniec.palec}/10, energia ${r.koniec.energia}/5</h2><div class="row"><button data-a="copy" data-v="${cur}">Kopiuj podsumowanie</button><button data-a="finish">Popraw</button></div>`;
+    const nx=view(n);return h+`<p>Odpoczynek też robi formę.${cel?' '+cel+'.':''}</p><h2>Następna: ${esc(nx.ses)}</h2><p class="dim">${dayName(n)} ${dm(n)}, ${ile(nx.ex.length,'ćwiczenie','ćwiczenia','ćwiczeń')}, ok. ${round5(nx.ex.reduce((a,e)=>a+mins(e,nSets(e.dose)),0))} min</p>${board(nx.ex.map(e=>({...e,dose:'x',nr:'p'+e.nr})),-1)}<button class="main" data-a="day" data-v="${n}">Podejrzyj sesję</button>`+vChange()}
+  const todo=v.ex.filter(e=>!e.skip),dn=todo.filter(isDone).length,all=dn===todo.length,mn=v.ex.reduce((a,e)=>{const p=prog(e);return a+mins(e,p.n-p.d)},0);
+  h+=`<div class="meta"><select id="stan" data-c="stan" aria-label="Jak dziś jest?">${STANY.map(s=>`<option ${s===v.stan?'selected':''}>${s}</option>`).join('')}</select><span>${all?'Całość zrobiona':`${dn} z ${todo.length}, zostało ok. ${round5(mn)} min`}</span></div>`;
+  if(v.stan!=='Dobry dzień'||/TEST|ATAK/.test(v.ses))h+=`<p class="dim">${esc(rule(v.ses,v.stan))}</p>`;
   const lf=lastFinger(cur);
   if(isT&&lf&&!r.koniec&&v.stan!=='Boli palec')h+=`<div class="warn">Ostatnio (${dm(lf[0])}) palec ${lf[1]}/10. Dalej go czujesz?<div class="row"><button data-a="hurt">Tak, włącz Boli palec</button></div></div>`;
-  h+=warnings(cur).map(w=>`<div class="warn">${w}</div>`).join('');
-  h+=`<label for="stan">Jak dziś jest?</label><select id="stan" data-c="stan">${STANY.map(s=>`<option ${s===v.stan?'selected':''}>${s}</option>`).join('')}</select><p class="dim">${esc(rule(v.ses,v.stan))}</p><div>`;
-  h+=v.ex.map((e,i)=>vEx(e,i,v.ex.length,i===ak,v.ses)).join('')+'</div>';
-  if(!r.koniec&&cur<=t)h+=`<div style="margin-top:20px"><button class="main" data-a="finish">Zakończ trening</button></div>`;
+  h+=warnings(cur).map(w=>`<div class="warn">${w}</div>`).join('')+board(v.ex,ak);
+  if(r.koniec)h+=`<h2>Zapisane, palec ${esc(r.koniec.palec)}/10, energia ${esc(r.koniec.energia)}/5</h2><div class="row"><button data-a="copy" data-v="${cur}">Kopiuj podsumowanie</button><button data-a="finish">Popraw</button></div>`;
+  h+='<div>'+v.ex.map((e,i)=>vEx(e,i,v.ex.length,i===ak,v.ses)).join('')+'</div>';
+  if(!r.koniec&&cur<=t)h+=all?'<button class="main" data-a="finish">Bald przejęty, zapisz trening</button>':'<button data-a="finish" style="width:100%;margin-top:16px">Zakończ wcześniej</button>';
   return h+vChange()}
 function lastFinger(before){const l=doneDays().filter(i=>i<before).pop();return l&&S.days[l].koniec.palec>0?[l,S.days[l].koniec.palec]:null}
 function vEx(e,i,tot,on,ses){const{n,d}=prog(e),done=!e.skip&&d>=n,c=col(i,tot),x=sub(cur),id=ses+e.nr,name=esc(e.sub||e.name);
-  let h=`<section class="ex ${on?'open':''}" id="ex${i}" style="--c:var(--${c})"><button class="exh" data-a="go" data-n="${i}" aria-expanded="${on}"><span class="led ${e.skip?'no':done?'on':''}" aria-hidden="true">${done?'✓':''}</span><span class="n">${name}${on?(e.sub?`<span>zamiast: ${esc(e.name)}</span>`:''):`<span>${e.skip?'odpuszczone':esc(e.dose)}</span>`}</span>${e.skip?'':`<span class="q">${d}/${n}</span>`}</button>`;
+  let h=`<section class="ex ${on?'open':''} ${done?'fin':''}" id="ex${i}" style="--c:var(--${c})"><button class="exh" data-a="go" data-n="${i}" aria-expanded="${on}"><span class="led ${e.skip?'no':done?'on':''}" aria-hidden="true">${done?'✓':''}</span><span class="n">${name}${on?(e.sub?`<span>zamiast: ${esc(e.name)}</span>`:''):`<span>${e.skip?'odpuszczone':esc(e.dose)}</span>`}</span>${e.skip?'':`<span class="q">${d}/${n}</span>`}</button>`;
   if(!on)return h+'</section>';
   h+=`<div class="dose ${e.dose.length>18?'long':''}">${e.skip?'Dziś odpuść':esc(e.dose)}</div>${e.rest?`<div class="dim">przerwa ${esc(e.rest)}</div>`:''}`;
   if(!e.skip){h+='<div class="sets">';for(let k=1;k<=n;k++)h+=`<button class="hold ${k<=d?'on':''}" data-a="set" data-n="${e.nr}" data-v="${k}" aria-pressed="${k<=d}" aria-label="Seria ${k}">${k<=d?'✓':k}</button>`;
     h+=`<button class="hold plus" data-a="plus" data-n="${e.nr}" aria-label="Dodaj serię">+</button></div>`;
-    if(exTimer(e))h+=`<button data-a="iv" data-n="${e.nr}" style="width:100%">Odpal timer (${tdesc(exTimer(e))})</button>`;
+    const ct=exTimer(e);if(!done)h+=ct?`<button class="next" data-a="iv" data-n="${e.nr}">Start timera, ${tdesc(ct)}</button>`:`<button class="next" data-a="set" data-n="${e.nr}" data-v="${d+1}">${n>1?`Seria ${d+1} zrobiona`:'Zrobione'}</button>`;
     if(!['Rozgrzewka','Biodra krótko','Rozkrok','Lekko','BHP'].includes(e.grupa)){const l=lastVal(e.name,cur)||e.ref;h+=`<label for="v${e.nr}">Kg albo wynik${l?', ostatnio: '+esc(l):''}</label><input id="v${e.nr}" data-c="val" data-n="${e.nr}" value="${esc((x.vals||{})[e.nr])}" autocomplete="off" placeholder="np. L +10 / P +12">`}}
   h+=`<details data-id="${esc(id)}" ${e.skip||open.has(id)?'open':''}><summary>Jak to robić i co zamiast</summary><p>${esc(e.how)}</p>${e.src?`<p class="dim">Źródło: ${esc(e.src)}</p>`:''}`;
   if(e.opts.length)h+=`<label for="z${e.nr}">Co zamiast?</label><select id="z${e.nr}" data-c="sub" data-n="${e.nr}"><option value="">${PLANOWO}</option>${e.opts.map(o=>`<option value="${esc(o[1])}" ${o[1]===e.sub?'selected':''}>${esc(o[1])} (${esc(o[2])})</option>`).join('')}</select>`;
   return h+'</details></section>'}
-function vChange(){const s=session(cur);return`<h2>Zmień ten dzień</h2>${s!==WOLNE?`<div class="row"><button data-a="swap">Zamień z jutrem</button><button data-a="rest">Zrób rest</button></div>`:''}<label for="ses">Inna sesja</label><select id="ses" data-c="ses">${sessOpts(s)}</select>${rec(cur).zmiana?`<div class="row"><button data-a="undo">Wróć do planu (${esc(planned(cur))})</button></div>`:''}<h2>Większa zmiana?</h2><button data-a="ask" style="width:100%">Poproś Claude o zmianę planu</button>`}
+function vChange(){const s=session(cur);return`<details class="zmien" data-id="zmien" ${open.has('zmien')?'open':''}><summary>Zmień ten dzień albo plan</summary>${s!==WOLNE?`<div class="row"><button data-a="swap">Zamień z jutrem</button><button data-a="rest">Zrób rest</button></div>`:''}<label for="ses">Inna sesja</label><select id="ses" data-c="ses">${sessOpts(s)}</select>${rec(cur).zmiana?`<div class="row"><button data-a="undo">Wróć do planu (${esc(planned(cur))})</button></div>`:''}<div class="row"><button data-a="ask">Poproś Claude o zmianę planu</button></div></details>`}
 function vForm(){const f=form;return`<h1>Jak poszło?</h1><div class="lab">Ból palca, 0 = nic, 10 = masakra</div><div class="scale">${[...Array(11).keys()].map(n=>`<button data-a="f" data-k="palec" data-v="${n}" aria-pressed="${f.palec===n}" class="${f.palec===n?'on pick':''}">${n}</button>`).join('')}</div>
 <div class="lab">Energia, 1 = trup, 5 = petarda</div><div class="scale">${[1,2,3,4,5].map(n=>`<button data-a="f" data-k="energia" data-v="${n}" aria-pressed="${f.energia===n}" class="${f.energia===n?'on pick':''}">${n}</button>`).join('')}</div>
 <label for="note">Jedno zdanie notatki</label><textarea id="note" data-c="note" maxlength="1000">${esc(f.notatka)}</textarea>
@@ -316,10 +327,12 @@ async function exportAll(){const name=`trening-kopia-${today()}.json`,txt=JSON.s
   try{if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f]});else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}S.backup=Date.now();save();render(true);toast('Kopia gotowa.')}catch(e){if(e.name!=='AbortError')toast('Kopia się nie udała.')}}
 const obj=x=>x&&typeof x==='object'&&!Array.isArray(x);
 const okPlan=p=>obj(p)&&obj(p.cel)&&/^\d{4}-\d\d-\d\d$/.test(p.cel.data)&&Array.isArray(p.tygodnie)&&obj(p.dni)&&obj(p.zmiany)&&obj(p.sesje)&&Object.values(p.sesje).every(Array.isArray)&&obj(p.cwiczenia)&&Array.isArray(p.zamienniki)&&obj(p.zasady);
+const num=(x,a,b)=>typeof x==='number'&&x>=a&&x<=b;
+const okDays=d=>obj(d)&&Object.entries(d).every(([k,r])=>/^\d{4}-\d\d-\d\d$/.test(k)&&obj(r)&&(!r.koniec||(num(r.koniec.palec,0,10)&&num(r.koniec.energia,1,5)&&num(r.koniec.at,0,1e14)&&Array.isArray(r.koniec.cw)))&&(!r.zmiana||typeof r.zmiana==='string')&&(!r.para||/^\d{4}-\d\d-\d\d$/.test(r.para)));
 const okTimers=a=>Array.isArray(a)?a.filter(c=>obj(c)&&POLA.every(([k,,,lo,hi])=>Number.isInteger(c[k])&&c[k]>=lo&&c[k]<=hi)).map(c=>({...c,n:String(c.n)})):[];
 function importFile(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.style.display='none';document.body.append(i);i.onchange=async()=>{const f=i.files[0];i.remove();if(!f)return;const old=S;try{const j=JSON.parse(await f.text());
     if(j.typ==='trening-plan'&&okPlan(j)){S={...S,plan:j}}
-    else if(j.typ==='trening-kopia'&&okPlan(j.plan)&&obj(j.days)){if(Object.keys(S.days).length&&!confirm('Kopia zastąpi wpisy w telefonie. Wczytać?'))return;S={plan:j.plan,days:j.days,backup:Date.now(),timers:okTimers(j.timers)}}
+    else if(j.typ==='trening-kopia'&&okPlan(j.plan)&&okDays(j.days)){if(Object.keys(S.days).length&&!confirm('Kopia zastąpi wpisy w telefonie. Wczytać?'))return;S={plan:j.plan,days:j.days,backup:Date.now(),timers:okTimers(j.timers)}}
     else throw 0;
     form=ask=cfg=act=null;tab='dzis';cur=today();render();if(save())toast('Wczytane.')}catch(e){S=old;render();toast('To nie jest plik planu ani kopii.')}};i.click()}
 function setDay(i,s){const r=mut(i);unpair(i);if(s===planned(i))delete r.zmiana;else r.zmiana=s}
@@ -334,8 +347,8 @@ const A={
   wk:b=>{weekAt=+b.dataset.v?add(weekAt,+b.dataset.v):today();render()},
   hurt:()=>{mut(cur).stan='Boli palec';act=null;save();render()},
   set:b=>{const x=subM(cur),n=+b.dataset.n,k=+b.dataset.v,ex=view(cur).ex,e=ex[n];x.sets=x.sets||{};const up=k>(x.sets[n]||0);x.sets[n]=up?k:k-1;save();
-    const full=up&&isDone(e);act=full?null:n;render(true);const r=restSec(e.rest);if(up&&!full&&r)startRest(r,e.name);
-    if(full){const a=active(ex);if(a>=0)show(a);else toast('Bald przejęty. Zakończ trening na dole.')}},
+    const full=up&&isDone(e);act=full?null:n;render(true);const r=restSec(e.rest);if(up&&!full&&r)startRest(r,e.name);else if(full)stopT();
+    if(full){const a=active(ex);if(a>=0)show(a);else {toast('Bald przejęty. Zapisz trening.');const q=document.querySelector('button.main[data-a=finish]');if(q)q.scrollIntoView({block:'center',behavior:calm})}}},
   plus:b=>{const x=subM(cur),n=+b.dataset.n;x.extra=x.extra||{};x.extra[n]=(x.extra[n]||0)+1;act=n;save();render(true)},
   iv:b=>{const e=view(cur).ex[b.dataset.n],c=exTimer(e),p=prog(e),left=p.n-p.d;startRun({...c,s:left||p.n},left?{day:cur,ses:session(cur),nr:e.nr,done:p.d}:null)},
   finish:()=>{const k=rec(cur).koniec;form=k?{palec:k.palec,energia:k.energia,notatka:k.notatka}:{palec:null,energia:null,notatka:''};render()},
