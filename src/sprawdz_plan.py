@@ -31,6 +31,8 @@ for n in S:
     if not all(P['opisy'].get(n,{}).get(k) for k in 'gj'):E(f'{n}: kalendarz nie wie, gdzie albo jak')
 for i in list(P['dni'])+list(P['zmiany']):
     if ses(i)!='wolne' and ses(i) not in S:E(f'{i}: nieznana sesja {ses(i)}')
+for n,c in C.items():
+    if c['grupa'] in('Statyka','Limit','Haczenia','Interwały','Symulacja','Blok') and not c.get('ile'):E(f'{n}: ściana bez liczby ruchów, prób i przerw')
 # 2. tydzień, odpoczynek, deload
 bez=0
 for w in P['tygodnie']:

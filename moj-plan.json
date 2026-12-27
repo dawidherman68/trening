@@ -295,11 +295,11 @@
     "30#min"
    ],
    [
-    "Haczenia i kolana",
-    "10#min",
-    "10#min",
-    "10#min",
-    "10#min"
+    "Toe hook i kolana w dachu",
+    "4#× 3 zaczepy",
+    "4#× 3 zaczepy",
+    "4#× 3 zaczepy",
+    "3#× 3 zaczepy"
    ],
    [
     "Biodra krótko",
@@ -392,11 +392,11 @@
     "10#min"
    ],
    [
-    "Haczenia i kolana",
-    "15#min, bardzo lekko",
-    "15#min, bardzo lekko",
-    "15#min, bardzo lekko",
-    "15#min, bardzo lekko"
+    "Toe hook i kolana w dachu",
+    "3#× 3 zaczepy, lekko",
+    "3#× 3 zaczepy, lekko",
+    "3#× 3 zaczepy, lekko",
+    "3#× 3 zaczepy, lekko"
    ],
    [
     "Biodra krótko",
@@ -529,10 +529,10 @@
    ],
    [
     "Izometria na baldach",
-    "30#min",
-    "30#min",
-    "30#min",
-    "30#min"
+    "4#× 8 ruchów",
+    "4#× 8 ruchów",
+    "4#× 8 ruchów",
+    "3#× 8 ruchów"
    ],
    [
     "Biodra krótko",
@@ -640,17 +640,24 @@
    ],
    [
     "Limit: 2 trudne baldy",
-    "40#min",
-    "45#min",
-    "45#min",
-    "30#min"
+    "2#× 4 próby",
+    "2#× 5 prób",
+    "2#× 6 prób",
+    "2#× 3 próby"
    ],
    [
-    "Haczenia i kolana",
-    "15#min",
-    "15#min",
-    "15#min",
-    "10#min"
+    "Toe hook: zwis na stopach",
+    "3#× 6 s",
+    "3#× 8 s",
+    "4#× 8 s",
+    "2#× 8 s"
+   ],
+   [
+    "Heel hook: trzymanie pięty",
+    "2#× 4 na stronę",
+    "3#× 4 na stronę",
+    "3#× 4 na stronę",
+    "2#× 4 na stronę"
    ],
    [
     "Pełna waga",
@@ -677,10 +684,10 @@
    ],
    [
     "Baldy statycznie",
-    "35#min",
-    "40#min",
-    "50#min",
-    "20#min"
+    "4#× 2 na stronę",
+    "5#× 2 na stronę",
+    "4#× 3 na stronę",
+    "3#× 2 na stronę"
    ],
    [
     "Blok i dotknięcie",
@@ -714,10 +721,10 @@
    ],
    [
     "Izometria na baldach",
-    "30#min",
-    "35#min",
-    "40#min",
-    "20#min"
+    "5#× 8 ruchów",
+    "6#× 8 ruchów",
+    "7#× 8 ruchów",
+    "3#× 8 ruchów"
    ],
    [
     "Blok i dotknięcie",
@@ -832,17 +839,24 @@
    ],
    [
     "Limit: 2 trudne baldy",
-    "45#min",
-    "45#min",
-    "50#min",
-    "30#min"
+    "2#× 5 prób",
+    "2#× 6 prób",
+    "2#× 6 prób",
+    "2#× 3 próby"
    ],
    [
-    "Haczenia i kolana",
-    "15#min",
-    "15#min",
-    "15#min",
-    "10#min"
+    "Toe hook: zwis na stopach",
+    "3#× 10 s",
+    "4#× 10 s",
+    "4#× 10 s",
+    "2#× 10 s"
+   ],
+   [
+    "Heel hook: dociągnij i zablokuj",
+    "3#× 3 na stronę",
+    "3#× 4 na stronę",
+    "4#× 4 na stronę",
+    "2#× 3 na stronę"
    ],
    [
     "Pełna waga",
@@ -1070,20 +1084,25 @@
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "30 min łatwo",
-   "odniesienie": ""
-  },
-  "Haczenia i kolana": {
-   "grupa": "Haczenia",
-   "stale": "N",
-   "przerwa": "1–2 min",
-   "jak": "Strome ustawienie, duże chwyty. 6–8 przystawek: pięta, podhaczenie palcami, klin kolanem. Każdą pozycję trzymasz 5–10 s. Kolano boli = bez klinowania.",
-   "zrodlo": "Styl Ali Baby wg Ł. Dudka, dawka ⚠",
-   "Brak sił": "X",
-   "Mało czasu": "X",
-   "Boli palec": "X",
-   "Boli łokieć lub bark": "X",
-   "Chory": "X",
-   "odniesienie": ""
+   "odniesienie": "",
+   "ile": [
+    [
+     "Baldy",
+     "3 z każdej trudności, potem wyżej"
+    ],
+    [
+     "Próby",
+     "1–4 na bald"
+    ],
+    [
+     "Przerwa",
+     "aż możesz powalczyć"
+    ],
+    [
+     "Koniec",
+     "brak skóry albo mocy"
+    ]
+   ]
   },
   "Biodra krótko": {
    "grupa": "Biodra krótko",
@@ -1122,7 +1141,29 @@
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": ""
+   "odniesienie": "",
+   "ile": [
+    [
+     "Baldy",
+     "10 różnych albo 5 po 2 razy"
+    ],
+    [
+     "Ruchy",
+     "6–8 na bald"
+    ],
+    [
+     "Rytm",
+     "start co minutę"
+    ],
+    [
+     "Przerwa",
+     "10 min między seriami"
+    ],
+    [
+     "Trudność",
+     "trudno, ale robisz, a nie spadasz"
+    ]
+   ]
   },
   "Symulacja 4 części": {
    "grupa": "Symulacja",
@@ -1135,7 +1176,25 @@
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": ""
+   "odniesienie": "",
+   "ile": [
+    [
+     "Części",
+     "4 baldy, 3 razy cała czwórka"
+    ],
+    [
+     "Ruchy",
+     "ok. 10 na część"
+    ],
+    [
+     "Rytm",
+     "start co minutę"
+    ],
+    [
+     "Przerwa",
+     "10 min między seriami"
+    ]
+   ]
   },
   "Linki ciągiem": {
    "grupa": "Symulacja",
@@ -1148,7 +1207,21 @@
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": ""
+   "odniesienie": "",
+   "ile": [
+    [
+     "Ruchy",
+     "ok. 10 na część"
+    ],
+    [
+     "Przerwa",
+     "10–15 min między linkami"
+    ],
+    [
+     "Koniec",
+     "gdy sypie się technika"
+    ]
+   ]
   },
   "BHP barki i nadgarstki": {
    "grupa": "BHP",
@@ -1271,27 +1344,73 @@
    "grupa": "Statyka",
    "stale": "N",
    "przerwa": "3–4 min",
-   "jak": "Twój minus nr 1, dlatego na świeżo. Panel albo Beastmaker, zero dynamiki. Chwyt trzymasz 5–7 s, gdy ustawiasz ciało. Wybieraj ustawienia z wysoką nogą. T1–T2 duże chwyty, od T3 mniejsze, tylko gdy palec jest czysty. Od T5 zmiana bodźca: blok na baldach.",
-   "zrodlo": "MATI, dobór chwytów ⚠",
+   "jak": "Twój minus nr 1, dlatego na świeżo. Wymyślasz bald i robisz go na lewą i na prawą stronę, tyle razy, ile mówi dawka. Zero strzelania do chwytów, sięgasz wolno i pod kontrolą. Noga zjechała? Nic się nie dzieje, robisz dalej. Wybieraj ustawienia z wysoką nogą i mocnym brzuchem. T1–T2 większe chwyty i oble, od T3 mniejsze, tylko gdy palec jest czysty. Nie zrobiłeś balda? Zrób zdjęcie i zaznacz chwyty na następny raz.",
+   "zrodlo": "MATI, rozpiska 2026 (baldy i powtórzenia) i cykl 3 (chwyt 5–7 s). Liczba ruchów i przerwa między stronami ⚠",
    "Brak sił": "20 min łatwo albo dom",
    "Mało czasu": "POL",
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": ""
+   "odniesienie": "",
+   "minRep": 5.3,
+   "ile": [
+    [
+     "Ruchy",
+     "4–6 na bald"
+    ],
+    [
+     "Chwyt",
+     "5–7 s, gdy ustawiasz ciało"
+    ],
+    [
+     "Strony",
+     "lewa, 1 min, prawa"
+    ],
+    [
+     "Przerwa",
+     "3–4 min po obu stronach"
+    ],
+    [
+     "Trudność",
+     "trudno, ale pod kontrolą"
+    ]
+   ]
   },
   "Izometria na baldach": {
    "grupa": "Statyka",
    "stale": "N",
-   "przerwa": "do pełna",
-   "jak": "Co drugi ruch blok 2–3 s, min. 2 razy na stronę. Baldy bez dynamiki, trochę poniżej limitu. Różne kąty: wysoko, 90 stopni, nisko.",
-   "zrodlo": "PLAN ZIMA",
+   "przerwa": "3–5 min",
+   "jak": "Co drugi ruch zatrzymujesz się w bloku. Im dziwniejsza pozycja, tym lepiej. Pracuje całe ciało, a nie samo wiszenie na ręce. Baldy bez dynamiki i trochę łatwiejsze niż zwykle. Różne kąty: wysoko, 90 stopni, nisko. Rozgina Cię w bloku? Koniec na dziś.",
+   "zrodlo": "MATI, rozpiska 2026 (bloki). Liczba baldów i trudność: Twój ROAD TO 8B 2026. Ruchy i próby ⚠",
    "Brak sił": "20 min łatwo albo dom",
    "Mało czasu": "POL",
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": ""
+   "odniesienie": "",
+   "min": 7,
+   "ile": [
+    [
+     "Ruchy",
+     "ok. 8 na bald"
+    ],
+    [
+     "Blok",
+     "2–3 s co drugi ruch, 2 na stronę"
+    ],
+    [
+     "Próby",
+     "max 3 na bald"
+    ],
+    [
+     "Przerwa",
+     "3–5 min"
+    ],
+    [
+     "Trudność",
+     "ok. 7B–7C+ na Kilterze"
+    ]
+   ]
   },
   "Wiosło w wadze": {
    "grupa": "Wiosło",
@@ -1518,14 +1637,33 @@
    "grupa": "Limit",
    "stale": "N",
    "przerwa": "3–5 min",
-   "jak": "Dwa trudne baldy albo jeden, jeśli to projekt. Ok. 20 min i 4–6 dobrych prób na bald. Jeden na małych krawądkach (tylko przy czystym palcu), drugi statyczny albo z wysoką nogą. Dwie słabsze próby z rzędu = koniec.",
-   "zrodlo": "MOJA GEAR (próby i czas), dwa baldy zamiast 3–4 bo jest siłka ⚠",
+   "jak": "Dwa trudne baldy albo jeden, jeśli to projekt. Jeden na małych krawądkach (tylko przy czystym palcu), drugi statyczny albo z wysoką nogą. Próba to porządna wstawka od startu. Dwie słabsze próby z rzędu = koniec z tym baldem.",
+   "zrodlo": "MOJA GEAR (próby), Twój ROAD TO 8B 2026 (ruchy), dwa baldy zamiast 3–4, bo jest siłka ⚠",
    "Brak sił": "20–30 min łatwo albo dom",
    "Mało czasu": "POL",
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "30 min łatwo",
-   "odniesienie": ""
+   "odniesienie": "",
+   "minRep": 4.5,
+   "ile": [
+    [
+     "Ruchy",
+     "2–6 na bald"
+    ],
+    [
+     "Próby",
+     "tyle, ile w dawce, na każdy bald"
+    ],
+    [
+     "Przerwa",
+     "3–5 min po każdej próbie"
+    ],
+    [
+     "Trudność",
+     "na limicie"
+    ]
+   ]
   },
   "Rozgrzewka na siłce": {
    "grupa": "Rozgrzewka",
@@ -1564,7 +1702,21 @@
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": ""
+   "odniesienie": "",
+   "ile": [
+    [
+     "Trzymasz",
+     "2 s nad chwytem"
+    ],
+    [
+     "Kąt",
+     "wysoko, 90 stopni, nisko"
+    ],
+    [
+     "Przerwa",
+     "3 min"
+    ]
+   ]
   },
   "Test: przyblok": {
    "grupa": "Test",
@@ -1591,6 +1743,138 @@
    "Boli łokieć lub bark": "Bez drążka, nic nie ma boleć",
    "Chory": "CALE",
    "odniesienie": ""
+  },
+  "Toe hook: zwis na stopach": {
+   "grupa": "Haczenia",
+   "stale": "N",
+   "odniesienie": "",
+   "Brak sił": "X",
+   "Mało czasu": "X",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "przerwa": "2 min",
+   "min": 2.5,
+   "jak": "W butach zahaczasz obie stopy od góry za drążek albo dużą klamę w dachu i wisisz głową w dół. Ręką się podtrzymujesz i odciążasz tyle, ile trzeba. Palce stóp ciągniesz mocno do piszczeli przez cały czas. Kończysz, zanim stopy puszczą, i najpierw łapiesz rękami, potem zdejmujesz nogi. Pod spodem gruby materac. Pierwszy raz? Zrób wersję Odchylenie z zamienników. Kręci Ci się w głowie? Schodzisz.",
+   "zrodlo": "GRESHAM, UKClimbing (3–4 serie po 6–10 s). Przerwa i progres ⚠",
+   "ile": [
+    [
+     "Trzymasz",
+     "tyle sekund, ile w dawce"
+    ],
+    [
+     "Ręka",
+     "podtrzymuje przez cały czas"
+    ],
+    [
+     "Pod spodem",
+     "materac, nie sam beton"
+    ],
+    [
+     "Trudniej",
+     "mniej pomocy ręką"
+    ],
+    [
+     "Przerwa",
+     "2 min"
+    ]
+   ]
+  },
+  "Heel hook: trzymanie pięty": {
+   "grupa": "Haczenia",
+   "stale": "N",
+   "odniesienie": "",
+   "Brak sił": "X",
+   "Mało czasu": "X",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "przerwa": "1–2 min",
+   "min": 3.2,
+   "jak": "Na panelu stawiasz piętę na stopniu i aktywnie ciągniesz ją do tyłka przez 5 s. Zmieniasz stopień: bliżej, dalej, wyżej. Biodro otwierasz w bok, nie skręcasz samego kolana. Zero biernego wiszenia na pięcie. Kłuje w kolanie albo z tyłu uda? Koniec.",
+   "zrodlo": "THE CLIMBING DOCTOR (2–5 serii, 5 s na stopień). Przerwa ⚠",
+   "ile": [
+    [
+     "Stopnie",
+     "4 różne na nogę"
+    ],
+    [
+     "Trzymasz",
+     "5 s, pięta ciągnie do tyłka"
+    ],
+    [
+     "Chwyty",
+     "duże, ręce mają mieć luz"
+    ],
+    [
+     "Przerwa",
+     "1–2 min"
+    ]
+   ]
+  },
+  "Heel hook: dociągnij i zablokuj": {
+   "grupa": "Haczenia",
+   "stale": "N",
+   "odniesienie": "",
+   "Brak sił": "X",
+   "Mało czasu": "X",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "przerwa": "1–2 min",
+   "min": 3.2,
+   "jak": "Pięta na stopniu, ciągniesz nią i wchodzisz w blok. Na górze puszczasz jedną rękę na 2–3 s, a pięta trzyma ciało. Wolno w dół. Biodro otwarte, kolano nie skręca samo. Kłuje w kolanie albo z tyłu uda? Koniec.",
+   "zrodlo": "THE CLIMBING DOCTOR (heel hook pull throughs, 2–5 serii). Powtórzenia z ich rozgrzewki, przerwa ⚠",
+   "ile": [
+    [
+     "Ruch",
+     "ciągniesz piętą do bloku"
+    ],
+    [
+     "Na górze",
+     "jedna ręka puszcza na 2–3 s"
+    ],
+    [
+     "Chwyty",
+     "duże"
+    ],
+    [
+     "Przerwa",
+     "1–2 min"
+    ]
+   ]
+  },
+  "Toe hook i kolana w dachu": {
+   "grupa": "Haczenia",
+   "stale": "N",
+   "odniesienie": "",
+   "Brak sił": "X",
+   "Mało czasu": "X",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "przerwa": "1–2 min",
+   "min": 2.5,
+   "jak": "Chodzisz po dachu na dużych chwytach i szukasz miejsc na nogi. Toe hook: palce do piszczeli i ciągniesz przez cały czas. Bicycle: jedna stopa pcha stopień z góry, druga ciągnie go od dołu. Klin kolanem: pchasz stopą i napinasz łydkę. Nogę zdejmujesz, zanim puścisz ręce. Kolano boli? Bez klinowania.",
+   "zrodlo": "GRESHAM, Climbing.com (szukanie toe hooków w dachu), MANTLE (bicycle). Dawka i kolana ⚠",
+   "ile": [
+    [
+     "Zaczepy",
+     "3 na serię: toe hook, bicycle, kolano"
+    ],
+    [
+     "Trzymasz",
+     "5–10 s każdy"
+    ],
+    [
+     "Ruchy",
+     "ok. 6 między startem a końcem"
+    ],
+    [
+     "Przerwa",
+     "1–2 min"
+    ]
+   ]
   }
  },
  "zamienniki": [
@@ -1619,7 +1903,7 @@
    "Inny board (np. Moon)",
    "Kilter zajęty",
    "jak w planie",
-   "Ta sama zasada: baldy na 1–4 próby, pełny odpoczynek.",
+   "Tyle samo baldów i prób, pełny odpoczynek.",
    "MATI, inna tablica ⚠",
    "N",
    "N"
@@ -1628,8 +1912,8 @@
    "Limit",
    "Własne baldy na panelu",
    "brak boarda",
-   "4–6 baldów",
-   "Po 3–8 ruchów, 3–5 dobrych prób na bald, przerwa 3–5 min.",
+   "4 × 4 próby",
+   "Baldy po 3–8 ruchów, przerwa 3–5 min po każdej próbie.",
    "Twój ROAD TO 8B 2026",
    "N",
    "N"
@@ -1648,8 +1932,8 @@
    "Limit",
    "Izometria na baldach",
    "chcesz wolno i mocno",
-   "45 min",
-   "Co drugi ruch blok 2–3 s, min. 2 razy na stronę.",
+   "5 × 8 ruchów",
+   "Co drugi ruch blok 2–3 s, 2 na stronę. Bez dynamiki, max 3 próby na bald.",
    "PLAN ZIMA",
    "N",
    "N"
@@ -1671,36 +1955,6 @@
    "40 min",
    "Martwy 3 × 5, hip thrust 3 × 8, potem zestaw Rozkrok.",
    "HÖRST, CLIMBING DOCTOR",
-   "T",
-   "T"
-  ],
-  [
-   "Haczenia",
-   "Uginanie nóg na piłce",
-   "nie masz stromej ściany",
-   "3 × 8",
-   "Pięty na piłce, biodra w górze, przyciągasz.",
-   "CLIMBING DOCTOR",
-   "T",
-   "T"
-  ],
-  [
-   "Haczenia",
-   "Proste nogi do drążka",
-   "podhaczanie palcami",
-   "3 × 5",
-   "Zwis, nogi proste do drążka, wolno w dół.",
-   "MATI",
-   "T",
-   "N"
-  ],
-  [
-   "Haczenia",
-   "Copenhagen",
-   "klin kolanem i siła przywodzicieli",
-   "2 × 2 × 15 s",
-   "Deska bokiem, górna noga na ławce. Na start ugięte kolano.",
-   "LATTICE",
    "T",
    "T"
   ],
@@ -2188,8 +2442,8 @@
    "Statyka",
    "Izometria na baldach",
    "nie masz Beastmakera",
-   "jak w planie",
-   "Co drugi ruch blok 2–3 s, min. 2 razy na stronę.",
+   "5 × 8 ruchów",
+   "Co drugi ruch blok 2–3 s, 2 na stronę. Bez dynamiki, max 3 próby na bald.",
    "PLAN ZIMA",
    "N",
    "N"
@@ -2498,8 +2752,8 @@
    "Limit",
    "Jeden trudny bald",
    "mało czasu",
-   "20 min",
-   "Jeden bald, 4–6 dobrych prób, pełny odpoczynek.",
+   "1 × 5 prób",
+   "Jeden bald, 2–6 ruchów, przerwa 3–5 min po każdej próbie.",
    "MOJA GEAR",
    "N",
    "N"
@@ -2613,6 +2867,86 @@
    "ACT, str. 23",
    "T",
    "N"
+  ],
+  [
+   "Haczenia",
+   "Odchylenie z zahaczonymi stopami",
+   "pierwszy raz albo nie masz materaca",
+   "3 × 10 s",
+   "Siadasz, zahaczasz stopy pod drążek albo stabilny mebel, odchylasz tułów w tył i trzymasz. Dalej w tył = trudniej.",
+   "HOOPER (lean backs), dawka ⚠",
+   "T",
+   "T"
+  ],
+  [
+   "Haczenia",
+   "Unoszenie palców stóp przy ścianie",
+   "zmęczony albo w domu",
+   "2 × 25",
+   "Tyłek o ścianę, stopy 0,5–1 m przed nią. Palce stóp jak najwyżej, wolno w dół.",
+   "THE CLIMBING DOCTOR",
+   "T",
+   "T"
+  ],
+  [
+   "Haczenia",
+   "Stopa za słup",
+   "brak dachu i drążka",
+   "3 × 10 s na stronę",
+   "Stoisz na jednej nodze, drugą zahaczasz stopą o słup i ciągniesz do siebie. Bliżej słupa = trudniej.",
+   "EVOLUTION PHYSICAL THERAPY",
+   "T",
+   "T"
+  ],
+  [
+   "Haczenia",
+   "Nordic curls",
+   "zamiast heel hooka",
+   "3 × 6",
+   "Klęczysz, ktoś trzyma kostki. Wolno w dół tylko tyle, ile kontrolujesz, potem łapiesz się rękami.",
+   "THE CLIMBING DOCTOR",
+   "T",
+   "N"
+  ],
+  [
+   "Haczenia",
+   "Most na jednej nodze",
+   "zamiast heel hooka, palec boli",
+   "3 × 8 na nogę",
+   "Leżysz, pięta na ławce, biodra w górę, 2 s na górze. Pięta ciągnie do tyłka.",
+   "CLIMBING DOCTOR (mostek 3 × 8), wersja z ławką ⚠",
+   "T",
+   "T"
+  ],
+  [
+   "Haczenia",
+   "Uginanie nóg na piłce",
+   "nie masz stromej ściany",
+   "3 × 8",
+   "Pięty na piłce, biodra w górze, przyciągasz.",
+   "CLIMBING DOCTOR",
+   "T",
+   "T"
+  ],
+  [
+   "Haczenia",
+   "Proste nogi do drążka",
+   "podhaczanie palcami",
+   "3 × 5",
+   "Zwis, nogi proste do drążka, wolno w dół.",
+   "MATI",
+   "T",
+   "N"
+  ],
+  [
+   "Haczenia",
+   "Copenhagen",
+   "klin kolanem i siła przywodzicieli",
+   "2 × 2 × 15 s",
+   "Deska bokiem, górna noga na ławce. Na start ugięte kolano.",
+   "LATTICE",
+   "T",
+   "T"
   ]
  ],
  "zasady": {
@@ -3002,7 +3336,7 @@
   },
   {
    "n": "Boli biodro, pachwina albo kolano",
-   "teraz": "Odpuszczasz rozkrok i klinowanie kolan.",
+   "teraz": "Odpuszczasz rozkrok, heel hooki i klinowanie kolan.",
    "potem": "Zostaje krótki zestaw na biodra, bez bólu.",
    "uwaga": "Kłucie albo ponad 2 tygodnie? Fizjo.",
    "zr": "CLIMBING DOCTOR, próg ⚠",
@@ -3107,8 +3441,8 @@
  ],
  "opisy": {
   "Kilter krótko": {
-   "g": "Kilter",
-   "j": "Baldy na 1–4 prób. Kończysz z zapasem."
+   "g": "Kilter, potem dach",
+   "j": "Baldy na 1–4 prób. Potem toe hooki i kolana w dachu."
   },
   "Siła krótko": {
    "g": "Siłka przy ściance",
@@ -3119,8 +3453,8 @@
    "j": "Łączysz części Ali Baby bez schodzenia."
   },
   "Lekko: haczenia + mobility": {
-   "g": "Panel na dużych chwytach",
-   "j": "Lekki ruch przed skałą. Zero zmęczenia."
+   "g": "Dach na dużych chwytach",
+   "j": "Lekko: toe hooki i kolana, zero zmęczenia przed skałą."
   },
   "ATAK w skale": {
    "g": "Skała",
@@ -3152,15 +3486,15 @@
   },
   "Limit + siłka A": {
    "g": "Kilter albo panel, potem siłka",
-   "j": "2 trudne baldy na świeżo i długie przerwy. Potem waga i szybkie wyciskanie."
+   "j": "2 trudne baldy po 2–6 ruchów, na świeżo. Potem toe hook, heel hook, waga i szybkie wyciskanie."
   },
   "Statyka + biodra": {
-   "g": "Panel albo Beastmaker, potem siłka",
-   "j": "Wolno i bez dynamiki, chwyt trzymasz 5–7 s. Na koniec biodra."
+   "g": "Beastmaker albo panel, potem siłka",
+   "j": "Baldy po 4–6 ruchów na lewą i prawą, chwyt 5–7 s. Zero dynamiki."
   },
   "Statyka + biodra (moc)": {
-   "g": "Panel albo Beastmaker, potem siłka",
-   "j": "Co drugi ruch blok 2–3 s. Na koniec biodra."
+   "g": "Kilter albo panel, potem siłka",
+   "j": "Baldy po 8 ruchów, co drugi ruch blok 2–3 s. Na koniec biodra."
   },
   "Palce z pinem + siłka B": {
    "g": "Siłka przy ściance",
@@ -3172,7 +3506,7 @@
   },
   "Limit + siłka A (moc)": {
    "g": "Kilter albo panel, potem siłka",
-   "j": "2 trudne baldy na świeżo. Potem waga dłużej i szybkie wyciskanie."
+   "j": "2 trudne baldy po 2–6 ruchów, na świeżo. Potem haczenia mocniej, waga dłużej i wyciskanie."
   },
   "Palce z pinem + siłka B (moc)": {
    "g": "Siłka przy ściance",

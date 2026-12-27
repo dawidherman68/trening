@@ -105,3 +105,4 @@ dialog{border:0;color:inherit;background:var(--s1);width:100%;max-width:600px;ma
 .kd.t b{color:var(--ink);background:var(--acc);border-radius:10px;padding:0 7px}.kd.on{border-color:var(--acc)}.kd.x i{opacity:.35}.kd.l{background:#17403a}
 .cgj{margin:12px 0 0;display:grid;grid-template-columns:52px 1fr;gap:10px 8px}.cgj dt{color:var(--dim);font-size:15px;padding-top:1px}.cgj dd{margin:0}.cgj dd div{display:flex;justify-content:space-between;gap:12px;padding-bottom:6px}.cgj dd div span+span{color:var(--dim);text-align:right;flex:none;max-width:58%}
 .leg em{font-style:normal;color:var(--dim);margin-left:6px}.leg svg.i{width:18px;height:18px;vertical-align:-4px}
+.ile{grid-template-columns:92px 1fr;background:var(--s1);border-radius:20px;padding:16px;font-size:17px}
