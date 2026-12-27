@@ -46,6 +46,10 @@ label,.lab{display:block;font-size:15px;color:var(--dim);margin:14px 0 5px}
 .ex.open button.next{background:var(--c);color:var(--bg);width:100%;min-height:62px;font-size:19px;font-weight:800;border-radius:18px;margin:6px 0}
 .ex.fin:not(.open) .exh{min-height:48px;padding:7px 0}.ex.fin:not(.open) .n span{display:none}.ex.fin:not(.open) .n{color:var(--dim);font-weight:600}
 button.main[data-a=finish]{margin-top:18px}
+.st{margin:10px 0 2px;gap:6px}.st button,.st select{min-height:44px;padding:8px 13px;font-size:15px;border-radius:22px}.st select{width:auto;background-color:var(--up);border:0;font-weight:600}
+.ex.open button.alt{display:block;width:100%;text-align:left;margin:8px 0;padding:10px 14px}.alt small{display:block;font-weight:400;color:#d3e0df;font-size:15px;margin-top:2px}
+.cel{border-bottom:1px solid var(--line);padding:14px 0}.ch{display:flex;gap:12px;align-items:center}.ch b{flex:1;font-size:18px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:8px 0 12px;font-size:15px}dt{color:var(--dim)}dd{margin:0}
 .zmien{margin-top:30px;border-top:1px solid var(--line);padding-top:6px}
 /* lista ćwiczeń */
 .ex{border-bottom:1px solid var(--line)}
@@ -113,7 +117,7 @@ nav button.on{color:var(--txt)}nav button.on svg{color:var(--wood)}
 const KEY='trening.v1',WOLNE='wolne',DN=['ND','PN','WT','ŚR','CZW','PT','SOB'];
 const STANY=['Dobry dzień','Średni dzień','Zły dzień','Brak sił','Mało czasu','Boli palec','Boli łokieć lub bark','Chory','Deload','Po przerwie'];
 const PLANOWO='Według planu';
-let S={plan:null,days:{},backup:0,timers:[]};
+let S={plan:null,days:{},backup:0,timers:[],goals:{}};
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
 let saveBad=false;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));saveBad=false;return true}catch(e){if(!saveBad)toast('Uwaga: zapis nie działa. Zrób kopię.');saveBad=true;return false}}
@@ -174,12 +178,12 @@ const doneDays=()=>Object.keys(S.days).filter(i=>S.days[i].koniec).sort();
 function lastVal(name,before){for(const i of doneDays().reverse()){if(i>=before)continue;const e=S.days[i].koniec.cw.find(c=>c.n===name&&!c.z&&c.v);if(e)return e.v+' ('+dm(i)+')'}return''}
 /* ---- widoki ---- */
 let tab='dzis',cur=today(),shown=today(),weekAt=today(),open=new Set(),form=null,act=null,ask=null,cfg=null;
-const ICO={dzis:'<path d="M5 20c2-6 3-7 7-8s5-3 7-8"/><circle cx="5" cy="20" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="4" r="1.6"/>',tydz:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/>',timer:'<circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5V9.5M9.5 2.5h5"/>',hist:'<path d="M4 19V13M10 19V5M16 19v-9M21 19H3"/>'};
+const ICO={dzis:'<path d="M5 20c2-6 3-7 7-8s5-3 7-8"/><circle cx="5" cy="20" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="4" r="1.6"/>',tydz:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/>',timer:'<circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5V9.5M9.5 2.5h5"/>',cele:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/>',hist:'<path d="M4 19V13M10 19V5M16 19v-9M21 19H3"/>'};
 function render(keep){const y=scrollY;
   if(!S.plan){$('#nav').hidden=true;$('#app').innerHTML=vStart();return}
   $('#nav').hidden=false;
-  $('#nav').innerHTML=[['dzis','Dziś'],['tydz','Tydzień'],['timer','Timer'],['hist','Historia']].map(([k,l])=>`<button data-a="tab" data-v="${k}" class="${tab===k?'on':''}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>${l}</button>`).join('');
-  $('#app').innerHTML=ask?vAsk():tab==='tydz'?vWeek():tab==='hist'?vHist():tab==='timer'?vTimer():form?vForm():vDay();
+  $('#nav').innerHTML=[['dzis','Dziś'],['tydz','Tydzień'],['timer','Timer'],['cele','Cele'],['hist','Historia']].map(([k,l])=>`<button data-a="tab" data-v="${k}" class="${tab===k?'on':''}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>${l}</button>`).join('');
+  $('#app').innerHTML=ask?vAsk():tab==='tydz'?vWeek():tab==='hist'?vHist():tab==='timer'?vTimer():tab==='cele'?vCele():form?vForm():vDay();
   scrollTo(0,keep?y:0)}
 function vStart(){return`<h1>Trening</h1><p>Pobieram plan. Jak ten ekran nie znika, sprawdź internet i czy <b>moj-plan.json</b> leży obok appki na GitHubie.</p>
 <p class="warn">Dodaj stronę do ekranu początkowego i używaj jej z ikonki. Safari i ikonka mają osobną pamięć.</p>
@@ -201,6 +205,8 @@ function board(ex,ak){const n=ex.length;let dots='';for(let y=16;y<190;y+=26)for
     h+=d?'<path d="M-8 1l5 6 11-13" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>':`<g transform="rotate(${i*47})"><path d="M-13-3C-12-11-2-12 6-10s9 8 6 14-11 8-18 5-8-6-7-12z" fill="#2c2620"/><circle cx="0" cy="-1" r="2.6" fill="#8d8377"/></g>`;
     h+='</g>'});
   return h+'</svg>'}
+const SZYBKO=[['Dobry dzień','Git'],['Zły dzień','Zmęczony'],['Mało czasu','Mało czasu'],['Boli palec','Boli palec']];
+const BEZ='Dzień bez palców';
 /* szacunek minut: czas z planu albo serie razy (robota + środek widełek przerwy) */
 function mins(e,sets){if(e.skip)return 0;const m=e.dose.match(/^(\d+) min/);if(m)return sets?+m[1]:0;const c=exTimer(e);if(c)return sets?total({...c,s:sets})/60:0;
   const q=e.rest.match(/(\d+)(?:–(\d+))? (min|s)\b/),rs=q?(+q[1]+ +(q[2]||q[1]))/2*(q[3]==='min'?1:1/60):2;return sets*((/na (rękę|nogę|stronę)/.test(e.dose)?1.5:.75)+rs)}
@@ -213,8 +219,9 @@ function vDay(){const v=view(cur),r=rec(cur),t=today(),isT=cur===t,ak=active(v.e
     if(!n)return h+'<p>Nic więcej w planie na 2 tygodnie.</p>'+vChange();
     const nx=view(n);return h+`<p>Odpoczynek też robi formę.${cel?' '+cel+'.':''}</p><h2>Następna: ${esc(nx.ses)}</h2><p class="dim">${dayName(n)} ${dm(n)}, ${ile(nx.ex.length,'ćwiczenie','ćwiczenia','ćwiczeń')}, ok. ${round5(nx.ex.reduce((a,e)=>a+mins(e,nSets(e.dose)),0))} min</p>${board(nx.ex.map(e=>({...e,dose:'x',nr:'p'+e.nr})),-1)}<button class="main" data-a="day" data-v="${n}">Podejrzyj sesję</button>`+vChange()}
   const todo=v.ex.filter(e=>!e.skip),dn=todo.filter(isDone).length,all=dn===todo.length,mn=v.ex.reduce((a,e)=>{const p=prog(e);return a+mins(e,p.n-p.d)},0);
-  h+=`<div class="meta"><select id="stan" data-c="stan" aria-label="Jak dziś jest?">${STANY.map(s=>`<option ${s===v.stan?'selected':''}>${s}</option>`).join('')}</select><span>${all?'Całość zrobiona':`${dn} z ${todo.length}, zostało ok. ${round5(mn)} min`}</span></div>`;
+  h+=`<div class="chips st" role="group" aria-label="Jak dziś jest?">${SZYBKO.map(([k,l])=>`<button data-a="stan" data-v="${k}" aria-pressed="${v.stan===k}" class="${v.stan===k?'on pick':''}">${l}</button>`).join('')}<select id="stan" data-c="stan" aria-label="Inny stan" class="${SZYBKO.some(x=>x[0]===v.stan)?'':'on pick'}"><option value="">Inne</option>${STANY.filter(s=>!SZYBKO.some(x=>x[0]===s)).map(s=>`<option ${s===v.stan?'selected':''}>${s}</option>`).join('')}</select></div><div class="meta"><span>${all?'Całość zrobiona':`${dn} z ${todo.length}, zostało ok. ${round5(mn)} min`}</span></div>`;
   if(v.stan!=='Dobry dzień'||/TEST|ATAK/.test(v.ses))h+=`<p class="dim">${esc(rule(v.ses,v.stan))}</p>`;
+  if(v.stan==='Boli palec'&&v.ses!==BEZ&&S.plan.sesje[BEZ]&&!r.koniec&&/Limit|Kilter|Interwały|Symulacja|Linki|Statyka/.test(v.ses))h+=`<div class="row"><button data-a="bez">Zamień całość na siłkę bez palców</button></div>`;
   const lf=lastFinger(cur);
   if(isT&&lf&&!r.koniec&&v.stan!=='Boli palec')h+=`<div class="warn">Ostatnio (${dm(lf[0])}) palec ${lf[1]}/10. Dalej go czujesz?<div class="row"><button data-a="hurt">Tak, włącz Boli palec</button></div></div>`;
   h+=warnings(cur).map(w=>`<div class="warn">${w}</div>`).join('')+board(v.ex,ak);
@@ -231,9 +238,9 @@ function vEx(e,i,tot,on,ses){const{n,d}=prog(e),done=!e.skip&&d>=n,c=col(i,tot),
     h+=`<button class="hold plus" data-a="plus" data-n="${e.nr}" aria-label="Dodaj serię">+</button></div>`;
     const ct=exTimer(e);if(!done)h+=ct?`<button class="next" data-a="iv" data-n="${e.nr}">Start timera, ${tdesc(ct)}</button>`:`<button class="next" data-a="set" data-n="${e.nr}" data-v="${d+1}">${n>1?`Seria ${d+1} zrobiona`:'Zrobione'}</button>`;
     if(!['Rozgrzewka','Biodra krótko','Rozkrok','Lekko','BHP'].includes(e.grupa)){const l=lastVal(e.name,cur)||e.ref;h+=`<label for="v${e.nr}">Kg albo wynik${l?', ostatnio: '+esc(l):''}</label><input id="v${e.nr}" data-c="val" data-n="${e.nr}" value="${esc((x.vals||{})[e.nr])}" autocomplete="off" placeholder="np. L +10 / P +12">`}}
-  h+=`<details data-id="${esc(id)}" ${e.skip||open.has(id)?'open':''}><summary>Jak to robić i co zamiast</summary><p>${esc(e.how)}</p>${e.src?`<p class="dim">Źródło: ${esc(e.src)}</p>`:''}`;
-  if(e.opts.length)h+=`<label for="z${e.nr}">Co zamiast?</label><select id="z${e.nr}" data-c="sub" data-n="${e.nr}"><option value="">${PLANOWO}</option>${e.opts.map(o=>`<option value="${esc(o[1])}" ${o[1]===e.sub?'selected':''}>${esc(o[1])} (${esc(o[2])})</option>`).join('')}</select>`;
-  return h+'</details></section>'}
+  const iz='z'+id;h+=`<details data-id="${esc(id)}" ${open.has(id)?'open':''}><summary>Jak to robić</summary><p>${esc(e.how)}</p>${e.src?`<p class="dim">Źródło: ${esc(e.src)}</p>`:''}</details>`;
+  if(e.opts.length)h+=`<details data-id="${esc(iz)}" ${e.skip||open.has(iz)?'open':''}><summary>Co zamiast? (${e.opts.length})</summary>${e.sub?`<button class="alt" data-a="alt" data-n="${e.nr}" data-v=""><b>Wróć do planu</b><small>${esc(e.name)}</small></button>`:''}${e.opts.filter(o=>o[1]!==e.sub).map(o=>`<button class="alt" data-a="alt" data-n="${e.nr}" data-v="${esc(o[1])}"><b>${esc(o[1])}</b><small>Gdy ${esc(o[2])}: ${esc(o[3])}</small></button>`).join('')}</details>`;
+  return h+'</section>'}
 function vChange(){const s=session(cur);return`<details class="zmien" data-id="zmien" ${open.has('zmien')?'open':''}><summary>Zmień ten dzień albo plan</summary>${s!==WOLNE?`<div class="row"><button data-a="swap">Zamień z jutrem</button><button data-a="rest">Zrób rest</button></div>`:''}<label for="ses">Inna sesja</label><select id="ses" data-c="ses">${sessOpts(s)}</select>${rec(cur).zmiana?`<div class="row"><button data-a="undo">Wróć do planu (${esc(planned(cur))})</button></div>`:''}<div class="row"><button data-a="ask">Poproś Claude o zmianę planu</button></div></details>`}
 function vForm(){const f=form;return`<h1>Jak poszło?</h1><div class="lab">Ból palca, 0 = nic, 10 = masakra</div><div class="scale">${[...Array(11).keys()].map(n=>`<button data-a="f" data-k="palec" data-v="${n}" aria-pressed="${f.palec===n}" class="${f.palec===n?'on pick':''}">${n}</button>`).join('')}</div>
 <div class="lab">Energia, 1 = trup, 5 = petarda</div><div class="scale">${[1,2,3,4,5].map(n=>`<button data-a="f" data-k="energia" data-v="${n}" aria-pressed="${f.energia===n}" class="${f.energia===n?'on pick':''}">${n}</button>`).join('')}</div>
@@ -255,6 +262,14 @@ function vHist(){const d=doneDays().reverse(),since=d.filter(i=>S.days[i].koniec
   if(d.length)h+='<h2>Treningi</h2>';
   for(const i of d){const k=S.days[i].koniec;h+=`<details class="ex"><summary><span><b style="color:var(--txt)">${esc(k.sesja)}</b><br>${dayName(i)} ${dm(i)}, palec ${k.palec}/10, energia ${k.energia}/5</span></summary><p style="white-space:pre-line">${esc(summary(i))}</p><div class="row"><button data-a="copy" data-v="${i}">Kopiuj</button><button data-a="day" data-v="${i}">Otwórz</button></div></details>`}
   return h+`<h2>Kopia</h2><div class="row"><button data-a="export">Zrób kopię</button><button data-a="pick">Wczytaj kopię</button></div>`}
+const STAT=['nie ruszone','próbuję','ruchy zrobione','robię linki','zrobione'];
+function vCele(){const c=S.plan.cele,g=S.goals;if(!c)return'<h1>Cele</h1><p>W planie nie ma jeszcze celów.</p>';
+  const sel=(id,n)=>`<select data-c="cel" data-n="${esc(id)}" aria-label="Status: ${esc(n)}">${STAT.map(x=>`<option ${((g[id]||{}).s||STAT[0])===x?'selected':''}>${x}</option>`).join('')}</select>`,led=id=>`<span class="led ${(g[id]||{}).s==='zrobione'?'on':''}" aria-hidden="true">${(g[id]||{}).s==='zrobione'?'✓':''}</span>`;
+  return`<h1>Cele</h1><h2>Skała</h2>${c.duze.map(x=>`<div class="cel" style="--c:var(--p)"><div class="ch">${led(x.id)}<b>${esc(x.n)}</b><span class="dim">${esc(x.w)}</span></div><p class="dim">${esc(x.o)}. Kiedy: ${esc(x.kiedy)}.</p>${sel(x.id,x.n)}</div>`).join('')}
+<label for="link">Najdłuższy link na Ali Babie (ruchy)</label><input id="link" data-c="link" inputmode="numeric" maxlength="20" autocomplete="off" value="${esc((g.link||{}).s)}">
+<h2>Małe cele</h2>${c.male.map(x=>{const l=x.test?lastVal(x.test,'9999'):'';return`<div class="cel" style="--c:var(--g)"><div class="ch">${led(x.id)}<b>${esc(x.n)}</b></div><dl><dt>Teraz</dt><dd>${esc(l||x.teraz)}</dd><dt>Koniec lutego</dt><dd>${esc(x.t8)}</dd><dt>Początek maja</dt><dd>${esc(x.t17)}</dd></dl>${sel(x.id,x.n)}</div>`}).join('')}
+<h2>Twoje minusy i co z nimi robimy</h2>${c.minusy.map((x,i)=>`<div class="cel"><b>${i+1}. ${esc(x.n)}</b><p class="dim">${esc(x.co)}. ${esc(x.kiedy)}.</p></div>`).join('')}
+<h2>Mocne strony</h2><p>${c.mocne.map(esc).join('. ')}. To podtrzymujemy, nie gonimy.</p>`}
 function summary(i){const k=S.days[i].koniec;return[`${dayName(i)} ${dm(i)}.${i.slice(0,4)}: ${k.sesja}${k.tydz?' ('+k.tydz+')':''}`,`Stan: ${k.stan}. Ból palca ${k.palec}/10, energia ${k.energia}/5`,...k.cw.map(c=>`- ${c.z?c.z+' (zamiast: '+c.n+')':c.n}: ${c.s?'odpuszczone':`${c.d}/${c.t} [${c.p}]`}${c.v?', wynik: '+c.v:''}`),k.notatka?'Notatka: '+k.notatka:''].filter(Boolean).join('\n')}
 /* ---- prośba do Claude ---- */
 const TEMATY=['Za ciężko','Za lekko','Inne dni','Zamień ćwiczenie','Wyjazd','Boli mnie coś'];
@@ -262,7 +277,7 @@ function vAsk(){return`<h1>Co zmienić w planie?</h1><p>Opisz to po ludzku. Appk
 <label for="askt">Twoimi słowami</label><textarea id="askt" data-c="ask" maxlength="1500" placeholder="np. interwały wolę w piątek, przez cały styczeń">${esc(ask.txt)}</textarea>
 <div style="margin-top:16px"><button class="main" data-a="askcopy">${ask.ok?'Skopiuj jeszcze raz':'Skopiuj prośbę'}</button></div>${ask.ok?'<div style="margin-top:10px"><a class="btn main" href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Otwórz Claude i wklej</a></div><p class="dim">Po zmianie otwórz appkę z internetem. Nowy plan wczyta się sam, wpisy zostają.</p>':''}<div class="row"><button data-a="askx">Wróć</button></div>`}
 function askText(){const t=today(),d=doneDays().filter(i=>i>=add(t,-13)),nx=[];for(let k=0;k<14;k++){const i=add(t,k);nx.push(`${dayName(i)} ${dm(i)}: ${session(i)}${rec(i).zmiana?' (zmienione w appce)':''}`)}
-  return[`Zmień mój plan w appce treningowej (repo dawidherman68/trening, plik moj-plan.json).`,ask.t.length?'Temat: '+ask.t.join(', '):'',ask.txt.trim()?'Prośba: '+ask.txt.trim():'','Najpierw powiedz krótko, co zmienisz i czy to ma sens. Po moim OK wrzuć do repo.','','NAJBLIŻSZE 14 DNI',...nx,'','OSTATNIE TRENINGI',d.length?d.map(summary).join('\n\n'):'brak wpisów'].filter((x,i)=>x!==''||i>3).join('\n')}
+  return[`Zmień mój plan w appce treningowej (repo dawidherman68/trening, plik moj-plan.json).`,ask.t.length?'Temat: '+ask.t.join(', '):'',ask.txt.trim()?'Prośba: '+ask.txt.trim():'','Najpierw powiedz krótko, co zmienisz i czy to ma sens. Po moim OK wrzuć do repo.','','NAJBLIŻSZE 14 DNI',...nx,'',S.plan.cele?'CELE\n'+[...S.plan.cele.duze,...S.plan.cele.male].map(x=>`${x.n}: ${(S.goals[x.id]||{}).s||STAT[0]}`).join('\n')+'\n':'','OSTATNIE TRENINGI',d.length?d.map(summary).join('\n\n'):'brak wpisów'].filter((x,i)=>x!==''||i>3).join('\n')}
 /* ---- timer na chwyto ---- */
 const PRE=[{n:'Zrywanie listwy',w:5,r:5,p:5,s:3,b:240,h:1,z:'MATI'},{n:'Zwisy 7/53',w:7,r:53,p:3,s:3,b:300,h:0,z:'MATI, HÖRST'},{n:'Max hangs 10 s',w:10,r:0,p:1,s:3,b:180,h:0,z:'LÓPEZ'},{n:'Repeaters 7:3',w:7,r:3,p:5,s:6,b:180,h:0,z:'LATTICE'},{n:'Lekkie ciągnięcia',w:5,r:1,p:5,s:3,b:60,h:0,z:'HOOPER, przerwa między seriami moja ⚠'},{n:'Palce z pinem',w:3,r:5,p:5,s:3,b:180,h:2,z:'HÖRST, 5 s na zmianę ręki moje ⚠'}];
 const POLA=[['w','Zwis',1,1,600,'t'],['r','Luz między zwisami',1,0,600,'t'],['p','Zwisy w serii',1,1,30,''],['s','Serie',1,1,20,''],['b','Przerwa między seriami',15,0,1200,'t']];
@@ -325,16 +340,17 @@ $('#rp').onclick=()=>{const n=Date.now();if(R.pause){R.end+=n-R.pause;R.pause=0}
 /* ---- akcje ---- */
 let tto;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tto);tto=setTimeout(()=>t.hidden=true,3500)}
 async function copy(txt){try{await navigator.clipboard.writeText(txt);toast('Skopiowane. Wklej do Claude.');return true}catch(e){const a=document.createElement('textarea');a.value=txt;document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();toast(ok?'Skopiowane. Wklej do Claude.':'Nie dało się skopiować. Spróbuj jeszcze raz.');return ok}}
-async function exportAll(){const name=`trening-kopia-${today()}.json`,txt=JSON.stringify({typ:'trening-kopia',wersja:1,plan:S.plan,days:S.days,timers:S.timers}),f=new File([txt],name,{type:'application/json'});
+async function exportAll(){const name=`trening-kopia-${today()}.json`,txt=JSON.stringify({typ:'trening-kopia',wersja:1,plan:S.plan,days:S.days,timers:S.timers,goals:S.goals}),f=new File([txt],name,{type:'application/json'});
   try{if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f]});else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}S.backup=Date.now();save();render(true);toast('Kopia gotowa.')}catch(e){if(e.name!=='AbortError')toast('Kopia się nie udała.')}}
 const obj=x=>x&&typeof x==='object'&&!Array.isArray(x);
 const okPlan=p=>obj(p)&&obj(p.cel)&&/^\d{4}-\d\d-\d\d$/.test(p.cel.data)&&Array.isArray(p.tygodnie)&&obj(p.dni)&&obj(p.zmiany)&&obj(p.sesje)&&Object.values(p.sesje).every(Array.isArray)&&obj(p.cwiczenia)&&Array.isArray(p.zamienniki)&&obj(p.zasady);
 const num=(x,a,b)=>typeof x==='number'&&x>=a&&x<=b;
 const okDays=d=>obj(d)&&Object.entries(d).every(([k,r])=>/^\d{4}-\d\d-\d\d$/.test(k)&&obj(r)&&(!r.koniec||(num(r.koniec.palec,0,10)&&num(r.koniec.energia,1,5)&&num(r.koniec.at,0,1e14)&&Array.isArray(r.koniec.cw)))&&(!r.zmiana||typeof r.zmiana==='string')&&(!r.para||/^\d{4}-\d\d-\d\d$/.test(r.para)));
 const okTimers=a=>Array.isArray(a)?a.filter(c=>obj(c)&&POLA.every(([k,,,lo,hi])=>Number.isInteger(c[k])&&c[k]>=lo&&c[k]<=hi)).map(c=>({...c,n:String(c.n)})):[];
+const okGoals=g=>obj(g)?Object.fromEntries(Object.entries(g).filter(([,v])=>obj(v)&&typeof v.s==='string').map(([k,v])=>[k,{s:v.s.slice(0,40)}])):{};
 function importFile(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.style.display='none';document.body.append(i);i.onchange=async()=>{const f=i.files[0];i.remove();if(!f)return;const old=S;try{const j=JSON.parse(await f.text());
     if(j.typ==='trening-plan'&&okPlan(j)){S={...S,plan:j}}
-    else if(j.typ==='trening-kopia'&&okPlan(j.plan)&&okDays(j.days)){if(Object.keys(S.days).length&&!confirm('Kopia zastąpi wpisy w telefonie. Wczytać?'))return;S={plan:j.plan,days:j.days,backup:Date.now(),timers:okTimers(j.timers)}}
+    else if(j.typ==='trening-kopia'&&okPlan(j.plan)&&okDays(j.days)){if(Object.keys(S.days).length&&!confirm('Kopia zastąpi wpisy w telefonie. Wczytać?'))return;S={plan:j.plan,days:j.days,backup:Date.now(),timers:okTimers(j.timers),goals:okGoals(j.goals)}}
     else throw 0;
     form=ask=cfg=act=null;tab='dzis';cur=today();render();if(save())toast('Wczytane.')}catch(e){S=old;render();toast('To nie jest plik planu ani kopii.')}};i.click()}
 function setDay(i,s){const r=mut(i);unpair(i);if(s===planned(i))delete r.zmiana;else r.zmiana=s}
@@ -347,6 +363,9 @@ const A={
   day:b=>{cur=b.dataset.v;tab='dzis';form=act=null;render()},
   go:b=>{const k=+b.dataset.n,ex=view(cur).ex;if(tab!=='dzis'||!ex[k])return;act=b.closest('svg')?k:active(ex)===k?99:k;if(act===99){act=ex.length+1;closed()}else{render(true);if(b.closest('svg'))show(k)}},
   wk:b=>{weekAt=+b.dataset.v?add(weekAt,+b.dataset.v):today();render()},
+  stan:b=>{mut(cur).stan=b.dataset.v;act=null;save();render(true)},
+  bez:()=>{setDay(cur,BEZ);act=null;save();render()},
+  alt:b=>setSub(+b.dataset.n,b.dataset.v),
   hurt:()=>{mut(cur).stan='Boli palec';act=null;save();render()},
   set:b=>{const x=subM(cur),n=+b.dataset.n,k=+b.dataset.v,ex=view(cur).ex,e=ex[n];x.sets=x.sets||{};const up=k>(x.sets[n]||0);x.sets[n]=up?k:k-1;save();
     const full=up&&isDone(e);act=full?null:n;render(true);const r=restSec(e.rest);if(up&&!full&&r)startRest(r,e.name);else if(full)stopT();
@@ -379,15 +398,16 @@ const A={
 /* zwinięcie otwartego ćwiczenia: nic nie jest otwarte, dopóki czegoś nie stukniesz */
 function closed(){document.querySelectorAll('.ex.open').forEach(s=>{const k=+s.id.slice(2),v=view(cur);s.outerHTML=vEx(v.ex[k],k,v.ex.length,false,v.ses)})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&A[b.dataset.a])A[b.dataset.a](b)});
-document.addEventListener('input',e=>{const c=e.target.dataset.c;if(c==='val'){const x=subM(cur);x.vals=x.vals||{};x.vals[e.target.dataset.n]=e.target.value;save()}if(c==='note')form.notatka=e.target.value;if(c==='ask')ask.txt=e.target.value});
+document.addEventListener('input',e=>{const c=e.target.dataset.c;if(c==='val'){const x=subM(cur);x.vals=x.vals||{};x.vals[e.target.dataset.n]=e.target.value;save()}if(c==='note')form.notatka=e.target.value;if(c==='ask')ask.txt=e.target.value;if(c==='link'){S.goals.link={s:e.target.value};save()}});
 document.addEventListener('change',e=>{const c=e.target.dataset.c,v=e.target.value;
-  if(c==='stan'){mut(cur).stan=v;act=null;save();render(true)}
+  if(c==='stan'){mut(cur).stan=v||'Dobry dzień';act=null;save();render(true)}
   if(c==='hand'){cfg.h=+v;const n=$('#tn').value;render(true);$('#tn').value=n}
   if(c==='ses'){setDay(cur,v);act=null;save();render()}
-  if(c==='sub'){const x=subM(cur),n=+e.target.dataset.n;x.subs=x.subs||{};if(v)x.subs[n]=v;else delete x.subs[n];if(x.sets)delete x.sets[n];if(x.extra)delete x.extra[n];if(x.vals)delete x.vals[n];act=n;save();render(true)}});
+  if(c==='cel'){S.goals[e.target.dataset.n]={...(S.goals[e.target.dataset.n]||{}),s:v};save();render(true)}});
+function setSub(n,v){const x=subM(cur);x.subs=x.subs||{};if(v)x.subs[n]=v;else delete x.subs[n];if(x.sets)delete x.sets[n];if(x.extra)delete x.extra[n];if(x.vals)delete x.vals[n];act=n;save();render(true)}
 document.addEventListener('toggle',e=>{const i=e.target.dataset&&e.target.dataset.id;if(i)e.target.open?open.add(i):open.delete(i)},true);
 async function syncPlan(){if(!location.protocol.startsWith('http'))return;try{const q=await fetch('moj-plan.json',{cache:'no-store'});if(!q.ok)return;const j=await q.json();if(j.typ!=='trening-plan'||!okPlan(j)||JSON.stringify(j)===JSON.stringify(S.plan))return;const first=!S.plan;S.plan=j;save();if(!form&&!ask&&!cfg&&!R)render(!first);toast(first?'Plan wczytany.':'Plan zaktualizowany. Wpisy bez zmian.');if(first&&navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}catch(e){}}
-S.timers=okTimers(S.timers);
+S.timers=okTimers(S.timers);S.goals=okGoals(S.goals);
 render();syncPlan();
 if('serviceWorker'in navigator&&location.protocol.startsWith('http')){const had=!!navigator.serviceWorker.controller;let re=false;
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!re&&!R&&!T&&!form&&!ask&&!cfg){re=true;location.reload()}});

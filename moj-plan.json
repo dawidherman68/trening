@@ -25,7 +25,7 @@
    "nazwa": "T1",
    "blok": "SIŁA",
    "krok": 1,
-   "cel": "Lekki start palców. Ustal kg z zapasem."
+   "cel": "Lekki start. Palce ok. 50%, ustal kg z zapasem."
   },
   {
    "start": "2027-01-11",
@@ -39,21 +39,21 @@
    "nazwa": "T3",
    "blok": "SIŁA",
    "krok": 3,
-   "cel": "Najmocniejszy tydzień bloku."
+   "cel": "Najmocniejszy tydzień bloku. Statyka na mniejszych chwytach."
   },
   {
    "start": "2027-01-25",
    "nazwa": "T4",
    "blok": "SIŁA: deload",
    "krok": 4,
-   "cel": "Mniej serii, ta sama trudność. Ułóż 4 baldy pod symulację."
+   "cel": "Mniej serii, ta sama trudność. Próba w Mistress before Sister. Ułóż 4 baldy pod symulację."
   },
   {
    "start": "2027-02-01",
    "nazwa": "T5",
    "blok": "MOC",
    "krok": 1,
-   "cel": "Symulacja łatwiejsza niż oryginał."
+   "cel": "Pierwsza symulacja Ali Baby, łatwiejsza niż oryginał."
   },
   {
    "start": "2027-02-08",
@@ -74,14 +74,14 @@
    "nazwa": "T8",
    "blok": "MOC: deload + retest",
    "krok": 4,
-   "cel": "Sprawdź dostęp do jaskini i wilgoć."
+   "cel": "Lżej i retest w SOB. Próba w Mistress before Sister. Sprawdź dostęp do jaskini."
   },
   {
    "start": "2027-03-01",
    "nazwa": "T9",
    "blok": "SYMULACJE",
    "krok": 1,
-   "cel": "Jest sucho? Linki w skale zamiast na panelu."
+   "cel": "Wytrzymałość 2 razy: CZW i ND. Jest sucho? Linki w skale zamiast na panelu."
   },
   {
    "start": "2027-03-08",
@@ -156,72 +156,72 @@
   "2027-01-02": "TEST żelazo",
   "2027-01-03": "wolne",
   "2027-01-04": "wolne",
-  "2027-01-05": "Kilter + siłka A",
+  "2027-01-05": "Limit + siłka A",
   "2027-01-06": "wolne",
-  "2027-01-07": "Interwały + siłka B",
+  "2027-01-07": "Statyka + biodra",
   "2027-01-08": "wolne",
-  "2027-01-09": "Palce z pinem + siłka",
-  "2027-01-10": "Lekko: biodra (opcja)",
+  "2027-01-09": "Palce z pinem + siłka B",
+  "2027-01-10": "Interwały + ACT",
   "2027-01-11": "wolne",
-  "2027-01-12": "Kilter + siłka A",
+  "2027-01-12": "Limit + siłka A",
   "2027-01-13": "wolne",
-  "2027-01-14": "Interwały + siłka B",
+  "2027-01-14": "Statyka + biodra",
   "2027-01-15": "wolne",
-  "2027-01-16": "Palce z pinem + siłka",
-  "2027-01-17": "Lekko: biodra (opcja)",
+  "2027-01-16": "Palce z pinem + siłka B",
+  "2027-01-17": "Interwały + ACT",
   "2027-01-18": "wolne",
-  "2027-01-19": "Kilter + siłka A",
+  "2027-01-19": "Limit + siłka A",
   "2027-01-20": "wolne",
-  "2027-01-21": "Interwały + siłka B",
+  "2027-01-21": "Statyka + biodra",
   "2027-01-22": "wolne",
-  "2027-01-23": "Palce z pinem + siłka",
-  "2027-01-24": "Lekko: biodra (opcja)",
+  "2027-01-23": "Palce z pinem + siłka B",
+  "2027-01-24": "Interwały + ACT",
   "2027-01-25": "wolne",
-  "2027-01-26": "Kilter + siłka A",
+  "2027-01-26": "Limit + siłka A",
   "2027-01-27": "wolne",
-  "2027-01-28": "Interwały + siłka B",
+  "2027-01-28": "Statyka + biodra",
   "2027-01-29": "wolne",
-  "2027-01-30": "Palce z pinem + siłka",
-  "2027-01-31": "Lekko: biodra (opcja)",
+  "2027-01-30": "Palce z pinem + siłka B",
+  "2027-01-31": "Interwały + ACT",
   "2027-02-01": "wolne",
-  "2027-02-02": "Kilter limit",
+  "2027-02-02": "Limit + siłka A (moc)",
   "2027-02-03": "wolne",
-  "2027-02-04": "Symulacja 4 części",
+  "2027-02-04": "Statyka + biodra",
   "2027-02-05": "wolne",
-  "2027-02-06": "Palce + waga + szmata (moc)",
-  "2027-02-07": "Statyka + pośladki (moc)",
+  "2027-02-06": "Palce z pinem + siłka B (moc)",
+  "2027-02-07": "Symulacja + ACT",
   "2027-02-08": "wolne",
-  "2027-02-09": "Kilter limit",
+  "2027-02-09": "Limit + siłka A (moc)",
   "2027-02-10": "wolne",
-  "2027-02-11": "Symulacja 4 części",
+  "2027-02-11": "Statyka + biodra",
   "2027-02-12": "wolne",
-  "2027-02-13": "Palce + waga + szmata (moc)",
-  "2027-02-14": "Statyka + pośladki (moc)",
+  "2027-02-13": "Palce z pinem + siłka B (moc)",
+  "2027-02-14": "Symulacja + ACT",
   "2027-02-15": "wolne",
-  "2027-02-16": "Kilter limit",
+  "2027-02-16": "Limit + siłka A (moc)",
   "2027-02-17": "wolne",
-  "2027-02-18": "Symulacja 4 części",
+  "2027-02-18": "Statyka + biodra",
   "2027-02-19": "wolne",
-  "2027-02-20": "Palce + waga + szmata (moc)",
-  "2027-02-21": "Statyka + pośladki (moc)",
+  "2027-02-20": "Palce z pinem + siłka B (moc)",
+  "2027-02-21": "Symulacja + ACT",
   "2027-02-22": "wolne",
-  "2027-02-23": "Kilter limit",
+  "2027-02-23": "Limit + siłka A (moc)",
   "2027-02-24": "wolne",
-  "2027-02-25": "Symulacja 4 części",
+  "2027-02-25": "Statyka + biodra",
   "2027-02-26": "wolne",
   "2027-02-27": "RETEST",
-  "2027-02-28": "Statyka lekko",
+  "2027-02-28": "Lekko: haczenia + mobility",
   "2027-03-01": "wolne",
   "2027-03-02": "Kilter krótko",
   "2027-03-03": "wolne",
-  "2027-03-04": "Symulacja 4 części",
+  "2027-03-04": "Symulacja + ACT",
   "2027-03-05": "wolne",
   "2027-03-06": "Siła krótko",
   "2027-03-07": "Linki ciągiem",
   "2027-03-08": "wolne",
   "2027-03-09": "Kilter krótko",
   "2027-03-10": "wolne",
-  "2027-03-11": "Symulacja 4 części",
+  "2027-03-11": "Symulacja + ACT",
   "2027-03-12": "wolne",
   "2027-03-13": "Siła krótko",
   "2027-03-14": "Linki ciągiem",
@@ -247,11 +247,11 @@
   "2027-04-03": "ATAK w skale",
   "2027-04-04": "Drugi dzień w skale",
   "2027-04-05": "wolne",
-  "2027-04-06": "Kilter limit",
+  "2027-04-06": "Limit + siłka A (moc)",
   "2027-04-07": "wolne",
-  "2027-04-08": "Symulacja 4 części",
+  "2027-04-08": "Symulacja + ACT",
   "2027-04-09": "wolne",
-  "2027-04-10": "Palce + waga + szmata",
+  "2027-04-10": "Palce z pinem + siłka B (moc)",
   "2027-04-11": "wolne",
   "2027-04-12": "wolne",
   "2027-04-13": "Siła krótko",
@@ -279,286 +279,6 @@
   "2026-12-25": "wolne"
  },
  "sesje": {
-  "Kilter limit": [
-   [
-    "Rozgrzewka",
-    "25#min",
-    "25#min",
-    "25#min",
-    "25#min"
-   ],
-   [
-    "Kilter 1–4 prób",
-    "75#min",
-    "75#min",
-    "90#min",
-    "45#min"
-   ],
-   [
-    "Haczenia i kolana",
-    "15#min",
-    "15#min",
-    "15#min",
-    "10#min"
-   ],
-   [
-    "Biodra krótko",
-    "10#min",
-    "10#min",
-    "10#min",
-    "10#min"
-   ]
-  ],
-  "Interwały 10:10": [
-   [
-    "Rozgrzewka",
-    "20#min",
-    "20#min",
-    "20#min",
-    "20#min"
-   ],
-   [
-    "Interwały 10:10",
-    "2#× 10 baldów",
-    "2#× 10 baldów",
-    "3#× 10 baldów",
-    "1#× 10 baldów, trudniej"
-   ],
-   [
-    "BHP barki i nadgarstki",
-    "2#× 15",
-    "2#× 15",
-    "2#× 15",
-    "2#× 15"
-   ],
-   [
-    "Biodra rozkrok",
-    "20#min",
-    "20#min",
-    "20#min",
-    "10#min"
-   ]
-  ],
-  "Palce + waga + szmata": [
-   [
-    "Rozgrzewka",
-    "25#min",
-    "25#min",
-    "25#min",
-    "25#min"
-   ],
-   [
-    "Zrywanie listwy",
-    "3#× 5 na rękę",
-    "3#× 5 na rękę",
-    "4#× 5 na rękę",
-    "2#× 5 na rękę"
-   ],
-   [
-    "Pełna waga",
-    "3#× 2 po 2 s",
-    "3#× 3 po 2 s",
-    "3#× 4 po 2 s",
-    "2#× 2 po 2 s"
-   ],
-   [
-    "Szmata płynnie",
-    "4#× 1 na rękę",
-    "4#× 1 na rękę",
-    "5#× 1 na rękę",
-    "2#× 1 na rękę"
-   ],
-   [
-    "Podciąganie z ciężarem",
-    "3#× 3",
-    "3#× 3",
-    "4#× 3",
-    "2#× 3"
-   ],
-   [
-    "Uginanie młotkowe",
-    "2#× 6",
-    "3#× 6",
-    "3#× 6",
-    "1#× 6"
-   ],
-   [
-    "Wyciskanie żołnierskie",
-    "3#× 5",
-    "3#× 5",
-    "3#× 4",
-    "1#× 3"
-   ]
-  ],
-  "Statyka + pośladki": [
-   [
-    "Rozgrzewka",
-    "25#min",
-    "25#min",
-    "25#min",
-    "25#min"
-   ],
-   [
-    "Baldy statycznie",
-    "40#min",
-    "40#min",
-    "50#min",
-    "20#min"
-   ],
-   [
-    "Wiosło w wadze",
-    "3#× 4",
-    "3#× 5",
-    "3#× 6",
-    "2#× 4"
-   ],
-   [
-    "Martwy ciąg",
-    "3#× 5",
-    "3#× 5",
-    "3#× 4",
-    "1#× 3"
-   ],
-   [
-    "Hip thrust jednonóż",
-    "3#× 8 na nogę",
-    "3#× 8 na nogę",
-    "3#× 8 na nogę",
-    "2#× 8 na nogę"
-   ],
-   [
-    "Wyciskanie leżąc",
-    "3#× 3–5 szybko",
-    "3#× 3–5 szybko",
-    "3#× 3–5 szybko",
-    "1#× 3–5 szybko"
-   ]
-  ],
-  "Symulacja 4 części": [
-   [
-    "Rozgrzewka",
-    "20#min",
-    "20#min",
-    "20#min",
-    "20#min"
-   ],
-   [
-    "Symulacja 4 części",
-    "2#× 12 wstawek",
-    "2#× 12 wstawek",
-    "2#× 12, trudniej",
-    "1#× 12, trudniej"
-   ],
-   [
-    "BHP barki i nadgarstki",
-    "2#× 15",
-    "2#× 15",
-    "2#× 15",
-    "2#× 15"
-   ],
-   [
-    "Biodra rozkrok",
-    "20#min",
-    "20#min",
-    "20#min",
-    "10#min"
-   ]
-  ],
-  "Palce + waga + szmata (moc)": [
-   [
-    "Rozgrzewka",
-    "25#min",
-    "25#min",
-    "25#min",
-    "25#min"
-   ],
-   [
-    "Zrywanie listwy",
-    "4#× 5 na rękę",
-    "4#× 5 na rękę",
-    "5#× 5 na rękę",
-    "2#× 5 na rękę"
-   ],
-   [
-    "Pełna waga",
-    "3#× 2 po 3 s",
-    "3#× 3 po 3 s",
-    "3#× 2 po 4 s",
-    "2#× 2 po 2 s"
-   ],
-   [
-    "Szmata ze wskoku",
-    "3#× 3 na rękę",
-    "3#× 3 na rękę",
-    "4#× 3 na rękę",
-    "2#× 3 na rękę"
-   ],
-   [
-    "Podciąganie z ciężarem",
-    "3#× 3",
-    "4#× 3",
-    "4#× 3",
-    "2#× 3"
-   ],
-   [
-    "Uginanie młotkowe",
-    "3#× 6",
-    "3#× 6",
-    "3#× 6",
-    "1#× 6"
-   ],
-   [
-    "Wyciskanie żołnierskie",
-    "3#× 3",
-    "3#× 3",
-    "4#× 3",
-    "2#× 3"
-   ]
-  ],
-  "Statyka + pośladki (moc)": [
-   [
-    "Rozgrzewka",
-    "25#min",
-    "25#min",
-    "25#min",
-    "25#min"
-   ],
-   [
-    "Baldy statycznie",
-    "40#min",
-    "50#min",
-    "50#min",
-    "20#min"
-   ],
-   [
-    "Wiosło w wadze",
-    "3#× 4, trudniej",
-    "3#× 5",
-    "3#× 6",
-    "2#× 4"
-   ],
-   [
-    "Martwy ciąg",
-    "3#× 3",
-    "3#× 3",
-    "4#× 3",
-    "2#× 3"
-   ],
-   [
-    "Uginanie nóg na piłce",
-    "3#× 8",
-    "3#× 8",
-    "3#× 8",
-    "2#× 8"
-   ],
-   [
-    "Wyciskanie leżąc",
-    "3#× 3–5 szybko",
-    "4#× 3–5 szybko",
-    "4#× 3–5 szybko",
-    "2#× 3–5 szybko"
-   ]
-  ],
   "Kilter krótko": [
    [
     "Rozgrzewka",
@@ -591,14 +311,14 @@
   ],
   "Siła krótko": [
    [
-    "Rozgrzewka",
-    "25#min",
-    "25#min",
-    "25#min",
-    "25#min"
+    "Rozgrzewka na siłce",
+    "15#min",
+    "15#min",
+    "15#min",
+    "15#min"
    ],
    [
-    "Zrywanie listwy",
+    "Palce z pinem",
     "3#× 5 na rękę",
     "3#× 5 na rękę",
     "2#× 5 na rękę",
@@ -866,89 +586,6 @@
     "10#min"
    ]
   ],
-  "TEST 1": [
-   [
-    "Rozgrzewka",
-    "25#min",
-    "25#min",
-    "25#min",
-    "25#min"
-   ],
-   [
-    "Test: zwis 7 s",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę"
-   ],
-   [
-    "Test: szmata",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę"
-   ]
-  ],
-  "TEST 2": [
-   [
-    "Rozgrzewka",
-    "25#min",
-    "25#min",
-    "25#min",
-    "25#min"
-   ],
-   [
-    "Test: zrywanie listwy",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę"
-   ],
-   [
-    "Test: 4 baldy Kilter",
-    "ile z 4",
-    "ile z 4",
-    "ile z 4",
-    "ile z 4"
-   ]
-  ],
-  "TEST 3": [
-   [
-    "Rozgrzewka",
-    "20#min",
-    "20#min",
-    "20#min",
-    "20#min"
-   ],
-   [
-    "Test: waga i rozkrok",
-    "max sekund, potem cm",
-    "max sekund, potem cm",
-    "max sekund, potem cm",
-    "max sekund, potem cm"
-   ],
-   [
-    "Test: podciąganie 3RM",
-    "max kg",
-    "max kg",
-    "max kg",
-    "max kg"
-   ],
-   [
-    "Martwy ciąg",
-    "ustal kg na 3 × 5",
-    "ustal kg na 3 × 5",
-    "ustal kg na 3 × 5",
-    "ustal kg na 3 × 5"
-   ],
-   [
-    "Wyciskanie leżąc",
-    "ustal kg na szybkie 3–5",
-    "ustal kg na szybkie 3–5",
-    "ustal kg na szybkie 3–5",
-    "ustal kg na szybkie 3–5"
-   ]
-  ],
   "RETEST": [
    [
     "Rozgrzewka",
@@ -977,6 +614,13 @@
     "max na rękę",
     "max na rękę",
     "max na rękę"
+   ],
+   [
+    "Test: przyblok",
+    "max sekund na rękę",
+    "max sekund na rękę",
+    "max sekund na rękę",
+    "max sekund na rękę"
    ],
    [
     "Test: podciąganie 3RM",
@@ -1053,6 +697,13 @@
     "max na rękę"
    ],
    [
+    "Test: przyblok",
+    "max sekund na rękę",
+    "max sekund na rękę",
+    "max sekund na rękę",
+    "max sekund na rękę"
+   ],
+   [
     "Test: podciąganie 3RM",
     "max kg",
     "max kg",
@@ -1067,7 +718,7 @@
     "10#min"
    ]
   ],
-  "Kilter + siłka A": [
+  "Limit + siłka A": [
    [
     "Rozgrzewka",
     "25#min",
@@ -1077,10 +728,17 @@
    ],
    [
     "Limit: 2 trudne baldy",
-    "45#min",
+    "40#min",
     "45#min",
     "45#min",
     "30#min"
+   ],
+   [
+    "Haczenia i kolana",
+    "15#min",
+    "15#min",
+    "15#min",
+    "10#min"
    ],
    [
     "Pełna waga",
@@ -1097,27 +755,27 @@
     "1#× 3–5 szybko"
    ]
   ],
-  "Interwały + siłka B": [
+  "Statyka + biodra": [
    [
     "Rozgrzewka",
-    "20#min",
-    "20#min",
-    "20#min",
+    "25#min",
+    "25#min",
+    "25#min",
+    "25#min"
+   ],
+   [
+    "Baldy statycznie",
+    "35#min",
+    "40#min",
+    "50#min",
     "20#min"
    ],
    [
-    "Interwały 10:10",
-    "2#× 10 baldów",
-    "2#× 10 baldów",
-    "2#× 10 baldów",
-    "1#× 10 baldów"
-   ],
-   [
-    "Martwy ciąg",
-    "3#× 5",
-    "3#× 5",
-    "3#× 4",
-    "1#× 3"
+    "Blok i dotknięcie",
+    "2#× 4 na stronę",
+    "3#× 4 na stronę",
+    "3#× 5 na stronę",
+    "2#× 4 na stronę"
    ],
    [
     "Wyciskanie żołnierskie",
@@ -1127,14 +785,14 @@
     "1#× 3"
    ],
    [
-    "ACT: barki i prostowniki",
-    "10#min",
-    "10#min",
-    "10#min",
+    "Biodra rozkrok",
+    "20#min",
+    "20#min",
+    "20#min",
     "10#min"
    ]
   ],
-  "Palce z pinem + siłka": [
+  "Palce z pinem + siłka B": [
    [
     "Rozgrzewka na siłce",
     "15#min",
@@ -1164,11 +822,18 @@
     "2#× 3"
    ],
    [
-    "Hip thrust jednonóż",
-    "3#× 8 na nogę",
-    "3#× 8 na nogę",
-    "3#× 8 na nogę",
-    "2#× 8 na nogę"
+    "Martwy ciąg",
+    "3#× 5",
+    "3#× 5",
+    "3#× 4",
+    "1#× 3"
+   ],
+   [
+    "Uginanie nóg na piłce",
+    "2#× 8",
+    "3#× 8",
+    "3#× 8",
+    "2#× 8"
    ],
    [
     "ACT: barki i prostowniki",
@@ -1178,12 +843,151 @@
     "10#min"
    ]
   ],
-  "Lekko: biodra (opcja)": [
+  "Interwały + ACT": [
    [
-    "Biodra rozkrok",
+    "Rozgrzewka",
     "20#min",
     "20#min",
     "20#min",
+    "20#min"
+   ],
+   [
+    "Interwały 10:10",
+    "1#× 10 baldów",
+    "2#× 10 baldów",
+    "2#× 10 baldów",
+    "1#× 10 baldów"
+   ],
+   [
+    "ACT: barki i prostowniki",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ],
+   [
+    "Biodra krótko",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
+  ],
+  "Limit + siłka A (moc)": [
+   [
+    "Rozgrzewka",
+    "25#min",
+    "25#min",
+    "25#min",
+    "25#min"
+   ],
+   [
+    "Limit: 2 trudne baldy",
+    "45#min",
+    "45#min",
+    "50#min",
+    "30#min"
+   ],
+   [
+    "Haczenia i kolana",
+    "15#min",
+    "15#min",
+    "15#min",
+    "10#min"
+   ],
+   [
+    "Pełna waga",
+    "3#× 2 po 3 s",
+    "3#× 3 po 3 s",
+    "3#× 2 po 4 s",
+    "2#× 2 po 2 s"
+   ],
+   [
+    "Wyciskanie leżąc",
+    "3#× 3–5 szybko",
+    "4#× 3–5 szybko",
+    "4#× 3–5 szybko",
+    "2#× 3–5 szybko"
+   ]
+  ],
+  "Palce z pinem + siłka B (moc)": [
+   [
+    "Rozgrzewka na siłce",
+    "15#min",
+    "15#min",
+    "15#min",
+    "15#min"
+   ],
+   [
+    "Palce z pinem",
+    "3#× 5 na rękę",
+    "3#× 5 na rękę",
+    "4#× 5 na rękę",
+    "2#× 5 na rękę"
+   ],
+   [
+    "Szmata ze wskoku",
+    "3#× 3 na rękę",
+    "3#× 3 na rękę",
+    "4#× 3 na rękę",
+    "2#× 3 na rękę"
+   ],
+   [
+    "Podciąganie z ciężarem",
+    "3#× 3",
+    "4#× 3",
+    "4#× 3",
+    "2#× 3"
+   ],
+   [
+    "Martwy ciąg",
+    "3#× 3",
+    "3#× 3",
+    "4#× 3",
+    "2#× 3"
+   ],
+   [
+    "Uginanie młotkowe",
+    "2#× 6",
+    "3#× 6",
+    "3#× 6",
+    "1#× 6"
+   ],
+   [
+    "ACT: barki i prostowniki",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
+  ],
+  "Symulacja + ACT": [
+   [
+    "Rozgrzewka",
+    "20#min",
+    "20#min",
+    "20#min",
+    "20#min"
+   ],
+   [
+    "Symulacja 4 części",
+    "2#× 12 wstawek",
+    "2#× 12 wstawek",
+    "2#× 12, trudniej",
+    "1#× 12 wstawek"
+   ],
+   [
+    "ACT: barki i prostowniki",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ],
+   [
+    "Biodra krótko",
+    "10#min",
+    "10#min",
+    "10#min",
     "10#min"
    ]
   ]
@@ -1206,7 +1010,7 @@
    "grupa": "Limit",
    "stale": "N",
    "przerwa": "do pełna",
-   "jak": "3 baldy z każdej trudności, w górę. Wstawiasz się, gdy możesz powalczyć. Szukaj ruchów z haczeniem i blokiem. Koniec, gdy brak skóry albo mocy. Zapis: KILTER.",
+   "jak": "3 baldy z każdej trudności, w górę. Wstawiasz się, gdy możesz powalczyć. Szukaj ruchów z haczeniem i blokiem. Koniec, gdy brak skóry albo mocy.",
    "zrodlo": "MATI",
    "Brak sił": "20–30 min łatwo albo dom",
    "Mało czasu": "POL",
@@ -1223,7 +1027,7 @@
    "zrodlo": "Styl Ali Baby wg Ł. Dudka, dawka ⚠",
    "Brak sił": "X",
    "Mało czasu": "X",
-   "Boli palec": "Tylko duże chwyty i bez bólu",
+   "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
    "odniesienie": ""
@@ -1245,7 +1049,7 @@
    "grupa": "Rozkrok",
    "stale": "N",
    "przerwa": "30–60 s",
-   "jak": "Po kolei: Cossack 3 × 4, półszpagat 3 × 30 s na stronę, horse stance 3 × 30 s, szeroki rozkrok 3 × 30 s, Copenhagen 2 × 2 × 15 s. Szczegóły: BIODRA.",
+   "jak": "Po kolei: Cossack 3 × 4, półszpagat 3 × 30 s na stronę, horse stance 3 × 30 s, szeroki rozkrok 3 × 30 s, Copenhagen 2 × 2 × 15 s.",
    "zrodlo": "LATTICE",
    "Brak sił": "X",
    "Mało czasu": "X",
@@ -1310,7 +1114,7 @@
    "grupa": "Palce",
    "stale": "N",
    "przerwa": "3–4 min",
-   "jak": "Listwa ok. 20 mm, łokieć zablokowany. 5 s ciągniesz samymi palcami, 5 s luzu. Na świeżo, zaraz po rozgrzewce. Zapis: PALCE.",
+   "jak": "Listwa ok. 20 mm, łokieć zablokowany. 5 s ciągniesz samymi palcami, 5 s luzu. Na świeżo, zaraz po rozgrzewce.",
    "zrodlo": "MATI, objętość ścięta ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1362,7 +1166,7 @@
    "grupa": "Podciąganie",
    "stale": "N",
    "przerwa": "3 min",
-   "jak": "Obie ręce, 1 powtórzenie zapasu. Nie spadasz na proste ręce. Zapis: SIŁA.",
+   "jak": "Obie ręce, 1 powtórzenie zapasu. Nie spadasz na proste ręce.",
    "zrodlo": "LATTICE",
    "Brak sił": "X",
    "Mało czasu": "X",
@@ -1388,7 +1192,7 @@
    "grupa": "Wyciskanie",
    "stale": "N",
    "przerwa": "2–3 min",
-   "jak": "1 powtórzenie zapasu. Zapis: SIŁA.",
+   "jak": "1 powtórzenie zapasu.",
    "zrodlo": "MATI",
    "Brak sił": "X",
    "Mało czasu": "X",
@@ -1401,7 +1205,7 @@
    "grupa": "Wyciskanie",
    "stale": "N",
    "przerwa": "2–3 min",
-   "jak": "Lżej, ale jak najszybciej. Zwalniasz = koniec serii. Zapis: SIŁA.",
+   "jak": "Lżej, ale jak najszybciej. Zwalniasz = koniec serii.",
    "zrodlo": "MATI",
    "Brak sił": "X",
    "Mało czasu": "X",
@@ -1414,8 +1218,8 @@
    "grupa": "Statyka",
    "stale": "N",
    "przerwa": "3–4 min",
-   "jak": "Beastmaker albo panel. Trudno, ale zero dynamiki. Chwyt trzymasz 5–7 s, gdy ustawiasz ciało. Palce 3 na 5 lub gorzej = duże chwyty.",
-   "zrodlo": "MATI, trochę krócej ⚠",
+   "jak": "Twój minus nr 1, dlatego na świeżo. Panel albo Beastmaker, zero dynamiki. Chwyt trzymasz 5–7 s, gdy ustawiasz ciało. Wybieraj ustawienia z wysoką nogą. T1–T2 duże chwyty, od T3 mniejsze, tylko gdy palec jest czysty.",
+   "zrodlo": "MATI, dobór chwytów ⚠",
    "Brak sił": "20 min łatwo albo dom",
    "Mało czasu": "POL",
    "Boli palec": "X",
@@ -1453,7 +1257,7 @@
    "grupa": "Martwy ciąg",
    "stale": "N",
    "przerwa": "3–5 min",
-   "jak": "Ciężko, ale technicznie. 1–2 powtórzenia zapasu. Chwyt męczy palec? Paski. Zapis: SIŁA.",
+   "jak": "Ciężko, ale technicznie. 1–2 powtórzenia zapasu. Chwyt męczy palec? Paski.",
    "zrodlo": "MATI, HÖRST",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1531,7 +1335,7 @@
    "grupa": "Skały",
    "stale": "N",
    "przerwa": "10 min",
-   "jak": "Najpierw patenty i trudne miejsca, potem łączysz części. Postęp wpisz w CELE (najdłuższy link).",
+   "jak": "Najpierw patenty i trudne miejsca, potem łączysz części. Najdłuższy link wpisz w Cele.",
    "zrodlo": "⚠",
    "Brak sił": "CALE",
    "Mało czasu": "CALE",
@@ -1570,7 +1374,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Jednorącz, 20 mm, half crimp. Dokładasz kg, aż nie utrzymasz 7 s. Tylko przy palcach 4–5 na 5. Wynik: TESTY.",
+   "jak": "Jednorącz, 20 mm, half crimp. Dokładasz kg, aż nie utrzymasz 7 s. Tylko przy palcach 4–5 na 5. Wynik wpisz niżej.",
    "zrodlo": "MATI, HÖRST",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1583,7 +1387,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Czyste powtórzenia z prostej ręki, bez bujania. Każda ręka osobno. Wynik: TESTY.",
+   "jak": "Czyste powtórzenia z prostej ręki, bez bujania. Każda ręka osobno. Wynik wpisz niżej.",
    "zrodlo": "zasada z TESTY ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1596,7 +1400,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–4 min",
-   "jak": "Jak na treningu, dokładasz kg, aż nie utrzymasz 5 s. Wynik: TESTY.",
+   "jak": "Jak na treningu, dokładasz kg, aż nie utrzymasz 5 s. Wynik wpisz niżej.",
    "zrodlo": "MATI ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1609,7 +1413,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "do pełna",
-   "jak": "Po 5–6 godzinach od palców. 4 stałe baldy na granicy, max 3 próby na bald. Wynik: TESTY.",
+   "jak": "Po 5–6 godzinach od palców. 4 stałe baldy na granicy, max 3 próby na bald. Wynik wpisz niżej.",
    "zrodlo": "PLAN ZIMA ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1622,7 +1426,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Max kg na 3 czyste powtórzenia, obie ręce. Wynik: TESTY.",
+   "jak": "Max kg na 3 czyste powtórzenia, obie ręce. Wynik wpisz niżej.",
    "zrodlo": "PLAN ZIMA",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1635,7 +1439,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Waga: 3 próby, liczy się najlepsza. Potem rozkrok na ciepło: cm między piętami. Wynik: TESTY.",
+   "jak": "Waga: 3 próby, liczy się najlepsza. Potem rozkrok na ciepło: cm między piętami. Wynik wpisz niżej.",
    "zrodlo": "LATTICE (pomiar), HÖRST",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1648,7 +1452,7 @@
    "grupa": "Palce",
    "stale": "N",
    "przerwa": "3–5 min",
-   "jak": "Przenośna krawądka 20 mm, pin i talerze. Prosta ręka, aktywny bark, podnosisz nogami kilka cm i trzymasz ok. 3 s. Ręce na zmianę. T1: ok. 50% szacowanego maksa, ma być łatwo. Od T2 cięższe tylko, gdy palec jest czysty w trakcie i następnego dnia, wtedy zostaw 1 powtórzenie zapasu. Czujesz palec? Zostajesz na lekko albo odpuszczasz.",
+   "jak": "Przenośna krawądka 20 mm, pin i talerze. Prosta ręka, aktywny bark, podnosisz nogami kilka cm i trzymasz ok. 3 s. Ręce na zmianę. T1: ok. 50% szacowanego maksa, ma być łatwo. Od T2 cięższe tylko, gdy palec jest czysty w trakcie i następnego dnia, wtedy zostaw 1 powtórzenie zapasu. Czujesz palec? Zostajesz na lekko albo odpuszczasz. Od T5 możesz zejść na mniejszą krawądkę z mniejszym ciężarem, bo na 20 mm jesteś mocny.",
    "zrodlo": "HÖRST (3 × 5, ok. 3 s), HOOPER (start od 50%), warunek palca ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1661,7 +1465,7 @@
    "grupa": "Limit",
    "stale": "N",
    "przerwa": "3–5 min",
-   "jak": "Dwa trudne baldy w różnym stylu albo jeden, jeśli to projekt. Ok. 20 min i 4–6 dobrych prób na bald. Wybieraj takie z haczeniem. Dwie słabsze próby z rzędu = koniec. Palec czuły = zero krawądek.",
+   "jak": "Dwa trudne baldy albo jeden, jeśli to projekt. Ok. 20 min i 4–6 dobrych prób na bald. Jeden na małych krawądkach (tylko przy czystym palcu), drugi statyczny albo z wysoką nogą. Dwie słabsze próby z rzędu = koniec.",
    "zrodlo": "MOJA GEAR (próby i czas), dwa baldy zamiast 3–4 bo jest siłka ⚠",
    "Brak sił": "20–30 min łatwo albo dom",
    "Mało czasu": "POL",
@@ -1693,6 +1497,32 @@
    "Mało czasu": "X",
    "Boli palec": "Prostowniki tylko bez bólu",
    "Boli łokieć lub bark": "Tylko bez bólu",
+   "Chory": "X",
+   "odniesienie": ""
+  },
+  "Blok i dotknięcie": {
+   "grupa": "Blok",
+   "stale": "N",
+   "przerwa": "3 min",
+   "jak": "Blokujesz jedną ręką, druga zatrzymuje się 2 s tuż nad następnym chwytem. Duże chwyty, bark aktywny. Zmieniaj kąt: wysoko, 90 stopni, nisko.",
+   "zrodlo": "HÖRST",
+   "Brak sił": "X",
+   "Mało czasu": "CALE",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "odniesienie": ""
+  },
+  "Test: przyblok": {
+   "grupa": "Test",
+   "stale": "T",
+   "przerwa": "3–5 min",
+   "jak": "Drążek całą dłonią. Wciągasz się oburącz do 90 stopni w łokciu, puszczasz jedną rękę i trzymasz. Sekundy, aż łokieć zacznie się otwierać. Jedna dobra próba na rękę. Boli łokieć albo bark? Nie robisz.",
+   "zrodlo": "test własny ⚠, ćwiczenie HÖRST",
+   "Brak sił": "X",
+   "Mało czasu": "CALE",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
    "Chory": "X",
    "odniesienie": ""
   }
@@ -1745,7 +1575,7 @@
    "jak w planie",
    "Klamy, oble, krawędzie. Zero małych listewek.",
    "⚠",
-   "T",
+   "N",
    "N"
   ],
   [
@@ -2305,7 +2135,7 @@
    "jak w planie",
    "Klamy i oble, blok 2–3 s, zero krawądek.",
    "⚠",
-   "T",
+   "N",
    "N"
   ],
   [
@@ -2505,7 +2335,7 @@
    "jak w planie",
    "Duże ruchy, haczenia, zero krawądek.",
    "⚠",
-   "T",
+   "N",
    "N"
   ],
   [
@@ -2597,6 +2427,126 @@
    "ACT, str. 27, serie ⚠",
    "T",
    "N"
+  ],
+  [
+   "Limit",
+   "Jeden trudny bald",
+   "mało czasu",
+   "20 min",
+   "Jeden bald, 4–6 dobrych prób, pełny odpoczynek.",
+   "MOJA GEAR",
+   "N",
+   "N"
+  ],
+  [
+   "Limit",
+   "Fun na dużych chwytach",
+   "zmęczony, ale chcesz się ruszyć",
+   "30 min",
+   "Łatwiejsze baldy, różne style, zero krawądek.",
+   "MATI, czas ⚠",
+   "N",
+   "N"
+  ],
+  [
+   "Statyka",
+   "Wolne wspinanie po klamach",
+   "zmęczony",
+   "20 min",
+   "Łatwy panel, każdy ruch na 3 s, cicho stawiasz stopy.",
+   "⚠",
+   "N",
+   "N"
+  ],
+  [
+   "Interwały",
+   "Ciągłe łatwe wspinanie",
+   "zmęczony",
+   "2 × 6–8 min",
+   "Łatwe ruchy bez schodzenia, pompa max 3 na 10. 4 min przerwy.",
+   "PLAN ZIMA",
+   "N",
+   "N"
+  ],
+  [
+   "Interwały",
+   "Jedna seria",
+   "mało czasu",
+   "1 × 10 baldów",
+   "10 baldów, start co minutę. I do domu.",
+   "MATI",
+   "N",
+   "N"
+  ],
+  [
+   "Symulacja",
+   "Jedna seria",
+   "mało czasu albo zmęczony",
+   "1 × 12 wstawek",
+   "3 przejścia, start co minutę. Technika ma się nie sypać.",
+   "MATI",
+   "N",
+   "N"
+  ],
+  [
+   "Palce",
+   "Jedna seria z pinem",
+   "mało czasu",
+   "1 × 5 na rękę",
+   "Najpierw 2 serie rozgrzewkowe, potem jedna robocza.",
+   "⚠",
+   "N",
+   "N"
+  ],
+  [
+   "Blok",
+   "Blokady jednorącz",
+   "nie masz wolnej ściany",
+   "2–3 × 2 na rękę",
+   "Wciągasz się oburącz, puszczasz jedną, trzymasz i wolno w dół do 120°.",
+   "HÖRST",
+   "T",
+   "N"
+  ],
+  [
+   "Blok",
+   "Campus statycznie",
+   "palce 5 na 5",
+   "3–4 serie",
+   "Duże listwy, 1-2-3 z zatrzymaniem 2–3 s, bez przeskoków.",
+   "PLAN ZIMA, serie ⚠",
+   "N",
+   "N"
+  ],
+  [
+   "Blok",
+   "Łopatki jednorącz",
+   "zmęczony",
+   "3 × 5 na rękę",
+   "Zwis na jednej ręce, ruszasz tylko łopatką. 1 min przerwy.",
+   "LATTICE",
+   "T",
+   "N"
+  ],
+  [
+   "Martwy ciąg",
+   "Jedna ciężka seria",
+   "mało czasu",
+   "1 × 5",
+   "2 serie rozgrzewkowe, potem jedna robocza z zapasem 1–2.",
+   "⚠",
+   "T",
+   "N"
+  ],
+  [
+   "Podciąganie",
+   "Podciąganie z gumą na przedramionach",
+   "zmęczony",
+   "2 × 6–12",
+   "Bez ciężaru. Mała guma tuż pod łokciami, łokcie blisko ciała.",
+   "ACT, str. 23",
+   "T",
+   "N"
   ]
  ],
  "zasady": {
@@ -2610,5 +2560,112 @@
   "Chory": "Gorączka, kaszel, klatka albo ból mięśni: wolne. Sam katar: to, co niżej, bardzo lekko.",
   "Deload": "Ta sama trudność, połowa serii, bez maxów. W tygodniach lżejszych jest już wliczony.",
   "Po przerwie": "Połowa serii, wysiłek 6–7 na 10, zero maxów. Tak robisz pierwszy tydzień po powrocie."
+ },
+ "cele": {
+  "mocne": [
+   "Kompresja i ściski",
+   "Palce na 20 mm: 18 s jednorącz z +10 kg"
+  ],
+  "minusy": [
+   {
+    "n": "Statyka i przyblok",
+    "co": "Baldy statycznie, blok i dotknięcie, waga",
+    "kiedy": "CZW na świeżo, WT"
+   },
+   {
+    "n": "Biodra i wysoka noga",
+    "co": "Zestaw Rozkrok, ustawienia z wysoką nogą",
+    "kiedy": "CZW, ND"
+   },
+   {
+    "n": "Małe krawądki",
+    "co": "Jeden bald limitowy na krawądkach, od T5 mniejsza krawądka z pinem",
+    "kiedy": "WT, SOB"
+   },
+   {
+    "n": "Długie baldy pod Ali Babę",
+    "co": "Interwały, od T5 symulacja, od T9 linki",
+    "kiedy": "ND, od T9 też CZW"
+   }
+  ],
+  "male": [
+   {
+    "id": "waga",
+    "n": "Waga",
+    "teraz": "2 s",
+    "t8": "3–4 s",
+    "t17": "3 razy po 5 s",
+    "test": "Test: waga i rozkrok"
+   },
+   {
+    "id": "szmata",
+    "n": "Szmata",
+    "teraz": "robisz, ale ciężko",
+    "t8": "płynnie z małą pomocą",
+    "t17": "2–4 powtórzenia na rękę",
+    "test": "Test: szmata"
+   },
+   {
+    "id": "blok",
+    "n": "Przyblok na jednej ręce",
+    "teraz": "zmierz w teście",
+    "t8": "kilka sekund więcej",
+    "t17": "pewny blok na projekcie",
+    "test": "Test: przyblok"
+   },
+   {
+    "id": "rozkrok",
+    "n": "Rozkrok i wysoka noga",
+    "teraz": "zmierz w teście",
+    "t8": "więcej cm niż w teście",
+    "t17": "stopa wyżej, biodra bliżej ściany",
+    "test": "Test: waga i rozkrok"
+   },
+   {
+    "id": "mistress",
+    "n": "Mistress before Sister (Kilter)",
+    "teraz": "nie ruszone",
+    "t8": "próby w T4 i T8",
+    "t17": "top",
+    "test": ""
+   }
+  ],
+  "duze": [
+   {
+    "id": "dist_ext",
+    "n": "Disturbia extension",
+    "w": "8A+/8B",
+    "kiedy": "T11–T13",
+    "o": "25 ruchów, sprawdzian przed Ali Babą"
+   },
+   {
+    "id": "dist",
+    "n": "Disturbia",
+    "w": "8B",
+    "kiedy": "T11–T13",
+    "o": "Krótsza i mocniejsza, przyblok na małych krawądkach"
+   },
+   {
+    "id": "ali",
+    "n": "Ali Baba",
+    "w": "8B+",
+    "kiedy": "T15–T17 albo jesień",
+    "o": "Ponad 40 ruchów, stromo, dużo haczenia. Sprawdź dostęp i wilgoć do końca lutego"
+   },
+   {
+    "id": "fenix",
+    "n": "Fénixovy slzy",
+    "w": "8a+",
+    "kiedy": "wiosna",
+    "o": "Sklapsko, plan B gdy jaskinia mokra albo zamknięta"
+   },
+   {
+    "id": "iluzja",
+    "n": "Iluzja",
+    "w": "8a",
+    "kiedy": "kiedy się trafi",
+    "o": "Szybki cel na dobry humor"
+   }
+  ]
  }
 }
