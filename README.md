@@ -12,4 +12,4 @@ Wspinaczkowa appka treningowa: check-in, tryb treningu, timer na chwyto, sezon, 
 2. `python3 src/build.py` składa `index.html`.
 3. Podbij numer cache w `sw.js`, inaczej telefon nie zobaczy zmian.
 
-Czcionka Archivo (OFL), ikony Lucide (ISC). Grafika skały: własny render (`src/rock.c`).
+Czcionki Archivo i Courier Prime (OFL), ikony Lucide (ISC). Grafika skały: własny render (`src/glaz.c`, potem `src/post.py`).

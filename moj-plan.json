@@ -764,6 +764,13 @@
     "2#× 5 na rękę"
    ],
    [
+    "Toe hook: kettlebell",
+    "2#× 12 na nogę",
+    "3#× 12 na nogę",
+    "3#× 12 na nogę",
+    "2#× 12 na nogę"
+   ],
+   [
     "Szmata płynnie",
     "4#× 1 na rękę",
     "4#× 1 na rękę",
@@ -887,6 +894,13 @@
     "3#× 5 na rękę",
     "4#× 5 na rękę",
     "2#× 5 na rękę"
+   ],
+   [
+    "Toe hook: kettlebell",
+    "3#× 8 na nogę",
+    "3#× 8 na nogę",
+    "3#× 8 na nogę",
+    "2#× 8 na nogę"
    ],
    [
     "Szmata ze wskoku",
@@ -1841,6 +1855,38 @@
     [
      "Przerwa",
      "1–2 min"
+    ]
+   ]
+  },
+  "Toe hook: kettlebell": {
+   "grupa": "Haczenia",
+   "stale": "N",
+   "odniesienie": "",
+   "Brak sił": "X",
+   "Mało czasu": "CALE",
+   "Boli palec": "CALE",
+   "Boli łokieć lub bark": "CALE",
+   "Chory": "X",
+   "przerwa": "",
+   "min": 1,
+   "jak": "Siedzisz na skrzyni albo ławce, noga zwisa. Rączka kettla leży na grzbiecie stopy, blisko palców. Ciągniesz palce do piszczeli, potem kolano do siebie. 1 s na górze i wolno w dół. But na nodze, kettle nisko nad podłogą. Robisz to między seriami palców, więc nie zabiera czasu.",
+   "zrodlo": "THE CLIMBING DOCTOR (kettle na palcach stóp), ruch dobrany przez Ciebie. Dawka ⚠",
+   "ile": [
+    [
+     "Ruch",
+     "palce do piszczeli, potem kolano do siebie"
+    ],
+    [
+     "Góra",
+     "1 s"
+    ],
+    [
+     "Ciężar",
+     "start lekko, bez bujania"
+    ],
+    [
+     "Kiedy",
+     "między seriami palców"
     ]
    ]
   }
@@ -3476,7 +3522,7 @@
   },
   "Palce z pinem + siłka B": {
    "g": "Siłka przy ściance",
-   "j": "Krawądka z ziemi, szmata, podciąganie i martwy. Zero ściany."
+   "j": "Krawądka z ziemi, a w przerwach kettle na palcach stóp. Potem szmata, podciąganie i martwy. Zero ściany."
   },
   "Interwały + ACT": {
    "g": "Panel, nie Kilter",
@@ -3488,7 +3534,7 @@
   },
   "Palce z pinem + siłka B (moc)": {
    "g": "Siłka przy ściance",
-   "j": "Mniejsza krawądka, szmata ze wskoku i cięższe serie."
+   "j": "Mniejsza krawądka i kettle na palcach stóp. Potem szmata ze wskoku i cięższe serie."
   },
   "Symulacja + ACT": {
    "g": "Panel, nie Kilter",
@@ -3506,5 +3552,34 @@
    "g": "Siłka przy ściance",
    "j": "Ustalasz kg na start. To nie są maksy."
   }
+ },
+ "rano": {
+  "n": "Mobilka rano",
+  "min": 8,
+  "cel": 5,
+  "opis": "8 minut, 5 razy w tygodniu, przez 8 tygodni to samo. Rano jesteś sztywny, więc bez szarpania. Ciągnie tak, boli nie. Zrobiona rano? Wieczorem możesz odpuścić Biodra krótko.",
+  "zr": "CLIMBING DOCTOR, HÖRST, LATTICE, HOOPER. Zestaw i 5 razy w tygodniu ⚠",
+  "lista": [
+   [
+    "Rozruch",
+    "10 przysiadów, 10 krążeń bioder na stronę"
+   ],
+   [
+    "Żaba",
+    "3 × 30 s, biodra do tyłu, plecy proste"
+   ],
+   [
+    "Motylek",
+    "10 s, chwila luzu, 30 s"
+   ],
+   [
+    "Wysoka noga",
+    "2 × 30 s na stronę, stopa wysoko, biodro do ściany"
+   ],
+   [
+    "Palce",
+    "10 razy na rękę: pięść, haczyk, litera L, wyprost"
+   ]
+  ]
  }
 }

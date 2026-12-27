@@ -3,7 +3,7 @@ import re,os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 core=open('core.js').read()
 js=open('app.js').read();css=open('app.css').read()
-names=sorted(set(re.findall(r"ic\('([a-z0-9-]+)'\)",js))|set(re.findall(r"'(flame|calendar-days|timer|chart-no-axes-column|target|gauge|mountain|hand-grab|dumbbell|repeat|leaf|moon|check|battery-medium|clock|hand|triangle-alert|bed|undo-2|plus|minus|flag|play)'",js)))
+names=sorted(set(re.findall(r"ic\('([a-z0-9-]+)'\)",js))|set(re.findall(r"'(flame|calendar-days|timer|chart-no-axes-column|target|gauge|mountain|hand-grab|dumbbell|repeat|leaf|moon|check|battery-medium|clock|hand|triangle-alert|bed|undo-2|plus|minus|flag|play|sunrise)'",js)))
 sym=''
 for n in names:
     s=open(f'ikony/{n}.svg').read();s=re.sub(r'<!--.*?-->','',s,flags=re.S);inner=re.search(r'<svg[^>]*>(.*)</svg>',s,re.S).group(1)
@@ -15,7 +15,7 @@ head='''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#10182c">
+<meta name="theme-color" content="#121211">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Trening">

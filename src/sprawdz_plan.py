@@ -33,6 +33,8 @@ for i in list(P['dni'])+list(P['zmiany']):
     if ses(i)!='wolne' and ses(i) not in S:E(f'{i}: nieznana sesja {ses(i)}')
 for n,c in C.items():
     if c['grupa'] in('Statyka','Limit','Haczenia','Interwały','Symulacja','Blok') and not c.get('ile'):E(f'{n}: ściana bez liczby ruchów, prób i przerw')
+R=P.get('rano')
+if not R or not R.get('zr') or not R.get('lista'):E('Mobilka rano bez listy albo źródła')
 # 2. tydzień, odpoczynek, deload
 bez=0
 for w in P['tygodnie']:
