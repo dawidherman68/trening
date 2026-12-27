@@ -226,7 +226,7 @@ function vHist(){const d=doneDays().reverse(),since=d.filter(i=>S.days[i].koniec
   if(since>=4)h+=ostrz(`Masz ${ile(since,'trening','treningi','treningów')} bez kopii. Są tylko w tym telefonie.`);
   if(d.length)h+=`<button class="main" style="margin-top:16px" data-a="copy7">${ic('copy')}Kopiuj 7 dni dla Claude</button>`;else h+=pusto('Jeszcze pusto','Zakończ pierwszy trening, a pojawi się tutaj.');
   h+=d.map(i=>{const k=S.days[i].koniec;return`<details class="item" style="padding:4px 0"><summary><span><b style="color:var(--txt)">${esc(k.sesja)}</b><br>${dayName(i)} ${dm(i)}, palec ${esc(k.palec)}/10, energia ${esc(k.energia)}/5</span>${ic('chevron-down')}</summary><p style="white-space:pre-line">${esc(summary(i))}</p><div class="row"><button data-a="copy" data-v="${i}">${ic('copy')}Kopiuj</button><button data-a="day" data-v="${i}">Otwórz</button></div></details>`}).join('');
-  return h+`<h2>Kopia</h2><p class="dim">Wpisy są tylko w tym telefonie. Usunięcie ikonki je kasuje.</p><div class="row"><button data-a="export">${ic('download')}Zrób kopię</button><button data-a="pick">${ic('upload')}Wczytaj</button></div>`}
+  return h+vKopia()}
 /* ---- cele ---- */
 const STAT=['nie ruszone','próbuję','ruchy zrobione','robię linki','zrobione'];
 function vCele(){return tabsy('cele',[['cele','Cele'],['slabe','Słabe strony']])+(seg.cele==='slabe'?vSlabe():vCeleL())}
@@ -345,7 +345,8 @@ function fin(){const k=rec(cur).koniec,w=week(cur),x=wk(monday(cur)),z=k.cw.filt
 /* ---- akcje ---- */
 let tto;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;try{if(t.showPopover){t.hidePopover();t.showPopover()}}catch(e){}clearTimeout(tto);tto=setTimeout(()=>{t.hidden=true;try{t.hidePopover()}catch(e){}},3500)}
 async function copy(txt){try{await navigator.clipboard.writeText(txt);toast('Skopiowane. Wklej do Claude.');return true}catch(e){const a=document.createElement('textarea');a.value=txt;($('#sheet').open?$('#sheet'):document.body).append(a);a.select();const ok=document.execCommand('copy');a.remove();toast(ok?'Skopiowane. Wklej do Claude.':'Nie dało się skopiować. Spróbuj jeszcze raz.');return ok}}
-async function exportAll(){const name=`trening-kopia-${today()}.json`,txt=JSON.stringify({typ:'trening-kopia',wersja:2,plan:S.plan,days:S.days,timers:S.timers,goals:S.goals,baldy:S.baldy,lzej:S.lzej,cele:S.cele}),f=new File([txt],name,{type:'application/json'});
+const kopiaTxt=()=>JSON.stringify({typ:'trening-kopia',wersja:2,plan:S.plan,days:S.days,timers:S.timers,goals:S.goals,baldy:S.baldy,lzej:S.lzej,cele:S.cele});
+async function exportAll(){const name=`trening-kopia-${today()}.json`,txt=kopiaTxt(),f=new File([txt],name,{type:'application/json'});
   try{if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f]});else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}S.backup=Date.now();save();render(true);toast('Kopia gotowa.')}catch(e){if(e.name!=='AbortError')toast('Kopia się nie udała.')}}
 const obj=x=>x&&typeof x==='object'&&!Array.isArray(x),num=(x,a,b)=>typeof x==='number'&&x>=a&&x<=b,DT=/^\d{4}-\d\d-\d\d$/;
 const okPlan=p=>obj(p)&&(p.opisy===undefined||obj(p.opisy))&&obj(p.cel)&&DT.test(p.cel.data)&&Array.isArray(p.tygodnie)&&p.tygodnie.length>0&&p.tygodnie.every(t=>DT.test(t.start))&&obj(p.dni)&&obj(p.zmiany)&&obj(p.sesje)&&Object.values(p.sesje).every(Array.isArray)&&obj(p.cwiczenia)&&Array.isArray(p.zamienniki)&&obj(p.zasady);
@@ -355,10 +356,41 @@ const okGoals=g=>obj(g)?Object.fromEntries(Object.entries(g).filter(([,v])=>obj(
 const okCele=o=>obj(o)?Object.fromEntries(Object.entries(o).filter(([k,v])=>/^[a-z0-9_]{1,30}$/.test(k)&&obj(v)).map(([k,v])=>{const q={};if(v.del)q.del=1;if(['g','p','k'].includes(v.p))q.p=v.p;for(const z in CPOL)if(typeof v[z]==='string')q[z]=v[z].slice(0,CPOL[z]);return[k,q]}).filter(([k,q])=>k[0]!=='u'||q.n||q.del)):{};
 const okLzej=o=>obj(o)?Object.fromEntries(Object.keys(o).filter(k=>DT.test(k)).map(k=>[k,1])):{};
 const okBaldy=a=>Array.isArray(a)?a.filter(b=>obj(b)&&num(b.id,0,1e14)&&DT.test(b.d)&&WYC.includes(b.w)&&WYN.some(x=>x[0]===b.r)&&num(b.p,1,99)&&GDZ.includes(b.g)&&Array.isArray(b.st)).map(b=>({id:b.id,d:b.d,n:String(b.n||''),w:b.w,r:b.r,p:b.p,g:b.g,st:b.st.filter(s=>STYL.includes(s)),o:String(b.o||'')})):[];
-function importFile(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.style.display='none';document.body.append(i);i.onchange=async()=>{const f=i.files[0];i.remove();if(!f)return;const old=S;try{const j=JSON.parse(await f.text());
+function wczytaj(txt){const old=S;try{const j=JSON.parse(txt);
     if(j.typ==='trening-plan'&&okPlan(j))S={...S,plan:j};
-    else if(j.typ==='trening-kopia'&&okPlan(j.plan)&&okDays(j.days)){if(Object.keys(S.days).length&&!confirm('Kopia zastąpi wpisy w telefonie. Wczytać?'))return;S={plan:j.plan,days:j.days,backup:Date.now(),timers:okTimers(j.timers),goals:okGoals(j.goals),baldy:okBaldy(j.baldy),lzej:okLzej(j.lzej),cele:okCele(j.cele)}}
-    else throw 0;cfg=ask=null;tab='dzis';cur=today();render();if(save())toast('Wczytane.')}catch(e){S=old;render();toast('To nie jest plik planu ani kopii.')}};i.click()}
+    else if(j.typ==='trening-kopia'&&okPlan(j.plan)&&okDays(j.days)){if(Object.keys(S.days).length&&!confirm('Kopia zastąpi wpisy w telefonie. Wczytać?'))return false;S={plan:j.plan,days:j.days,backup:Date.now(),timers:okTimers(j.timers),goals:okGoals(j.goals),baldy:okBaldy(j.baldy),lzej:okLzej(j.lzej),cele:okCele(j.cele)}}
+    else throw 0;cfg=ask=null;tab='dzis';cur=today();render();if(save())toast('Wczytane.');return true}catch(e){S=old;render();toast('To nie jest plik planu ani kopii.');return false}}
+/* ---- kopia na prywatnym GitHubie ----
+   Token leży w osobnym kluczu: nie trafia do pliku kopii ani do tekstów dla Claude. CSP wpuszcza tylko to jedno repo. */
+const GHR='dawidherman68/trening-dane',GHU='https://api.github.com/repos/'+GHR,GHK='trening.gh',GHNEW='https://github.com/settings/personal-access-tokens/new?name=trening-kopia&description=Kopie+z+appki+Trening&expires_in=180&contents=write';
+let GH=null,ghBusy=null;try{const g=JSON.parse(localStorage.getItem(GHK));if(obj(g)&&typeof g.t==='string')GH=g}catch(e){}
+const ghSave=()=>{try{GH?localStorage.setItem(GHK,JSON.stringify(GH)):localStorage.removeItem(GHK);return true}catch(e){return false}};
+const ghStan=()=>JSON.stringify([S.days,S.timers,S.goals,S.baldy,S.lzej,S.cele]);
+const odcisk=t=>{let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h+'.'+t.length};
+const b64=t=>{const u=new TextEncoder().encode(t);let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s)};
+const GHE={siec:'Brak zasięgu. Wyślę przy następnym otwarciu.',401:'Token nie działa albo wygasł. Odłącz i wklej nowy.',403:'GitHub odmówił. Token musi mieć Contents: Read and write.',404:'Token nie widzi repo trening-dane. Wybierz je w Only select repositories.',publ:'Repo trening-dane jest publiczne! Nic nie wysłałem. Ustaw je na Private.'};
+const ghMsg=e=>GHE[e]||`GitHub zwrócił błąd ${esc(e)}. Spróbuję później.`;
+async function gh(t,path,o={}){let q;try{q=await fetch(GHU+path,{method:o.method||'GET',body:o.body,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout?AbortSignal.timeout(20000):undefined,headers:{Authorization:'Bearer '+t,Accept:o.raw?'application/vnd.github.raw+json':'application/vnd.github+json'}})}catch(e){throw'siec'}
+  if(q.ok)return o.raw?q.text():q.json();if(q.status===404&&o.brak)return null;throw q.status}
+const ghPriv=async t=>{const r=await gh(t,'');if(r.private!==true)throw'publ'};
+async function ghPut(t,path,txt,msg){for(let k=0;;k++){const old=await gh(t,'/contents/'+path,{brak:1});try{return await gh(t,'/contents/'+path,{method:'PUT',body:JSON.stringify({message:msg,content:b64(txt),...(old?{sha:old.sha}:{})})})}catch(e){if(k||e!==409&&e!==422)throw e}}}
+/* pustego telefonu nie wysyłam, żeby nie przykryć dobrej kopii */
+function ghWyslij(recznie){if(!GH||!S.plan)return Promise.resolve(false);if(ghBusy)return ghBusy;const st=odcisk(ghStan());
+  if(!Object.keys(S.days).length&&!S.baldy.length){if(recznie)toast('Nie ma jeszcze czego wysłać.');return Promise.resolve(false)}
+  if(st===GH.h&&!recznie)return Promise.resolve(false);const g=GH;
+  ghBusy=(async()=>{let ok=false;try{await ghPriv(g.t);await ghPut(g.t,`kopie/trening-kopia-${today()}.json`,kopiaTxt(),'Kopia '+today());ok=true;if(GH===g){g.h=st;g.at=S.backup=Date.now();delete g.e;save()}}catch(e){if(GH===g)g.e=typeof e==='number'||typeof e==='string'?e:'?'}
+    if(GH===g)ghSave();ghBusy=null;if(tab==='prog'&&seg.prog==='hist'&&!shOn&&PL===null)render(true);if(recznie)toast(ok?'Kopia jest na GitHubie.':ghMsg(g.e));else if(!ok&&g.e!=='siec')toast(ghMsg(g.e));return ok})();return ghBusy}
+function vKopia(){const k=`<div class="row"><button data-a="export">${ic('download')}Plik kopii</button><button data-a="pick">${ic('upload')}Wczytaj plik</button></div>`;
+  if(!GH)return`<h2>Kopia</h2><p class="dim">Wpisy są tylko w tym telefonie. Usunięcie ikonki je kasuje.</p><button class="wide" style="margin:12px 0 10px" data-a="ghon">${ic('upload')}Włącz kopię na GitHubie</button>`+k;
+  const d=GH.at?new Date(GH.at):null,czeka=odcisk(ghStan())!==GH.h&&(Object.keys(S.days).length||S.baldy.length);
+  return`<h2>Kopia na GitHubie</h2>${GH.e?ostrz(ghMsg(GH.e)):''}<p class="dim">${d?`Ostatnia: ${dm(iso(d))}, ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}.`:'Połączone, pierwsza kopia poleci po treningu.'} ${czeka&&d?'Są nowe zmiany, polecą po treningu albo przy otwarciu appki.':'Wysyła się sama po treningu.'}</p><div class="row" style="margin-bottom:10px"><button data-a="ghsend">${ic('upload')}Wyślij teraz</button><button data-a="ghlist">${ic('download')}Przywróć</button></div>${k}<button class="ghost" style="padding-left:0" data-a="ghoff">${ic('trash-2')}Odłącz GitHuba</button>`}
+function shGh(){sheet('Kopia na GitHubie',`<ol class="kroki"><li>Otwórz stronę tokena. Nazwa, termin i dostęp do plików wpiszą się same.</li><li><b>Repository access:</b> wybierz Only select repositories i zaznacz tylko <b>trening-dane</b>.</li><li>Kliknij Generate token i skopiuj go.</li><li>Wróć tutaj i wklej.</li></ol><a class="btn wide" href="${GHNEW}" target="_blank" rel="noopener noreferrer">Otwórz stronę tokena</a><label for="ght" style="margin-top:16px">Token</label><input id="ght" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="github_pat_…"><p class="dim" style="margin:10px 0">Zostaje w tym telefonie. Nie wklejaj go do Claude ani nigdzie indziej.</p><button class="main" data-a="ghgo">Połącz i sprawdź</button>`,'gh')}
+async function ghPolacz(b){const t=$('#ght').value.trim();if(/^gh[a-z]_/.test(t))return toast('To stary typ tokena z dostępem do wszystkiego. Zrób Fine-grained.');if(!/^github_pat_\w{20,}$/.test(t))return toast('To nie wygląda na token. Zaczyna się od github_pat_.');
+  b.disabled=true;b.textContent='Sprawdzam…';try{await ghPriv(t);await ghPut(t,'polaczenie.txt','Appka połączona '+today()+'\n','Test połączenia');GH={t};if(!ghSave()){GH=null;throw'zapis'}$('#ght').value='';shX();render(true);toast('Połączone.');await ghWyslij()}catch(e){toast(e==='siec'?'Nie mogę połączyć się z GitHubem. Sprawdź zasięg.':e==='zapis'?'Telefon nie zapisał tokena.':e===401?'GitHub nie zna tego tokena. Skopiuj go jeszcze raz.':ghMsg(e));b.disabled=false;b.textContent='Połącz i sprawdź'}}
+async function shGhList(){sheet('Przywróć z GitHuba','<p class="dim">Szukam kopii…</p>','ghl');try{const l=await gh(GH.t,'/contents/kopie',{brak:1}),n=(Array.isArray(l)?l:[]).map(x=>String(x.name)).filter(x=>/^trening-kopia-\d{4}-\d\d-\d\d\.json$/.test(x)).sort().reverse().slice(0,12);if(shOn!=='ghl')return;
+  sheet('Przywróć z GitHuba',n.length?`<p class="dim">Zastąpi wszystko, co masz teraz w telefonie.</p>${n.map(x=>`<button class="wide" style="margin-top:10px" data-a="ghget" data-v="${x}">${dayName(x.slice(14,24))} ${dm(x.slice(14,24))}.${x.slice(14,18)}</button>`).join('')}`:'<p>Nie ma jeszcze żadnej kopii.</p>','ghl')}catch(e){if(shOn==='ghl'){shX();toast(ghMsg(e))}}}
+async function ghWczytaj(n){try{const t=await gh(GH.t,'/contents/kopie/'+n,{raw:1});shX();if(wczytaj(t)){GH.h=odcisk(ghStan());ghSave();syncPlan()}}catch(e){toast(ghMsg(e))}}
+function importFile(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.style.display='none';document.body.append(i);i.onchange=async()=>{const f=i.files[0];i.remove();if(f)wczytaj(await f.text())};i.click()}
 function setDay(i,s){const r=mut(i);unpair(i);if(s===planned(i))delete r.zmiana;else r.zmiana=s}
 function unpair(i){const r=mut(i),p=r.para;delete r.para;if(p&&rec(p).para===i)delete S.days[p].para}
 function zamien(a,b){if(rec(a).koniec||rec(b).koniec){toast('Jeden z tych dni jest już zrobiony.');return false}const x=session(a),y=session(b);setDay(a,y);setDay(b,x);mut(a).para=b;mut(b).para=a;save();const w=warnings(a).concat(warnings(b));toast(w[0]||'Zamienione.');return true}
@@ -381,10 +413,11 @@ const A={
   f:b=>{form[b.dataset.k]=+b.dataset.v;shForm()},fm:b=>{form.min=Math.max(5,Math.min(480,form.min+ +b.dataset.v));shForm()},
   savef:()=>{if([form.rpe,form.palec,form.energia].includes(null))return toast('Kliknij jeszcze wysiłek, palec i energię.');const v=view(cur),x=sub(cur);
     mut(cur).koniec={...form,at:Date.now(),sesja:v.ses,stan:v.stan,tydz:v.w?v.w.nazwa:'',cw:v.ex.map(e=>{const p=prog(e);return{n:e.name,z:e.sub,s:e.skip,p:e.dose,t:p.n,d:p.d,v:e.skip?'':(x.vals||{})[e.nr]||'',cz:e.skip?'':(x.cz||{})[e.nr]||''}})};
-    form=null;stopT();shX();PL=null;$('#pl').hidden=true;document.body.classList.remove('pl');const ok=save();render();if(ok)fin()},
+    form=null;stopT();shX();PL=null;$('#pl').hidden=true;document.body.classList.remove('pl');const ok=save();render();if(ok)fin();ghWyslij()},
   finx:()=>{$('#fin').hidden=true;$('#fin').innerHTML='';unwake()},
   copy:b=>copy(summary(b.dataset.v)),copy7:()=>{const from=add(today(),-6),d=doneDays().filter(i=>i>=from);if(!d.length)return toast('W ostatnich 7 dniach pusto.');copy(d.map(summary).join('\n\n'))},
   export:exportAll,pick:importFile,
+  ghon:shGh,ghgo:ghPolacz,ghsend:()=>{toast('Wysyłam…');ghWyslij(true)},ghlist:shGhList,ghget:b=>ghWczytaj(b.dataset.v),ghoff:()=>{if(!confirm('Odłączyć? Kopie na GitHubie zostają. Token skasuj też na GitHubie.'))return;GH=null;ghSave();render(true);toast('Odłączone.')},
   foto:shFoto,foton:()=>{shX();fotoWybierz()},fotox:async()=>{foto=null;await fotoZapisz();shX();render();toast('Głaz wrócił.')},foto0:async()=>{foto=FOTO0;await fotoZapisz();shX();render()},
   rano:()=>{const q=mut(today());if(q.rano)delete q.rano;else q.rano=1;ranoOn=false;save();render(true);toast(q.rano?'Mobilka zaliczona.':'Cofnięte.')},
   brak:b=>{const i=b.dataset.v,k=b.dataset.k,q=mut(i);if(q.brak===k)delete q.brak;else q.brak=k;save();render(true);if($('#sheet').open)shPrzeg(monday(i));toast(!q.brak?'Powód usunięty.':k==='palec'?'Zapisane. Palec boli dalej? Zaznacz to dziś w check-inie.':k==='chory'?'Zapisane. Pierwszy trening po chorobie rób na połowie serii.':'Zapisane. Nic nie nadrabiasz.')},
@@ -418,5 +451,6 @@ document.addEventListener('change',e=>{const c=e.target.dataset.c,v=e.target.val
 document.addEventListener('toggle',e=>{const i=e.target.dataset&&e.target.dataset.id;if(i)e.target.open?open.add(i):open.delete(i)},true);
 async function syncPlan(){if(!location.protocol.startsWith('http'))return;try{const q=await fetch('moj-plan.json',{cache:'no-store'});if(!q.ok)return;const j=await q.json();if(j.typ!=='trening-plan'||!okPlan(j)||JSON.stringify(j)===JSON.stringify(S.plan))return;const first=!S.plan;S.plan=j;save();if(!shOn&&!cfg&&!R)render(!first);toast(first?'Plan wczytany.':'Plan zaktualizowany. Wpisy bez zmian.');if(first&&navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}catch(e){}}
 S.timers=okTimers(S.timers);S.goals=okGoals(S.goals);S.baldy=okBaldy(S.baldy);S.lzej=okLzej(S.lzej);S.cele=okCele(S.cele);fotoStart();
-render();syncPlan();
+render();syncPlan();ghWyslij();
+addEventListener('online',()=>ghWyslij());document.addEventListener('visibilitychange',()=>{if(!document.hidden)ghWyslij()});
 if('serviceWorker'in navigator&&location.protocol.startsWith('http')){const had=!!navigator.serviceWorker.controller;let re=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!re&&!R&&!T&&!shOn&&!cfg&&PL===null){re=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{})}

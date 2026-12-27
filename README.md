@@ -1,6 +1,6 @@
 # Trening
 
-Wspinaczkowa appka treningowa: check-in, tryb treningu, timer na chwyto, sezon, deloady, słabe strony, postęp, baldy i cele. Działa offline, wpisy zostają w telefonie.
+Wspinaczkowa appka treningowa: check-in, tryb treningu, timer na chwyto, sezon, deloady, słabe strony, postęp, baldy i cele. Działa offline, wpisy zostają w telefonie. Po podłączeniu tokena kopia leci do prywatnego repo `trening-dane`. Token jest tylko w telefonie, nigdy w tym repo.
 
 ## Zmiana planu
 1. Popraw `moj-plan.json`.
