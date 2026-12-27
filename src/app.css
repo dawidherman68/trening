@@ -132,3 +132,8 @@ nav{left:0;right:0;bottom:0;max-width:none;background:#0b0b0a;-webkit-backdrop-f
 .hero.sm:after{background:linear-gradient(180deg,rgba(11,11,10,.3) 0,transparent 30%,transparent 46%,rgba(18,18,17,.88) 76%,var(--bg) 96%)}
 .ex.wz{border-left:7px solid var(--acc);padding-left:12px}.ex.wz.fin{border-left-color:var(--ok)}
 .hero .topb>span:first-child{background:rgba(11,11,10,.78);padding:3px 8px;text-shadow:none}
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.podglad{position:relative;height:230px;overflow:hidden}
+.hero>svg.plama{inset:auto 16px auto auto;top:calc(64px + var(--st));width:74px;height:58px}
+.hero .topb{gap:8px}.cam{margin-left:auto;width:44px;min-height:44px;padding:0;background:rgba(11,11,10,.62);order:2}.topb .dl{margin-left:auto}.topb .dl+.cam{margin-left:0}
+input[type=range]{padding:0;border:0;background:none;accent-color:var(--acc)}
+.hero:has(.foto){height:calc(380px + var(--st))}
