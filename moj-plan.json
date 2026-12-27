@@ -609,6 +609,13 @@
     "max sekund, potem cm"
    ],
    [
+    "Test: L-sit",
+    "max sekund",
+    "max sekund",
+    "max sekund",
+    "max sekund"
+   ],
+   [
     "Test: szmata",
     "max na rękę",
     "max na rękę",
@@ -628,6 +635,13 @@
     "max kg",
     "max kg",
     "max kg"
+   ],
+   [
+    "Test: zwis na drążku",
+    "max sekund",
+    "max sekund",
+    "max sekund",
+    "max sekund"
    ]
   ],
   "Limit + siłka A": [
@@ -984,6 +998,13 @@
     "max sekund, potem cm"
    ],
    [
+    "Test: L-sit",
+    "max sekund",
+    "max sekund",
+    "max sekund",
+    "max sekund"
+   ],
+   [
     "Test: szmata",
     "max na rękę",
     "max na rękę",
@@ -1063,6 +1084,13 @@
     "ustal kg na 3 × 8",
     "ustal kg na 3 × 8",
     "ustal kg na 3 × 8"
+   ],
+   [
+    "Test: zwis na drążku",
+    "max sekund",
+    "max sekund",
+    "max sekund",
+    "max sekund"
    ],
    [
     "Biodra krótko",
@@ -1705,7 +1733,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Max kg na 3 czyste powtórzenia, obie ręce. Wynik wpisz niżej. Drążek całą dłonią. Czujesz palec? Koniec testu.",
+   "jak": "Ile kg dołożysz na 3 czyste powtórzenia, obie ręce. Wpisz dołożone kg i swoją wagę, appka przeliczy punkty. Drążek całą dłonią. Czujesz palec? Koniec testu.",
    "zrodlo": "PLAN ZIMA",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -2039,6 +2067,32 @@
      "T1, T4 i T8"
     ]
    ]
+  },
+  "Test: L-sit": {
+   "grupa": "Test",
+   "stale": "T",
+   "przerwa": "3 min",
+   "jak": "Zwis na drążku, nogi proste i poziomo. Jedna próba na maksa, liczysz do momentu, gdy pięty opadną. Potrzebne tylko, gdy wagę trzymasz krócej niż 5 s.",
+   "zrodlo": "MAGNUS MIDTBØ, 9c test (progi punktów)",
+   "Brak sił": "X",
+   "Mało czasu": "CALE",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "odniesienie": ""
+  },
+  "Test: zwis na drążku": {
+   "grupa": "Test",
+   "stale": "T",
+   "przerwa": "",
+   "jak": "Ostatnie ćwiczenie dnia. Gruby drążek całą dłonią, bez magnezjowania w trakcie i bez zmiany rąk. Jedna próba na czas. Tylko przy czystym palcu, a gdy poczujesz go w trakcie, od razu schodzisz. Zawsze możesz to zrobić dopiero w T8.",
+   "zrodlo": "MAGNUS MIDTBØ, 9c test (progi punktów). Warunek palca ⚠",
+   "Brak sił": "X",
+   "Mało czasu": "CALE",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "odniesienie": ""
   }
  },
  "zamienniki": [
@@ -3710,7 +3764,7 @@
   },
   "TEST 3: żelazo": {
    "g": "Siłka przy ściance",
-   "j": "Ustalasz kg na start. To nie są maksy."
+   "j": "Ustalasz kg na start, to nie są maksy. Na koniec zwis na drążku, jeśli palec jest czysty."
   },
   "Stałe baldy + siłka A": {
    "g": "Kilter albo panel, potem siłka",
