@@ -25,7 +25,7 @@
    "nazwa": "T1",
    "blok": "SIŁA",
    "krok": 1,
-   "cel": "Lekki start. Palce ok. 50%, ustal kg z zapasem."
+   "cel": "Lekki start. Wybierz 3 stałe baldy. Palce ok. 50%, ustal kg z zapasem."
   },
   {
    "start": "2027-01-11",
@@ -46,7 +46,7 @@
    "nazwa": "T4",
    "blok": "SIŁA: deload",
    "krok": 4,
-   "cel": "Mniej serii, ta sama trudność. Próba w Mistress before Sister. Ułóż 4 baldy pod symulację."
+   "cel": "Mniej serii, ta sama trudność. Powtórka 3 stałych baldów. Ułóż 4 baldy pod symulację."
   },
   {
    "start": "2027-02-01",
@@ -74,7 +74,7 @@
    "nazwa": "T8",
    "blok": "MOC: deload + retest",
    "krok": 4,
-   "cel": "Lżej i retest w SOB. Próba w Mistress before Sister. Sprawdź dostęp do jaskini."
+   "cel": "Lżej. WT 3 stałe baldy, SOB retest. Sprawdź dostęp do jaskini."
   },
   {
    "start": "2027-03-01",
@@ -156,7 +156,7 @@
   "2027-01-02": "TEST 3: żelazo",
   "2027-01-03": "wolne",
   "2027-01-04": "wolne",
-  "2027-01-05": "Limit + siłka A",
+  "2027-01-05": "Stałe baldy + siłka A",
   "2027-01-06": "wolne",
   "2027-01-07": "Statyka + biodra",
   "2027-01-08": "wolne",
@@ -177,7 +177,7 @@
   "2027-01-23": "Palce z pinem + siłka B",
   "2027-01-24": "Interwały + ACT",
   "2027-01-25": "wolne",
-  "2027-01-26": "Limit + siłka A",
+  "2027-01-26": "Stałe baldy + siłka A",
   "2027-01-27": "wolne",
   "2027-01-28": "Statyka + biodra",
   "2027-01-29": "wolne",
@@ -205,7 +205,7 @@
   "2027-02-20": "Palce z pinem + siłka B (moc)",
   "2027-02-21": "Symulacja + ACT",
   "2027-02-22": "wolne",
-  "2027-02-23": "Limit + siłka A (moc)",
+  "2027-02-23": "Stałe baldy + siłka A (moc)",
   "2027-02-24": "wolne",
   "2027-02-25": "Statyka + biodra (moc)",
   "2027-02-26": "wolne",
@@ -595,11 +595,11 @@
     "25#min"
    ],
    [
-    "Test: zrywanie listwy",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę"
+    "Test: pin 20 mm",
+    "3#× 5 na rękę",
+    "3#× 5 na rękę",
+    "3#× 5 na rękę",
+    "3#× 5 na rękę"
    ],
    [
     "Test: waga i rozkrok",
@@ -641,8 +641,8 @@
    [
     "Limit: 2 trudne baldy",
     "2#× 4 próby",
-    "2#× 5 prób",
-    "2#× 6 prób",
+    "2#× 4 próby",
+    "2#× 4 próby",
     "2#× 3 próby"
    ],
    [
@@ -817,7 +817,7 @@
    [
     "Interwały 10:10",
     "1#× 10 baldów",
-    "2#× 10 baldów",
+    "1#× 10 baldów",
     "2#× 10 baldów",
     "1#× 10 baldów"
    ],
@@ -847,8 +847,8 @@
    [
     "Limit: 2 trudne baldy",
     "2#× 5 prób",
-    "2#× 6 prób",
-    "2#× 6 prób",
+    "2#× 5 prób",
+    "2#× 5 prób",
     "2#× 3 próby"
    ],
    [
@@ -1070,6 +1070,94 @@
     "10#min",
     "10#min",
     "10#min"
+   ]
+  ],
+  "Stałe baldy + siłka A": [
+   [
+    "Rozgrzewka",
+    "25#min",
+    "25#min",
+    "25#min",
+    "25#min"
+   ],
+   [
+    "Limit: 3 stałe baldy",
+    "3#× 2 próby",
+    "3#× 2 próby",
+    "3#× 2 próby",
+    "3#× 2 próby"
+   ],
+   [
+    "Toe hook: zwis na stopach",
+    "3#× 6 s",
+    "3#× 8 s",
+    "4#× 8 s",
+    "2#× 8 s"
+   ],
+   [
+    "Heel hook: trzymanie pięty",
+    "2#× 4 na stronę",
+    "3#× 4 na stronę",
+    "3#× 4 na stronę",
+    "2#× 4 na stronę"
+   ],
+   [
+    "Pełna waga",
+    "3#× 2 po 2 s",
+    "3#× 3 po 2 s",
+    "3#× 4 po 2 s",
+    "2#× 2 po 2 s"
+   ],
+   [
+    "Wyciskanie leżąc",
+    "3#× 3–5 szybko",
+    "3#× 3–5 szybko",
+    "3#× 3–5 szybko",
+    "1#× 3–5 szybko"
+   ]
+  ],
+  "Stałe baldy + siłka A (moc)": [
+   [
+    "Rozgrzewka",
+    "25#min",
+    "25#min",
+    "25#min",
+    "25#min"
+   ],
+   [
+    "Limit: 3 stałe baldy",
+    "3#× 2 próby",
+    "3#× 2 próby",
+    "3#× 2 próby",
+    "3#× 2 próby"
+   ],
+   [
+    "Toe hook: zwis na stopach",
+    "3#× 10 s",
+    "4#× 10 s",
+    "4#× 10 s",
+    "2#× 10 s"
+   ],
+   [
+    "Toe hook w dachu",
+    "3#× 3 toe hooki",
+    "4#× 3 toe hooki",
+    "4#× 3 toe hooki",
+    "2#× 3 toe hooki"
+   ],
+   [
+    "Pełna waga",
+    "3#× 2 po 3 s",
+    "3#× 3 po 3 s",
+    "3#× 2 po 4 s",
+    "2#× 2 po 2 s"
+   ],
+   [
+    "Wyciskanie leżąc",
+    "3#× 3–5 szybko",
+    "4#× 3–5 szybko",
+    "4#× 3–5 szybko",
+    "2#× 3–5 szybko"
    ]
   ]
  },
@@ -1582,19 +1670,6 @@
    "Chory": "X",
    "odniesienie": ""
   },
-  "Test: zrywanie listwy": {
-   "grupa": "Test",
-   "stale": "T",
-   "przerwa": "3–4 min",
-   "jak": "Jak na treningu, dokładasz kg, aż nie utrzymasz 5 s. Wynik wpisz niżej.",
-   "zrodlo": "MATI ⚠",
-   "Brak sił": "X",
-   "Mało czasu": "CALE",
-   "Boli palec": "X",
-   "Boli łokieć lub bark": "X",
-   "Chory": "X",
-   "odniesienie": "2023: +10 do +20 kg"
-  },
   "Test: 4 baldy Kilter": {
    "grupa": "Test",
    "stale": "T",
@@ -1709,8 +1784,8 @@
    "grupa": "Blok",
    "stale": "N",
    "przerwa": "3 min",
-   "jak": "Blokujesz jedną ręką, druga zatrzymuje się 2 s tuż nad następnym chwytem. Duże chwyty, bark aktywny. Zmieniaj kąt: wysoko, 90 stopni, nisko.",
-   "zrodlo": "HÖRST",
+   "jak": "Blokujesz jedną ręką, druga zatrzymuje się 2 s tuż nad następnym chwytem. Jedna noga stoi wysoko, na wysokości biodra albo wyżej, biodro blisko ściany. Duże chwyty, bark aktywny. Zmieniaj kąt i nogę.",
+   "zrodlo": "HÖRST (blok i dotknięcie), wysoka noga ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
    "Boli palec": "X",
@@ -1721,6 +1796,10 @@
     [
      "Trzymasz",
      "2 s nad chwytem"
+    ],
+    [
+     "Noga",
+     "wysoko, na poziomie biodra"
     ],
     [
      "Kąt",
@@ -1887,6 +1966,59 @@
     [
      "Kiedy",
      "między seriami palców"
+    ]
+   ]
+  },
+  "Test: pin 20 mm": {
+   "grupa": "Test",
+   "stale": "T",
+   "przerwa": "3 min",
+   "jak": "Ta sama krawądka 20 mm co w T2, nie ta mniejsza. 3 serie po 5 na rękę, zostaje 1 powtórzenie zapasu. Zapisz kg z najlepszej czystej serii. Czujesz palec? Pomijasz test, forma poczeka.",
+   "zrodlo": "HÖRST (3 × 5 na pinie), porównanie z T2 ⚠",
+   "Brak sił": "X",
+   "Mało czasu": "CALE",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "odniesienie": "",
+   "porownaj": {
+    "cw": "Palce z pinem",
+    "tydz": "T2"
+   }
+  },
+  "Limit: 3 stałe baldy": {
+   "grupa": "Limit",
+   "stale": "N",
+   "przerwa": "3–5 min",
+   "Brak sił": "20–30 min łatwo albo dom",
+   "Mało czasu": "POL",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "30 min łatwo",
+   "odniesienie": "",
+   "minRep": 4.5,
+   "zrodlo": "PLAN ZIMA (stałe baldy jako test), wersja 3 × 2 próby ⚠",
+   "jak": "Wybierasz 3 baldy raz, w T1, i wracasz do tych samych w T4 i T8. Statyczny, na małych krawądkach i z wysoką nogą. Dobre są takie, na których dziś robisz ok. połowę ruchów. Mistress before Sister może być jednym z nich. Zapisz nazwy przyciskiem Zapisz balda, a niżej wpisz, ile ruchów zrobiłeś łącznie w najlepszych próbach. Czujesz palec? Krawądkowy pomijasz.",
+   "ile": [
+    [
+     "Baldy",
+     "statyczny, krawądki, wysoka noga"
+    ],
+    [
+     "Próby",
+     "2 na bald, zawsze tyle samo"
+    ],
+    [
+     "Przerwa",
+     "3–5 min po każdej próbie"
+    ],
+    [
+     "Wynik",
+     "suma ruchów z najlepszych prób"
+    ],
+    [
+     "Kiedy",
+     "T1, T4 i T8"
     ]
    ]
   }
@@ -2999,7 +3131,8 @@
      "Baldy statycznie",
      "Izometria na baldach",
      "Blok i dotknięcie",
-     "Pełna waga"
+     "Pełna waga",
+     "Limit: 3 stałe baldy"
     ],
     "test": "Test: przyblok",
     "miara": "Test przybloku, średnia z rąk, s",
@@ -3032,7 +3165,8 @@
     "co": "Zestaw Rozkrok, ustawienia z wysoką nogą",
     "kiedy": "CZW, ND",
     "cw": [
-     "Biodra rozkrok"
+     "Biodra rozkrok",
+     "Blok i dotknięcie"
     ],
     "test": "Test: waga i rozkrok",
     "ix": 1,
@@ -3062,7 +3196,8 @@
     "kiedy": "WT, SOB",
     "cw": [
      "Palce z pinem",
-     "Limit: 2 trudne baldy"
+     "Limit: 2 trudne baldy",
+     "Limit: 3 stałe baldy"
     ],
     "test": "Palce z pinem",
     "miara": "Krawądka z pinem, średnia z rąk, kg",
@@ -3246,11 +3381,11 @@
   },
   {
    "d": "2027-01-05",
-   "n": "Pierwsza sesja planu, limit"
+   "n": "Pierwsza sesja planu, wybierasz 3 stałe baldy"
   },
   {
    "d": "2027-01-25",
-   "n": "T4: lżej i próba w Mistress before Sister"
+   "n": "T4: lżej i powtórka 3 stałych baldów"
   },
   {
    "d": "2027-02-27",
@@ -3551,6 +3686,14 @@
   "TEST 3: żelazo": {
    "g": "Siłka przy ściance",
    "j": "Ustalasz kg na start. To nie są maksy."
+  },
+  "Stałe baldy + siłka A": {
+   "g": "Kilter albo panel, potem siłka",
+   "j": "3 stałe baldy po 2 próby, te same w T1, T4 i T8. Potem toe hook, heel hook, waga i szybkie wyciskanie."
+  },
+  "Stałe baldy + siłka A (moc)": {
+   "g": "Kilter albo panel, potem siłka",
+   "j": "3 stałe baldy po 2 próby, te same w T1, T4 i T8. Potem toe hooki na siłę i w dachu, waga i wyciskanie."
   }
  },
  "rano": {
@@ -3580,6 +3723,75 @@
     "Palce",
     "10 razy na rękę: pięść, haczyk, litera L, wyprost"
    ]
+  ]
+ },
+ "rdzen": {
+  "Limit + siłka A": [
+   "Limit: 2 trudne baldy",
+   "Toe hook: zwis na stopach",
+   "Pełna waga"
+  ],
+  "Limit + siłka A (moc)": [
+   "Limit: 2 trudne baldy",
+   "Toe hook: zwis na stopach",
+   "Pełna waga"
+  ],
+  "Stałe baldy + siłka A": [
+   "Limit: 3 stałe baldy",
+   "Toe hook: zwis na stopach",
+   "Pełna waga"
+  ],
+  "Stałe baldy + siłka A (moc)": [
+   "Limit: 3 stałe baldy",
+   "Toe hook: zwis na stopach",
+   "Pełna waga"
+  ],
+  "Statyka + biodra": [
+   "Baldy statycznie",
+   "Biodra rozkrok"
+  ],
+  "Statyka + biodra (moc)": [
+   "Izometria na baldach",
+   "Biodra rozkrok"
+  ],
+  "Palce z pinem + siłka B": [
+   "Palce z pinem",
+   "Szmata płynnie",
+   "Martwy ciąg"
+  ],
+  "Palce z pinem + siłka B (moc)": [
+   "Palce z pinem",
+   "Szmata ze wskoku",
+   "Martwy ciąg"
+  ],
+  "Interwały + ACT": [
+   "Interwały 10:10",
+   "ACT: barki i prostowniki"
+  ],
+  "Symulacja + ACT": [
+   "Symulacja 4 części",
+   "ACT: barki i prostowniki"
+  ],
+  "Kilter krótko": [
+   "Kilter 1–4 prób",
+   "Toe hook w dachu"
+  ],
+  "Siła krótko": [
+   "Palce z pinem",
+   "Pełna waga",
+   "Szmata płynnie"
+  ],
+  "Linki ciągiem": [
+   "Linki ciągiem",
+   "Biodra krótko"
+  ],
+  "ATAK w skale": [
+   "Ruchy i linki",
+   "Próby w skale"
+  ],
+  "Dzień bez palców": [
+   "Martwy ciąg",
+   "Biodra rozkrok"
   ]
  }
 }

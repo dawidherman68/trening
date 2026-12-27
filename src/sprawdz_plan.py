@@ -5,7 +5,7 @@ import json,sys,os,re,datetime as dt
 A=os.path.dirname(os.path.abspath(__file__));P=json.load(open(sys.argv[2] if len(sys.argv)>2 and sys.argv[1]=='--plan' else A+'/../moj-plan.json'))
 S,C=P['sesje'],P['cwiczenia'];err,info=[],[]
 E=err.append
-MOCNE=('Palce z pinem','Zrywanie listwy','Limit: 2 trudne baldy','Kilter 1–4 prób','Próby w skale')
+MOCNE=('Test: pin 20 mm','Limit: 3 stałe baldy','Palce z pinem','Zrywanie listwy','Limit: 2 trudne baldy','Kilter 1–4 prób','Próby w skale')
 LEKKIE=lambda s:s in('wolne','Mobility') or s.startswith('Lekko:')
 d=lambda i:dt.date.fromisoformat(i)
 ses=lambda x:P['zmiany'].get(str(x)) or P['dni'].get(str(x)) or 'wolne'
@@ -35,6 +35,10 @@ for n,c in C.items():
     if c['grupa'] in('Statyka','Limit','Haczenia','Interwały','Symulacja','Blok') and not c.get('ile'):E(f'{n}: ściana bez liczby ruchów, prób i przerw')
 R=P.get('rano')
 if not R or not R.get('zr') or not R.get('lista'):E('Mobilka rano bez listy albo źródła')
+for n,x in P.get('rdzen',{}).items():
+    for q in x:
+        if n not in S or q not in [r[0] for r in S[n]]:E(f'{n}: najważniejsze ćwiczenie {q} nie jest w sesji')
+    if len(x)>3:E(f'{n}: więcej niż 3 najważniejsze ćwiczenia')
 # 2. tydzień, odpoczynek, deload
 bez=0
 for w in P['tygodnie']:
@@ -53,6 +57,18 @@ while x<=kon:
         if ost and (x-ost).days<2:E(f'{x}: mocne palce dzień po dniu')
         ost=x
     x+=dt.timedelta(1)
+# z tygodnia na tydzień rosną najwyżej 2 z 3 głównych obciążeń: limit, statyka, wytrzymałość
+def praca(w,naz):
+    s=0
+    for k in range(7):
+        for r in S.get(ses(d(w['start'])+dt.timedelta(k)),[]):
+            m=re.match(r'(\d+)#× (\d+)',r[w['krok']])
+            if r[0].startswith(naz) and m:s+=int(m[1])*int(m[2])
+    return s
+for a,b in zip(P['tygodnie'][2:9],P['tygodnie'][3:10]):
+    if a['krok']==4 or b['krok']==4:continue
+    up=[n for n in(('Limit:',),('Baldy statycznie','Izometria'),('Interwały','Symulacja')) if praca(b,n)>praca(a,n)]
+    if len(up)>2:E(f"{b['nazwa']}: naraz rośnie limit, statyka i wytrzymałość")
 # 3. słabe strony i zamienniki
 T=P['tygodnie'];gr={c['grupa'] for c in C.values()}
 for m in P['cele']['minusy']:

@@ -130,3 +130,5 @@ nav{left:0;right:0;bottom:0;max-width:none;background:#0b0b0a;-webkit-backdrop-f
 .rano{border-left:7px solid var(--ok);background:var(--s1);margin-top:14px;padding:0 14px}.rano summary{color:var(--txt);font-weight:700;min-height:58px}.rano summary small{color:var(--dim);font-weight:400;font-size:15px}.rano li{padding:8px 0;border-top:1px solid #34342f}.rano ul{list-style:none;margin:0;padding:0}.rano li b{display:block}.rano li span{color:var(--dim);font-size:15px}.rano .wide{margin:12px 0 14px}
 .rano summary>svg.i:first-child{margin-left:0;color:var(--ok)}.rano summary{gap:14px}
 .hero.sm:after{background:linear-gradient(180deg,rgba(11,11,10,.3) 0,transparent 30%,transparent 46%,rgba(18,18,17,.88) 76%,var(--bg) 96%)}
+.ex.wz{border-left:7px solid var(--acc);padding-left:12px}.ex.wz.fin{border-left-color:var(--ok)}
+.hero .topb>span:first-child{background:rgba(11,11,10,.78);padding:3px 8px;text-shadow:none}
