@@ -39,5 +39,12 @@ body=f'''</head>
 "use strict";
 '''
 out='../'
-open(out+'index.html','w').write(head+'<style>'+css+'</style>\n'+body+core+js+'</script>\n</body>\n</html>\n')
+# CSP: przeglądarka uruchomi tylko ten jeden skrypt, rozpoznany po odcisku
+import hashlib,base64
+html=head+'<style>'+css+'</style>\n'+body+core+js+'</script>\n</body>\n</html>\n'
+skr=re.findall(r'<script>(.*?)</script>',html,re.S);assert len(skr)==1,'ma być dokładnie jeden skrypt'
+assert not re.search(r'<[^>]+\son[a-z]+=',html),'zdarzenia w HTML nie zadziałają z tym CSP'
+assert html.count("script-src 'unsafe-inline'")==1
+html=html.replace("script-src 'unsafe-inline'","script-src 'sha256-"+base64.b64encode(hashlib.sha256(skr[0].encode()).digest()).decode()+"'")
+open(out+'index.html','w').write(html)
 print(len(names),'ikon',os.path.getsize(out+'index.html')//1024,'KB')
