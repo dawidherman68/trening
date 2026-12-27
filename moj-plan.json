@@ -188,21 +188,21 @@
   "2027-02-03": "wolne",
   "2027-02-04": "Statyka + biodra (moc)",
   "2027-02-05": "wolne",
-  "2027-02-06": "Palce z pinem + siłka B (moc)",
+  "2027-02-06": "Palce: zrywanie + siłka B",
   "2027-02-07": "Symulacja + ACT",
   "2027-02-08": "wolne",
   "2027-02-09": "Limit + siłka A (moc)",
   "2027-02-10": "wolne",
   "2027-02-11": "Statyka + biodra (moc)",
   "2027-02-12": "wolne",
-  "2027-02-13": "Palce z pinem + siłka B (moc)",
+  "2027-02-13": "Palce: zrywanie + siłka B",
   "2027-02-14": "Symulacja + ACT",
   "2027-02-15": "wolne",
   "2027-02-16": "Limit + siłka A (moc)",
   "2027-02-17": "wolne",
   "2027-02-18": "Statyka + biodra (moc)",
   "2027-02-19": "wolne",
-  "2027-02-20": "Palce z pinem + siłka B (moc)",
+  "2027-02-20": "Palce: zrywanie + siłka B",
   "2027-02-21": "Symulacja + ACT",
   "2027-02-22": "wolne",
   "2027-02-23": "Stałe baldy + siłka A (moc)",
@@ -251,7 +251,7 @@
   "2027-04-07": "wolne",
   "2027-04-08": "Symulacja + ACT",
   "2027-04-09": "wolne",
-  "2027-04-10": "Palce z pinem + siłka B (moc)",
+  "2027-04-10": "Palce: zrywanie + siłka B",
   "2027-04-11": "wolne",
   "2027-04-12": "wolne",
   "2027-04-13": "Siła krótko",
@@ -880,7 +880,7 @@
     "2#× 3–5 szybko"
    ]
   ],
-  "Palce z pinem + siłka B (moc)": [
+  "Palce: zrywanie + siłka B": [
    [
     "Rozgrzewka na siłce",
     "15#min",
@@ -889,9 +889,9 @@
     "15#min"
    ],
    [
-    "Palce z pinem",
+    "Zrywanie listwy",
     "3#× 5 na rękę",
-    "3#× 5 na rękę",
+    "4#× 5 na rękę",
     "4#× 5 na rękę",
     "2#× 5 na rękę"
    ],
@@ -1342,14 +1342,32 @@
    "grupa": "Palce",
    "stale": "N",
    "przerwa": "3–4 min",
-   "jak": "Listwa ok. 20 mm, łokieć zablokowany. 5 s ciągniesz samymi palcami, 5 s luzu. Na świeżo, zaraz po rozgrzewce.",
-   "zrodlo": "MATI, objętość ścięta ⚠",
+   "jak": "Warunek: palec czysty przez T2–T4. Czujesz go? Bierzesz pin z zamienników. Listwa ok. 20 mm przy ścianie, łokieć zablokowany. Przez 5 s ciągniesz samymi palcami na maksa, 5 s luzu, to jedno powtórzenie. Siłę budujesz płynnie, bez szarpnięcia. Przed pierwszą serią 2 lżejsze: na połowę i na 80%. Ciągniesz wyraźnie słabiej? Koniec.",
+   "zrodlo": "MATI, cykl 2 (3 × 5, 4 × 5, 5 × 5). Skrót do 3 tygodni, warunek palca i lżejsze serie ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": "2023: +10 do +20 kg"
+   "odniesienie": "2023: +10 do +20 kg",
+   "ile": [
+    [
+     "Powtórzenie",
+     "5 s ciągnięcia, 5 s luzu"
+    ],
+    [
+     "Seria",
+     "5 powtórzeń na rękę"
+    ],
+    [
+     "Moc",
+     "maks, ale płynnie"
+    ],
+    [
+     "Przerwa",
+     "3–4 min"
+    ]
+   ]
   },
   "Pełna waga": {
    "grupa": "Waga",
@@ -1713,7 +1731,7 @@
    "grupa": "Palce",
    "stale": "N",
    "przerwa": "3–5 min",
-   "jak": "Przenośna krawądka 20 mm, pin i talerze. Prosta ręka, aktywny bark, podnosisz nogami kilka cm i trzymasz ok. 3 s. Ręce na zmianę. T1: ok. 50% szacowanego maksa, ma być łatwo. Od T2 cięższe tylko, gdy palec jest czysty w trakcie i następnego dnia, wtedy zostaw 1 powtórzenie zapasu. Czujesz palec? Zostajesz na lekko albo odpuszczasz. Od T5 mniejsza krawądka i mniejszy ciężar, jeśli palec jest czysty. Kg ustalasz wtedy od nowa.",
+   "jak": "Przenośna krawądka 20 mm, pin i talerze. Prosta ręka, aktywny bark, podnosisz nogami kilka cm i trzymasz ok. 3 s. Ręce na zmianę. T1: ok. 50% szacowanego maksa, ma być łatwo. Od T2 cięższe tylko, gdy palec jest czysty w trakcie i następnego dnia, wtedy zostaw 1 powtórzenie zapasu. Czujesz palec? Zostajesz na lekko albo odpuszczasz. Od T5 zmiana bodźca: zrywanie.",
    "zrodlo": "HÖRST (3 × 5, ok. 3 s), HOOPER (start od 50%), warunek palca ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1973,7 +1991,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3 min",
-   "jak": "Ta sama krawądka 20 mm co w T2, nie ta mniejsza. 3 serie po 5 na rękę, zostaje 1 powtórzenie zapasu. Zapisz kg z najlepszej czystej serii. Czujesz palec? Pomijasz test, forma poczeka.",
+   "jak": "Ta sama krawądka 20 mm co w T2. 3 serie po 5 na rękę, zostaje 1 powtórzenie zapasu. Zapisz kg z najlepszej czystej serii. Czujesz palec? Pomijasz test, forma poczeka.",
    "zrodlo": "HÖRST (3 × 5 na pinie), porównanie z T2 ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -2024,6 +2042,16 @@
   }
  },
  "zamienniki": [
+  [
+   "Palce",
+   "Zostań na pinie",
+   "czujesz palec albo wolisz spokojniej",
+   "3 × 5 na rękę",
+   "Krawądka 20 mm, kg z T3 albo mniej, 1 powtórzenie zapasu. Palec boli? Wtedy nic na palce.",
+   "HÖRST, HOOPER",
+   "N",
+   "N"
+  ],
   [
    "Rozgrzewka",
    "Wersja domowa",
@@ -3192,12 +3220,13 @@
    },
    {
     "n": "Małe krawądki",
-    "co": "Jeden bald limitowy na krawądkach, od T5 mniejsza krawądka z pinem",
+    "co": "Jeden bald limitowy na krawądkach, statyka na mniejszych od T3, od T5 zrywanie",
     "kiedy": "WT, SOB",
     "cw": [
      "Palce z pinem",
      "Limit: 2 trudne baldy",
-     "Limit: 3 stałe baldy"
+     "Limit: 3 stałe baldy",
+     "Zrywanie listwy"
     ],
     "test": "Palce z pinem",
     "miara": "Krawądka z pinem, średnia z rąk, kg",
@@ -3216,7 +3245,7 @@
      {
       "od": 6,
       "do": 9,
-      "o": "Mniejsza krawądka i mniejszy ciężar"
+      "o": "Zrywanie listwy, a małe krawądki na ścianie"
      },
      {
       "od": 10,
@@ -3353,7 +3382,7 @@
    "k": "moc",
    "n": "Moc",
    "kiedy": "1.02 do 28.02, T5–T8",
-   "o": "Szmata ze wskoku, cięższe serie i pierwsza symulacja Ali Baby. T8 lżejszy, na koniec retest."
+   "o": "Zrywanie listwy, szmata ze wskoku, cięższe serie i pierwsza symulacja Ali Baby. T8 lżejszy, na koniec retest."
   },
   {
    "k": "symulacje",
@@ -3667,10 +3696,6 @@
    "g": "Kilter albo panel, potem siłka",
    "j": "2 trudne baldy po 2–6 ruchów, na świeżo. Potem toe hooki na siłę i w dachu, waga i wyciskanie."
   },
-  "Palce z pinem + siłka B (moc)": {
-   "g": "Siłka przy ściance",
-   "j": "Mniejsza krawądka i kettle na palcach stóp. Potem szmata ze wskoku i cięższe serie."
-  },
   "Symulacja + ACT": {
    "g": "Panel, nie Kilter",
    "j": "Ali Baba w 4 częściach. Co minutę jedna część."
@@ -3694,6 +3719,10 @@
   "Stałe baldy + siłka A (moc)": {
    "g": "Kilter albo panel, potem siłka",
    "j": "3 stałe baldy po 2 próby, te same w T1, T4 i T8. Potem toe hooki na siłę i w dachu, waga i wyciskanie."
+  },
+  "Palce: zrywanie + siłka B": {
+   "g": "Siłka przy ściance",
+   "j": "Zrywanie listwy na maksa, w przerwach kettle na palcach stóp. Potem szmata ze wskoku i cięższe serie."
   }
  },
  "rano": {
@@ -3759,11 +3788,6 @@
    "Szmata płynnie",
    "Martwy ciąg"
   ],
-  "Palce z pinem + siłka B (moc)": [
-   "Palce z pinem",
-   "Szmata ze wskoku",
-   "Martwy ciąg"
-  ],
   "Interwały + ACT": [
    "Interwały 10:10",
    "ACT: barki i prostowniki"
@@ -3792,6 +3816,11 @@
   "Dzień bez palców": [
    "Martwy ciąg",
    "Biodra rozkrok"
+  ],
+  "Palce: zrywanie + siłka B": [
+   "Zrywanie listwy",
+   "Szmata ze wskoku",
+   "Martwy ciąg"
   ]
  }
 }
