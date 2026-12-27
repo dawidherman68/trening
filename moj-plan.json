@@ -18,7 +18,7 @@
    "nazwa": "Testy",
    "blok": "Testy",
    "krok": 4,
-   "cel": "Lajtowo. Bez maksów palców i bez zapinania. Wyniki do TESTY, kg do SIŁA."
+   "cel": "Tydzień na testy. Zero ściany i krawądek, palec odpoczywa. Każdy test po dniu wolnym."
   },
   {
    "start": "2027-01-04",
@@ -148,12 +148,12 @@
   "2026-12-25": "Statyka lekko",
   "2026-12-26": "Fun + BHP",
   "2026-12-27": "wolne",
-  "2026-12-28": "TEST drążek",
+  "2026-12-28": "TEST 1: waga, rozkrok, szmata",
   "2026-12-29": "wolne",
-  "2026-12-30": "Fun + BHP",
-  "2026-12-31": "Mobility",
+  "2026-12-30": "TEST 2: przyblok, podciąganie",
+  "2026-12-31": "wolne",
   "2027-01-01": "wolne",
-  "2027-01-02": "TEST żelazo",
+  "2027-01-02": "TEST 3: żelazo",
   "2027-01-03": "wolne",
   "2027-01-04": "wolne",
   "2027-01-05": "Limit + siłka A",
@@ -630,94 +630,6 @@
     "max kg"
    ]
   ],
-  "TEST żelazo": [
-   [
-    "Rozgrzewka",
-    "20#min",
-    "20#min",
-    "20#min",
-    "20#min"
-   ],
-   [
-    "Martwy ciąg",
-    "ustal kg na 3 × 5",
-    "ustal kg na 3 × 5",
-    "ustal kg na 3 × 5",
-    "ustal kg na 3 × 5"
-   ],
-   [
-    "Wyciskanie leżąc",
-    "ustal kg na szybkie 3–5",
-    "ustal kg na szybkie 3–5",
-    "ustal kg na szybkie 3–5",
-    "ustal kg na szybkie 3–5"
-   ],
-   [
-    "Wyciskanie żołnierskie",
-    "ustal kg na 3 × 5",
-    "ustal kg na 3 × 5",
-    "ustal kg na 3 × 5",
-    "ustal kg na 3 × 5"
-   ],
-   [
-    "Hip thrust jednonóż",
-    "ustal kg na 3 × 8",
-    "ustal kg na 3 × 8",
-    "ustal kg na 3 × 8",
-    "ustal kg na 3 × 8"
-   ],
-   [
-    "Biodra krótko",
-    "10#min",
-    "10#min",
-    "10#min",
-    "10#min"
-   ]
-  ],
-  "TEST drążek": [
-   [
-    "Rozgrzewka",
-    "25#min",
-    "25#min",
-    "25#min",
-    "25#min"
-   ],
-   [
-    "Test: waga i rozkrok",
-    "max sekund, potem cm",
-    "max sekund, potem cm",
-    "max sekund, potem cm",
-    "max sekund, potem cm"
-   ],
-   [
-    "Test: szmata",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę",
-    "max na rękę"
-   ],
-   [
-    "Test: przyblok",
-    "max sekund na rękę",
-    "max sekund na rękę",
-    "max sekund na rękę",
-    "max sekund na rękę"
-   ],
-   [
-    "Test: podciąganie 3RM",
-    "max kg",
-    "max kg",
-    "max kg",
-    "max kg"
-   ],
-   [
-    "Biodra krótko",
-    "10#min",
-    "10#min",
-    "10#min",
-    "10#min"
-   ]
-  ],
   "Limit + siłka A": [
    [
     "Rozgrzewka",
@@ -982,6 +894,110 @@
     "10#min",
     "10#min",
     "10#min"
+   ],
+   [
+    "Biodra krótko",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
+  ],
+  "TEST 1: waga, rozkrok, szmata": [
+   [
+    "Rozgrzewka bez ściany",
+    "20#min",
+    "20#min",
+    "20#min",
+    "20#min"
+   ],
+   [
+    "Test: waga i rozkrok",
+    "max sekund, potem cm",
+    "max sekund, potem cm",
+    "max sekund, potem cm",
+    "max sekund, potem cm"
+   ],
+   [
+    "Test: szmata",
+    "max na rękę",
+    "max na rękę",
+    "max na rękę",
+    "max na rękę"
+   ],
+   [
+    "Biodra krótko",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
+  ],
+  "TEST 2: przyblok, podciąganie": [
+   [
+    "Rozgrzewka bez ściany",
+    "20#min",
+    "20#min",
+    "20#min",
+    "20#min"
+   ],
+   [
+    "Test: przyblok",
+    "max sekund na rękę",
+    "max sekund na rękę",
+    "max sekund na rękę",
+    "max sekund na rękę"
+   ],
+   [
+    "Test: podciąganie 3RM",
+    "max kg",
+    "max kg",
+    "max kg",
+    "max kg"
+   ],
+   [
+    "Biodra krótko",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
+  ],
+  "TEST 3: żelazo": [
+   [
+    "Rozgrzewka bez ściany",
+    "20#min",
+    "20#min",
+    "20#min",
+    "20#min"
+   ],
+   [
+    "Martwy ciąg",
+    "ustal kg na 3 × 5",
+    "ustal kg na 3 × 5",
+    "ustal kg na 3 × 5",
+    "ustal kg na 3 × 5"
+   ],
+   [
+    "Wyciskanie leżąc",
+    "ustal kg na szybkie 3–5",
+    "ustal kg na szybkie 3–5",
+    "ustal kg na szybkie 3–5",
+    "ustal kg na szybkie 3–5"
+   ],
+   [
+    "Wyciskanie żołnierskie",
+    "ustal kg na 3 × 5",
+    "ustal kg na 3 × 5",
+    "ustal kg na 3 × 5",
+    "ustal kg na 3 × 5"
+   ],
+   [
+    "Hip thrust jednonóż",
+    "ustal kg na 3 × 8",
+    "ustal kg na 3 × 8",
+    "ustal kg na 3 × 8",
+    "ustal kg na 3 × 8"
    ],
    [
     "Biodra krótko",
@@ -1387,7 +1403,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Czyste powtórzenia z prostej ręki, bez bujania. Każda ręka osobno. Wynik wpisz niżej.",
+   "jak": "Czyste powtórzenia z prostej ręki, bez bujania. Każda ręka osobno. Wynik wpisz niżej. Drążek całą dłonią. Czujesz palec? Koniec testu.",
    "zrodlo": "zasada z TESTY ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1426,7 +1442,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Max kg na 3 czyste powtórzenia, obie ręce. Wynik wpisz niżej.",
+   "jak": "Max kg na 3 czyste powtórzenia, obie ręce. Wynik wpisz niżej. Drążek całą dłonią. Czujesz palec? Koniec testu.",
    "zrodlo": "PLAN ZIMA",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1439,7 +1455,7 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Waga: 3 próby, liczy się najlepsza. Potem rozkrok na ciepło: cm między piętami. Wynik wpisz niżej.",
+   "jak": "Waga: 3 próby, liczy się najlepsza. Potem rozkrok na ciepło: cm między piętami. Wynik wpisz niżej. Drążek całą dłonią. Czujesz palec? Koniec testu.",
    "zrodlo": "LATTICE (pomiar), HÖRST",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1517,13 +1533,26 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Drążek całą dłonią. Wciągasz się oburącz do 90 stopni w łokciu, puszczasz jedną rękę i trzymasz. Sekundy, aż łokieć zacznie się otwierać. Jedna dobra próba na rękę. Boli łokieć albo bark? Nie robisz.",
+   "jak": "Wciągasz się oburącz do 90 stopni w łokciu, puszczasz jedną rękę i trzymasz. Sekundy, aż łokieć zacznie się otwierać. Jedna dobra próba na rękę. Boli łokieć albo bark? Nie robisz. Drążek całą dłonią. Czujesz palec? Koniec testu.",
    "zrodlo": "test własny ⚠, ćwiczenie HÖRST",
    "Brak sił": "X",
    "Mało czasu": "CALE",
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
+   "odniesienie": ""
+  },
+  "Rozgrzewka bez ściany": {
+   "grupa": "Rozgrzewka",
+   "stale": "T",
+   "przerwa": "",
+   "jak": "1. Skakanka albo pajacyki 5 min. 2. Krążenia ramion 10 w każdą stronę, guma na barki 10–12. 3. Tendon glides 10 na rękę, bez krawądki. 4. Drążek całą dłonią: łopatki 2 × 5, łatwe podciągnięcia 2 × 5. 5. Lżejsze serie pierwszego ćwiczenia, coraz ciężej.",
+   "zrodlo": "HÖRST, HOOPER, zestaw ⚠",
+   "Brak sił": "CALE",
+   "Mało czasu": "CALE",
+   "Boli palec": "Bez drążka, nic nie ma boleć",
+   "Boli łokieć lub bark": "Bez drążka, nic nie ma boleć",
+   "Chory": "CALE",
    "odniesienie": ""
   }
  },
