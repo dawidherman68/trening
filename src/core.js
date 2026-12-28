@@ -11,7 +11,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const D=i=>{const[a,b,c]=i.split('-').map(Number);return new Date(a,b-1,c,12)};
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const add=(i,n)=>{const d=D(i);d.setDate(d.getDate()+n);return iso(d)};
-const today=()=>iso(new Date());
+let DZIS=null;const today=()=>DZIS||iso(new Date());
 const dm=i=>i.slice(8)+'.'+i.slice(5,7);
 const dayName=i=>DN[D(i).getDay()];
 const rec=i=>S.days[i]||{};

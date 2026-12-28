@@ -2,7 +2,7 @@
 import re,os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 core=open('core.js').read()
-js=open('app.js').read();css=open('app.css').read()
+js=open('demo.js').read()+open('app.js').read();css=open('app.css').read()
 names=sorted(set(re.findall(r"ic\('([a-z0-9-]+)'\)",js))|set(re.findall(r"'(flame|calendar-days|timer|chart-no-axes-column|target|gauge|mountain|hand-grab|dumbbell|repeat|leaf|moon|check|battery-medium|clock|hand|triangle-alert|bed|undo-2|plus|minus|flag|play|sunrise)'",js)))
 sym=''
 for n in names:
