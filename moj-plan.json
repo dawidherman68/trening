@@ -18,7 +18,7 @@
    "nazwa": "Testy",
    "blok": "Testy",
    "krok": 4,
-   "cel": "Tydzień na testy. Zero ściany i krawądek, palec odpoczywa. Każdy test po dniu wolnym."
+   "cel": "Testy i rozbieg. Ściana luźno, na dużych chwytach. Na krawądce tylko lekkie Abrahangi. Testy zawsze przed ścianą."
   },
   {
    "start": "2027-01-04",
@@ -149,12 +149,12 @@
   "2026-12-26": "Fun + BHP",
   "2026-12-27": "wolne",
   "2026-12-28": "TEST 1: waga, rozkrok, szmata",
-  "2026-12-29": "wolne",
-  "2026-12-30": "TEST 2: przyblok, podciąganie",
+  "2026-12-29": "Luźna ściana",
+  "2026-12-30": "Lekko: palce i mobility",
   "2026-12-31": "wolne",
   "2027-01-01": "wolne",
-  "2027-01-02": "TEST 3: żelazo",
-  "2027-01-03": "wolne",
+  "2027-01-02": "TEST 2: przyblok, podciąganie",
+  "2027-01-03": "TEST 3: żelazo",
   "2027-01-04": "wolne",
   "2027-01-05": "Stałe baldy + siłka A",
   "2027-01-06": "wolne",
@@ -1035,6 +1035,13 @@
     "max kg"
    ],
    [
+    "Luźne baldy",
+    "45#min",
+    "45#min",
+    "45#min",
+    "45#min"
+   ],
+   [
     "Biodra krótko",
     "10#min",
     "10#min",
@@ -1084,6 +1091,13 @@
     "max sekund",
     "max sekund",
     "max sekund"
+   ],
+   [
+    "Luźne baldy",
+    "30#min",
+    "30#min",
+    "30#min",
+    "30#min"
    ],
    [
     "Biodra krótko",
@@ -1172,6 +1186,59 @@
     "4#× 3–5 szybko",
     "4#× 3–5 szybko",
     "2#× 3–5 szybko"
+   ]
+  ],
+  "Luźna ściana": [
+   [
+    "Rozgrzewka bez ściany",
+    "15#min",
+    "15#min",
+    "15#min",
+    "15#min"
+   ],
+   [
+    "Luźne baldy",
+    "60#min",
+    "60#min",
+    "60#min",
+    "60#min"
+   ],
+   [
+    "Biodra krótko",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
+  ],
+  "Lekko: palce i mobility": [
+   [
+    "Rower albo spacer",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ],
+   [
+    "Abrahangi (lekkie palce)",
+    "2#× 3 po 10 s",
+    "2#× 3 po 10 s",
+    "2#× 3 po 10 s",
+    "2#× 3 po 10 s"
+   ],
+   [
+    "Biodra krótko",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ],
+   [
+    "Biodra rozkrok",
+    "20#min",
+    "20#min",
+    "20#min",
+    "20#min"
    ]
   ]
  },
@@ -1400,14 +1467,32 @@
    "grupa": "Szmata",
    "stale": "N",
    "przerwa": "2–3 min",
-   "jak": "Bloczek z małą pomocą, tak żeby szło gładko. Bez bujania i bez zrzucania na prostą rękę.",
-   "zrodlo": "HÖRST",
+   "jak": "Szmata z dokończeniem. 1. Bloczek z taką pomocą, żeby poszło bez bujania. 2. Na górze drążek przy policzku, trzymasz 3 s. 3. Zjazd do 90 stopni, trzymasz 3 s. 4. Reszta wolno w dół, bez spadania na prostą rękę. Progres: najpierw 5 s w obu miejscach, potem mniej pomocy. Łokieć się odzywa? Odpuszczasz. W sezonie (od T12) bez trzymania.",
+   "zrodlo": "HÖRST, Exercise Guide, str. 140–141 (blok na górze i przy 90 stopniach, przeciwwaga). Czas 3 s i połączenie w jedno ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
    "Boli palec": "Drążek całą dłonią, tylko bez bólu",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": "12.2026: robisz, ale ciężko"
+   "odniesienie": "28.12.2026: L 4 / P 3 bez bloczka, z lekką pomocą ciała",
+   "ile": [
+    [
+     "Góra",
+     "3 s, drążek przy policzku"
+    ],
+    [
+     "Zjazd",
+     "stop przy 90 stopniach, 3 s"
+    ],
+    [
+     "Pomoc",
+     "tyle, żeby nie bujać"
+    ],
+    [
+     "Trudniej",
+     "5 s w obu miejscach, potem mniej kg pomocy"
+    ]
+   ]
   },
   "Szmata ze wskoku": {
    "grupa": "Szmata",
@@ -1700,7 +1785,7 @@
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": ""
+   "odniesienie": "28.12.2026: L 4 / P 3, z lekką pomocą ciała"
   },
   "Test: 4 baldy Kilter": {
    "grupa": "Test",
@@ -1732,14 +1817,14 @@
    "grupa": "Test",
    "stale": "T",
    "przerwa": "3–5 min",
-   "jak": "Waga: 3 próby, liczy się najlepsza. Potem rozkrok na ciepło: cm między piętami. Wynik wpisz niżej. Drążek całą dłonią. Czujesz palec? Koniec testu.",
+   "jak": "Waga: 3 próby, liczy się najlepsza. Stop, gdy biodra zaczynają opadać. Potem rozkrok na ciepło: cm między piętami. Wynik wpisz niżej. Drążek całą dłonią. Czujesz palec? Koniec testu.",
    "zrodlo": "LATTICE (pomiar), HÖRST",
    "Brak sił": "X",
    "Mało czasu": "CALE",
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": "12.2026: waga 2 s"
+   "odniesienie": "28.12.2026: waga 12 s (na koniec lekko w dół), rozkrok 150 cm"
   },
   "Palce z pinem": {
    "grupa": "Palce",
@@ -2065,13 +2150,13 @@
    "Boli palec": "X",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": ""
+   "odniesienie": "28.12.2026: 84 s"
   },
   "Test: zwis na drążku": {
    "grupa": "Test",
    "stale": "T",
    "przerwa": "",
-   "jak": "Ostatnie ćwiczenie dnia. Gruby drążek całą dłonią, bez magnezjowania w trakcie i bez zmiany rąk. Jedna próba na czas. Tylko przy czystym palcu, a gdy poczujesz go w trakcie, od razu schodzisz. Zawsze możesz to zrobić dopiero w T8.",
+   "jak": "Po wszystkich innych testach. Gruby drążek całą dłonią, bez magnezjowania w trakcie i bez zmiany rąk. Jedna próba na czas. Tylko przy czystym palcu, a gdy poczujesz go w trakcie, od razu schodzisz. Zawsze możesz to zrobić dopiero w T8.",
    "zrodlo": "MAGNUS MIDTBØ, 9c test (progi punktów). Warunek palca ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -2079,6 +2164,68 @@
    "Boli łokieć lub bark": "X",
    "Chory": "X",
    "odniesienie": ""
+  },
+  "Luźne baldy": {
+   "grupa": "Fun",
+   "stale": "N",
+   "przerwa": "ile chcesz",
+   "jak": "Dla głowy, nie dla wyniku. Zaczynasz od najłatwiejszych i cały czas masz zapas. Tylko duże chwyty: klamy, ściski, obłe. Zero krawądek, zero prób na limicie. Mocniej ciągnie Cię do trudnego? Zapisz balda na T1. Czujesz palec? Koniec wspinania.",
+   "zrodlo": "MATI (fun), wersja lekka przed blokiem ⚠",
+   "Brak sił": "20 min łatwo albo dom",
+   "Mało czasu": "POL",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "odniesienie": "",
+   "ile": [
+    [
+     "Trudność",
+     "robisz w 1–2 próbach"
+    ],
+    [
+     "Chwyty",
+     "duże, zero krawądek"
+    ],
+    [
+     "Wysiłek",
+     "maks. 6 na 10"
+    ],
+    [
+     "Koniec",
+     "gdy masz jeszcze ochotę"
+    ]
+   ]
+  },
+  "Abrahangi (lekkie palce)": {
+   "grupa": "Palce",
+   "stale": "T",
+   "odniesienie": "",
+   "Brak sił": "CALE",
+   "Mało czasu": "CALE",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "przerwa": "50 s",
+   "jak": "Najpierw tendon glides 10 na rękę i dwa bardzo lekkie ciągnięcia. Potem stopy cały czas na ziemi, powoli dokładasz ciężar na palce, 10 s trzymasz, 50 s luzu. Seria 1: half crimp na 20 mm. Seria 2: trzy palce open na dużej krawądce. Ma być lekko, ok. połowy tego, co umiesz. Czujesz palec? Koniec na dziś.",
+   "zrodlo": "EMIL ABRAHAMSSON (10 s i 50 s luzu, 3 razy na chwyt). Tylko 2 chwyty, 20 mm i ok. 50% zamiast 80% ⚠",
+   "ile": [
+    [
+     "Seria 1",
+     "half crimp, 20 mm, 3 × 10 s"
+    ],
+    [
+     "Seria 2",
+     "trzy palce open, duża krawądka, 3 × 10 s"
+    ],
+    [
+     "Ciężar",
+     "ok. połowy, stopy na ziemi"
+    ],
+    [
+     "Przerwa",
+     "50 s"
+    ]
+   ]
   }
  },
  "zamienniki": [
@@ -3355,18 +3502,18 @@
    {
     "id": "waga",
     "n": "Waga",
-    "teraz": "2 s",
-    "t8": "3–4 s",
-    "t17": "3 razy po 5 s",
+    "teraz": "12 s, na koniec lekko w dół",
+    "t8": "ustalimy po testach",
+    "t17": "ustalimy po testach",
     "test": "Test: waga i rozkrok",
     "p": "k"
    },
    {
     "id": "szmata",
-    "n": "Szmata",
-    "teraz": "robisz, ale ciężko",
-    "t8": "płynnie z małą pomocą",
-    "t17": "2–4 powtórzenia na rękę",
+    "n": "Statyczna szmata",
+    "teraz": "L 4 / P 3 z lekką pomocą ciała",
+    "t8": "1 czysta na rękę, bez bujania",
+    "t17": "2–3 statyczne na rękę",
     "test": "Test: szmata",
     "p": "k"
    },
@@ -3382,8 +3529,8 @@
    {
     "id": "rozkrok",
     "n": "Rozkrok i wysoka noga",
-    "teraz": "zmierz w teście",
-    "t8": "więcej cm niż w teście",
+    "teraz": "150 cm",
+    "t8": "więcej niż 150 cm",
     "t17": "stopa wyżej, biodra bliżej ściany",
     "test": "Test: waga i rozkrok",
     "p": "k"
@@ -3776,11 +3923,11 @@
   },
   "TEST 2: przyblok, podciąganie": {
    "g": "Siłka przy ściance",
-   "j": "Drążek i talerze. Zero ściany."
+   "j": "Najpierw testy na świeżo: drążek i talerze. Potem luźna ściana na dużych chwytach."
   },
   "TEST 3: żelazo": {
    "g": "Siłka przy ściance",
-   "j": "Ustalasz kg na start, to nie są maksy. Na koniec zwis na drążku, jeśli palec jest czysty."
+   "j": "Ustalasz kg na start, to nie są maksy. Zwis na drążku tylko przy czystym palcu, potem krótka luźna ściana."
   },
   "Stałe baldy + siłka A": {
    "g": "Kilter albo panel, potem siłka",
@@ -3793,6 +3940,14 @@
   "Palce: zrywanie + siłka B": {
    "g": "Siłka przy ściance",
    "j": "Zrywanie listwy na maksa, w przerwach kettle na palcach stóp. Potem szmata ze wskoku i cięższe serie."
+  },
+  "Luźna ściana": {
+   "g": "Dowolna ściana",
+   "j": "Czyścisz głowę na dużych chwytach. Zero krawądek i limitu."
+  },
+  "Lekko: palce i mobility": {
+   "g": "Dom, chwytotablica",
+   "j": "Lekkie palce ze stopami na ziemi, potem biodra. Zero mocnego ciągnięcia."
   }
  },
  "rano": {
