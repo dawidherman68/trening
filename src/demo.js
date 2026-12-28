@@ -1,4 +1,4 @@
-/* ---- DEMO: zakładka Postęp, Test. Wszystko zmyślone, tylko do oglądania. Do usunięcia: ten plik, linia w build.py, wpis 'test' w vProg, seg.demo, DZIS w core.js, t24 ---- */
+/* ---- DEMO: zakładka Postęp, Test. Wszystko zmyślone, tylko do oglądania. Do usunięcia: ten plik, wDemo( w akcjach pods, podz i podc, linia w build.py, wpis 'test' w vProg, seg.demo, DZIS w core.js, t24 ---- */
 const DEMO_DZIS='2027-03-14';let demoS=null;
 function demoDane(){let z=7;const los=()=>(z=(z*16807)%2147483647)/2147483647,T0='2026-12-28',P={plan:S.plan,days:{},backup:Date.now(),timers:[],goals:{},baldy:[],lzej:{},cele:{}},st=S,dz=DZIS;
   /* wartość na tydzień 0 i przyrost na tydzień */
@@ -11,7 +11,8 @@ function demoDane(){let z=7;const los=()=>(z=(z*16807)%2147483647)/2147483647,T0
       if(pal)P.days[add(i,1)]={po:{b:1,g:['palec']}}}
     [['7B+','flash',1,['kompresja']],['7C','top',3,['statyka']],['7C','flash',1,['haczenie']],['7C','top',4,['krawądki']],['7C+','top',6,['statyka','krawądki']],['7C+','top',5,['wysoka noga']],['7C','top',2,['dynamika']],['8A','top',9,['kompresja']],['7C+','flash',1,['kompresja']],['8A','projekt',7,['krawądki']],['8A','top',12,['statyka']],['7C+','top',4,['haczenie']],['8A+','projekt',11,['statyka']],['8A','top',8,['haczenie']],['7C','top',2,['wysoka noga']],['8A','projekt',6,['wysoka noga']],['8A+','top',18,['kompresja']],['8B','projekt',14,['krawądki','statyka']]].forEach(([w,r,p,st],k)=>P.baldy.push({id:k+1,d:add('2027-01-05',k*4),n:'Bald demo '+(k+1),w,r,p,g:k%3?'Kilter':'Panel',st,o:''}))}
   finally{S=st;DZIS=dz}return P}
-function vDemo(){if(!demoS||demoS.plan!==S.plan)demoS=demoDane();const st=S,dz=DZIS;let h='';
-  try{S=demoS;DZIS=DEMO_DZIS;document.body.dataset.m=mood(week(DEMO_DZIS));h=({forma:vForma,slabe:vSlabe,baldy:vBaldy,sezon:vSezon})[seg.demo]()}finally{S=st;DZIS=dz}
+/* poza zakładką Test zwykłe wywołanie, w niej na zmyślonych danych */
+function wDemo(fn){if(tab!=='prog'||seg.prog!=='test')return fn();if(!demoS||demoS.plan!==S.plan)demoS=demoDane();const st=S,dz=DZIS;try{S=demoS;DZIS=DEMO_DZIS;return fn()}finally{S=st;DZIS=dz}}
+function vDemo(){const h=wDemo(()=>{document.body.dataset.m=mood(week(DEMO_DZIS));return({forma:vForma,slabe:vSlabe,baldy:vBaldy,sezon:vSezon})[seg.demo]()});
   /* nic, co zapisuje albo wychodzi z dema */
   return`<div class="warn">${ic('triangle-alert')}<span><b>Demo, wszystko zmyślone.</b> Tak może wyglądać 14 marca. Twoje wpisy są osobno.</span></div>`+tabsy('demo',[['forma','Forma'],['slabe','Słabe'],['baldy','Baldy'],['sezon','Sezon']]).replace('class="tabs"','class="tabs" style="margin-top:12px"')+h.replace(/<button[^>]*data-a="(?:bald|baldx|wkgo)"[\s\S]*?<\/button>/g,'')}

@@ -14,9 +14,14 @@ try:
       for s in('forma','slabe','baldy','sezon'):
         pg.click(f'[data-a=seg][data-k=demo][data-v={s}]');pg.wait_for_timeout(150);pg.screenshot(path=TMP+f'demo_{s}.png',full_page=True)
         ok(f'{vp} {s} mieści się',not E('document.documentElement.scrollWidth>innerWidth'))
-        ok(f'{s}: tylko oglądanie',set(E("[...document.querySelectorAll('#app [data-a]')].map(x=>x.dataset.a)"))<={'seg','wyk','rob','rd','sez'})
+        ok(f'{s}: tylko oglądanie',set(E("[...document.querySelectorAll('#app [data-a]')].map(x=>x.dataset.a)"))<={'seg','wyk','rob','rd','sez','pods'})
         for a in('wyk','rob','rd','sez'):
           for k in range(min(4,pg.locator(f'#app [data-a={a}]').count())):E("([a,k])=>{const x=document.querySelectorAll(`#app [data-a=${a}]`)[k];x&&!x.disabled&&x.dispatchEvent(new MouseEvent('click',{bubbles:true}))}",[a,k])
+    pg.click('[data-a=seg][data-k=demo][data-v=forma]');pg.click('[data-a=pods]')
+    for vp in(320,390):
+      pg.set_viewport_size({'width':vp,'height':844})
+      for k in range(pg.locator('[data-a=podz]').count()):pg.locator('[data-a=podz]').nth(k).click();ok(f'podsumowanie {k} mieści się',not E("$('#sheet').scrollWidth>$('#sheet').clientWidth"))
+    ok('kopia do analizy z dema',E("wDemo(podsText).includes('WYNIKI')"));pg.click('[data-a=shx]')
     ok('wpisy i pamięć bez zmian',E("[JSON.stringify(S),localStorage.getItem(KEY)]")==przed);ok('data wróciła',E('today()')=='2026-12-28');ok('kopia bez dema',E("!kopiaTxt().includes('Bald demo')"))
     w=E('''()=>{const st=S;S=demoS;DZIS=DEMO_DZIS;try{const f=(n,ix)=>[werdykt(n,seria(n,ix).te)[0],seria(n,ix).te.length];return{waga:f('Test: waga i rozkrok',0),rozkrok:f('Test: waga i rozkrok',1),przyblok:f('Test: przyblok'),deload:seria('Martwy ciąg').all.some(q=>q.d)&&!seria('Martwy ciąg').te.some(q=>q.d)}}finally{S=st;DZIS=null}}''')
     ok(f'retest w deloadzie się liczy {w}',w['waga']==['up',2] and w['rozkrok']==['up',2] and w['przyblok']==['up',2]);ok('zwykły deload dalej pominięty',w['deload'])

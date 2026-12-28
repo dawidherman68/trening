@@ -193,3 +193,4 @@ nav{background:rgba(36,36,38,.94)}.tlo:after{background:linear-gradient(rgba(0,0
 .zrl{margin-top:8px}.zrl button{width:100%;justify-content:flex-start;text-align:left;background:none;border-radius:0;border-bottom:1px solid var(--sep);padding:10px 0;font-weight:500}.zrl span{flex:1}.zrl i{width:26px;height:26px;flex:none;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 2px var(--line);color:#000}.zrl i svg.i{width:17px;height:17px;stroke-width:3}.zrl .on i{background:var(--ok);box-shadow:none}.zrl .cz i{background:var(--amb);box-shadow:none}.zrl b{color:var(--dim);font-weight:500;font-size:15px}.zrl button:not(.on):not(.cz) span{color:var(--dim)}
 .scale button{border-radius:10px}.scale .on.pickd{background:var(--acc);color:var(--on)}
 .idz .w{white-space:nowrap;font-size:14px}.idz{grid-template-columns:minmax(0,1fr) 60px 104px}
+dialog .tile{background:var(--s2)}
