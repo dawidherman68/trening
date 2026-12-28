@@ -84,6 +84,10 @@ for m in P['cele']['minusy']:
 for z in P['zamienniki']:
     if z[0] not in gr or len(z)!=8 or z[6] not in 'TN' or z[7] not in 'TN':E(f'zły zamiennik {z[:2]}')
     if z[6]=='T' and re.search('^(?!bez ).*(krawądk|listw|campus)',z[1],re.I):E(f'zamiennik {z[1]} oznaczony jako bezpieczny dla palca')
+for g,l in P.get('bodzce',{}).items():
+    naz=[n for _,x in l for n in x]
+    for z in P['zamienniki']:
+        if z[0]==g and naz.count(z[1])!=1:E(f'zamiennik {z[1]}: ma mieć dokładnie jeden bodziec')
 # 4. co się zmieniło
 if len(sys.argv)==2:
     O=json.load(open(sys.argv[1]))

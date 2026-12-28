@@ -2541,16 +2541,6 @@
   ],
   [
    "Palce",
-   "Zwisy jednorącz 7/53",
-   "zrywanie się znudziło",
-   "3 × 3 na rękę",
-   "7 s zwisu, 53 s przerwy, 3 zwisy to seria. 20 mm, half crimp. Między seriami 4–5 min.",
-   "MATI, HÖRST",
-   "N",
-   "N"
-  ],
-  [
-   "Palce",
    "Max hangs 10 s",
    "wolisz oburącz",
    "3–5 × 10 s",
@@ -3178,6 +3168,36 @@
    "⚠",
    "N",
    "N"
+  ],
+  [
+   "Palce",
+   "Krótkie maksy z pinem",
+   "palec czysty od 2 tygodni i chcesz mocniej",
+   "3 × 1 po 5–12 s na rękę",
+   "Podnosisz ciężar na krawądce 20 mm i trzymasz 5–12 s. Tyle kg, żeby 12 s było blisko maksa, ale kształt palców zostaje. Ciężar narasta 2–3 s, bez zapinania. 3 min przerwy. Dokładasz maks. 2 kg naraz. Palce się rozjeżdżają = koniec.",
+   "BEASTMAKING, str. 76–77 i 81, beastmaker.co.uk (maks. 2 kg). Warunek 2 tygodni ⚠",
+   "N",
+   "N"
+  ],
+  [
+   "Palce",
+   "Repeaters 7:3 na siłę",
+   "wolisz lżejszy ciężar i więcej pracy",
+   "2 × 6 po 7 s",
+   "Zwis oburącz na 20 mm: 7 s wisisz, 3 s luzu, 6 razy. Seria 1 half crimp, seria 2 trzy palce open. Odciążasz się bloczkiem albo gumą, szósty zwis ma być ciężki, ale czysty. 5 min przerwy.",
+   "BEASTMAKING (1–2 serie na chwyt, 5 min przerwy). Odciążenie i zapas ⚠",
+   "N",
+   "N"
+  ],
+  [
+   "Palce",
+   "Abrahangi (lekkie palce)",
+   "palce są zmęczone, ale nic nie boli",
+   "2 × 3 po 10 s",
+   "Stopy na ziemi, ciężar narasta 2–3 s, 10 s trzymasz, 50 s luzu. Half crimp, potem trzy palce open. Ok. połowy tego, co umiesz.",
+   "EMIL ABRAHAMSSON, skrót ⚠",
+   "N",
+   "T"
   ],
   [
    "Blok",
@@ -4046,6 +4066,46 @@
    "Zrywanie listwy",
    "Szmata ze wskoku",
    "Martwy ciąg"
+  ]
+ },
+ "bodzce": {
+  "Palce": [
+   [
+    "Lekko, na tkanki",
+    [
+     "Abrahangi (lekkie palce)",
+     "Lekkie ciągnięcia",
+     "Prostowniki z gumką"
+    ]
+   ],
+   [
+    "Siła",
+    [
+     "Palce z pinem",
+     "Zostań na pinie",
+     "Krótkie maksy z pinem",
+     "Max hangs 10 s",
+     "Jedna seria z pinem"
+    ]
+   ],
+   [
+    "Mocne ciągnięcie",
+    [
+     "Zrywanie listwy"
+    ]
+   ],
+   [
+    "Siła i wytrzymałość",
+    [
+     "Repeaters 7:3 na siłę"
+    ]
+   ],
+   [
+    "Szybkość",
+    [
+     "Wskok na listwę"
+    ]
+   ]
   ]
  }
 }
