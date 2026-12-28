@@ -326,10 +326,10 @@
    ],
    [
     "Pełna waga",
-    "2#× 2 po 3 s",
-    "2#× 2 po 3 s",
-    "2#× 2 po 3 s",
-    "1#× 2 po 3 s"
+    "2#× 1 po 8 s",
+    "2#× 1 po 8 s",
+    "2#× 1 po 8 s",
+    "1#× 1 po 8 s"
    ],
    [
     "Szmata płynnie",
@@ -675,10 +675,10 @@
    ],
    [
     "Pełna waga",
-    "3#× 2 po 2 s",
-    "3#× 3 po 2 s",
-    "3#× 4 po 2 s",
-    "2#× 2 po 2 s"
+    "3#× 1 po 7 s",
+    "4#× 1 po 7 s",
+    "4#× 1 po 8 s",
+    "2#× 1 po 7 s"
    ],
    [
     "Wyciskanie leżąc",
@@ -719,9 +719,9 @@
    ],
    [
     "Biodra rozkrok",
-    "20#min",
-    "20#min",
-    "20#min",
+    "10#min",
+    "10#min",
+    "10#min",
     "10#min"
    ]
   ],
@@ -756,9 +756,9 @@
    ],
    [
     "Biodra rozkrok",
-    "20#min",
-    "20#min",
-    "20#min",
+    "10#min",
+    "10#min",
+    "10#min",
     "10#min"
    ]
   ],
@@ -804,13 +804,6 @@
     "3#× 5",
     "3#× 4",
     "1#× 3"
-   ],
-   [
-    "Uginanie nóg na piłce",
-    "2#× 8",
-    "3#× 8",
-    "3#× 8",
-    "2#× 8"
    ],
    [
     "ACT: barki i prostowniki",
@@ -874,10 +867,10 @@
    ],
    [
     "Pełna waga",
-    "3#× 2 po 3 s",
-    "3#× 3 po 3 s",
-    "3#× 2 po 4 s",
-    "2#× 2 po 2 s"
+    "3#× 1 po 9 s",
+    "4#× 1 po 9 s",
+    "4#× 1 po 10 s",
+    "2#× 1 po 8 s"
    ],
    [
     "Wyciskanie leżąc",
@@ -1138,10 +1131,10 @@
    ],
    [
     "Pełna waga",
-    "3#× 2 po 2 s",
-    "3#× 3 po 2 s",
-    "3#× 4 po 2 s",
-    "2#× 2 po 2 s"
+    "3#× 1 po 7 s",
+    "4#× 1 po 7 s",
+    "4#× 1 po 8 s",
+    "2#× 1 po 7 s"
    ],
    [
     "Wyciskanie leżąc",
@@ -1175,10 +1168,10 @@
    ],
    [
     "Pełna waga",
-    "3#× 2 po 3 s",
-    "3#× 3 po 3 s",
-    "3#× 2 po 4 s",
-    "2#× 2 po 2 s"
+    "3#× 1 po 9 s",
+    "4#× 1 po 9 s",
+    "4#× 1 po 10 s",
+    "2#× 1 po 8 s"
    ],
    [
     "Wyciskanie leżąc",
@@ -1387,7 +1380,7 @@
    "grupa": "Rozkrok",
    "stale": "N",
    "przerwa": "30–60 s",
-   "jak": "Po kolei: Cossack 3 × 4, półszpagat 3 × 30 s na stronę, horse stance 3 × 30 s, szeroki rozkrok 3 × 30 s, Copenhagen 2 × 2 × 15 s. T1–T4 bez ciężaru, Copenhagen z ugiętym kolanem. Od T5 lekki ciężar w horse stance i Copenhagen na prostej nodze, jeśli nic nie kłuje.",
+   "jak": "Po kolei: Cossack 3 × 4, półszpagat 3 × 30 s na stronę, horse stance 3 × 30 s, szeroki rozkrok 3 × 30 s, Copenhagen 2 × 2 × 15 s. T1–T4 bez ciężaru, Copenhagen z ugiętym kolanem. Od T5 lekki ciężar w horse stance i Copenhagen na prostej nodze, jeśli nic nie kłuje. Masz w planie 10 min? Rób pierwsze dwa ćwiczenia, resztę załatwia mobilka rano.",
    "zrodlo": "LATTICE",
    "Brak sił": "X",
    "Mało czasu": "X",
@@ -1537,14 +1530,14 @@
    "grupa": "Waga",
    "stale": "N",
    "przerwa": "3–5 min",
-   "jak": "Wejście, trzymasz, wolno w dół. Łokcie proste. Biodra opadają = ugnij jedną nogę i dokończ serię.",
-   "zrodlo": "HÖRST, powyżej 2 s ⚠",
+   "jak": "Wejście, trzymasz, wolno w dół. Łokcie proste, ciało w poziomie. Liczysz tylko czyste sekundy: biodra opadają = koniec powtórzenia. Nie dociągasz do czasu? Ugnij jedną nogę i dokończ. Bark albo łokieć się odzywa? Odpuszczasz.",
+   "zrodlo": "HÖRST (kształt i przerwy), LOW (60–70% swojego maxa). Rozpiska na sekundy ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
    "Boli palec": "Drążek całą dłonią, tylko bez bólu",
    "Boli łokieć lub bark": "X",
    "Chory": "X",
-   "odniesienie": "12.2026: 2 s"
+   "odniesienie": "28.12.2026: 12 s, na koniec lekko w dół"
   },
   "Szmata płynnie": {
    "grupa": "Szmata",
@@ -3646,14 +3639,14 @@
     "id": "waga",
     "n": "Waga",
     "teraz": "12 s, na koniec lekko w dół",
-    "t8": "ustalimy po testach",
-    "t17": "ustalimy po testach",
+    "t8": "15 s czysto w poziomie",
+    "t17": "utrzymać 15 s, świeżo pod projekt",
     "test": "Test: waga i rozkrok",
     "p": "k"
    },
    {
     "id": "szmata",
-    "n": "Statyczna szmata",
+    "n": "Statyczna szmata (dla siebie)",
     "teraz": "L 4 / P 3 z lekką pomocą ciała",
     "t8": "1 czysta na rękę, bez bujania",
     "t17": "2–3 statyczne na rękę",
