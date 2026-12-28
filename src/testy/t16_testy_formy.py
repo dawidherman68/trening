@@ -12,5 +12,5 @@ try:
     for ch,L in[('6 z 10 pkt',[[A,'2 s, 160 cm'],[B,'21 s']]),('7 z 10 pkt',[[A,'5 s, 160 cm'],[B,'21 s']]),('0 z 10 pkt',[[A,'2 s, 160 cm']]),('7 z 10 pkt',[[C,'35 kg, 77 kg']]),('6 z 10 pkt',[[C,'34 kg, 77 kg']]),('',[[C,'35 kg']]),('4 z 10 pkt',[[D,'149 s']]),('17 z 30 pkt',[[A,'2 s'],[B,'21 s'],[C,'35 kg, 77 kg'],[D,'149 s']]),('',[])]:
       g=pg.evaluate(J,L);print('OK ' if g==ch else 'ŹLE',ch,'|',g)
     pg.evaluate(J,[[A,'2 s, 160 cm'],[B,'21 s'],[C,'35 kg, 77 kg'],[D,'149 s']]);pg.clock.set_fixed_time(datetime.datetime(2027,1,3,12));pg.evaluate("tab='prog';render()");pg.screenshot(path=TMP+'s40.png',full_page=True)
-    pg.evaluate("S.days={};cur='2027-01-02';tab='dzis';render();openPL(2)");print(pg.locator('.flds label').all_inner_texts());pg.fill('#f0','35');pg.fill('#f1','77');print(pg.evaluate("JSON.stringify(sub(cur).vals)"),'błędy',err)
+    pg.evaluate("S.days={};cur='2027-01-02';tab='dzis';render();openPL(2)");print(pg.locator('.flds label').all_inner_texts());pg.fill('#f2_0','35');pg.fill('#f2_1','77');print(pg.evaluate("JSON.stringify(sub(cur).vals)"),'błędy',err)
 finally:srv.kill()

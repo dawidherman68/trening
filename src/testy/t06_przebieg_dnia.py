@@ -15,24 +15,17 @@ try:
     print('reguły',pg.evaluate("[[2,2,0,0],[1,1,0,0],[0,2,0,0],[0,0,0,0],[2,2,1,1],[2,2,0,1],[0,1,0,1]].map(([sen,en,pal,czas])=>ocena({sen,en,pal,czas}))"))
     pg.click('[data-a=ci0]');print('bez check-inu brak CTA:',pg.locator('.cta').count());pg.evaluate('scrollTo(0,0)');sh(21)
     for k,v in(('g',4),('str',0),('je',2),('en',2),('bol',0),('czas',0)):pg.click(f'[data-a=ci][data-k={k}][data-v="{v}"]')
-    pg.click('.cta .main');sh(3);pg.click('.steps button >> nth=0');pg.click('#pl .ft .main');print('po rozgrzewce',pg.inner_text('#pl .ft .main'));pg.click('#pl .ft .main');print('ćw 2:',pg.inner_text('#pl h1'),pg.inner_text('.dose'));sh(4)
-    pg.click('#pl [data-a=bald]');pg.fill('#bn','Mistress <b>x</b>');pg.click('[data-k=w][data-v="8A"]');pg.click('[data-k=st][data-v="krawądki"]');pg.click('[data-a=bp][data-v="1"]');sh(5);pg.click('[data-a=bsave]')
-    def do(n):
-      for _ in range(20):
-        if pg.inner_text('#pl h1')==n:return
-        pg.click('#pl .ft .main')
-      raise Exception('nie doszło do '+n)
-    do('Blok i dotknięcie');print('ćw 3:',pg.inner_text('#pl h1'));pg.click('#pl .ft .main');print('timer',pg.inner_text('#timer').replace('\n',' '));sh(6);pg.click('#ts')
-    do('Wyciskanie żołnierskie')
-    for _ in range(3):pg.click('#pl .ft .main')
-    print('ćw 4:',pg.inner_text('#pl h1'));pg.fill('#f0','22,5') if pg.locator('#f0').count() else None;pg.click('[data-a=cz][data-v=lekko]');print('wynik zapis:',pg.evaluate('JSON.stringify(sub(cur).vals)'))
-    pg.click('#pl .hd [data-a=plalt]');sh(7);pg.click('[data-a=shx]')
-    for _ in range(30):
-      t=pg.inner_text('#pl .ft .main')
-      if 'Zakończ' in t:break
-      pg.click('#pl .ft .main')
-    if pg.is_visible('#timer'):pg.click('#ts')
-    pg.click('#pl .ft .main');pg.click('[data-a=savef]');print('brak:',pg.inner_text('#toast'));pg.click('[data-k=rpe][data-v="8"]');pg.click("[data-a=f][data-k=szlo][data-v=\"4\"]");pg.click("[data-a=f][data-k=bol][data-v=\"1\"]");pg.click("[data-a=fg][data-v=palec]");pg.click('[data-k=energia][data-v="4"]');pg.fill('#note','Statyka siadła');sh(8);pg.click('[data-a=savef]');pg.wait_for_timeout(300);sh(9)
+    pg.click('.cta .main');sh(3);n=pg.evaluate("view(cur).ex.length");print('OK ' if pg.locator('.sx').count()==n else 'ŹLE','cała sesja na jednym ekranie',n)
+    nr=lambda q:pg.evaluate("q=>view(cur).ex.findIndex(e=>e.name===q)",q)
+    pg.locator('.sx summary').nth(1).click();pg.locator('.sx [data-a=bald]').first.click();pg.fill('#bn','Mistress <b>x</b>');pg.click('[data-k=w][data-v="8A"]');pg.click('[data-k=st][data-v="krawądki"]');pg.click('[data-a=bp][data-v="1"]');sh(5);pg.click('[data-a=bsave]')
+    print('OK ' if pg.locator('.sx details[open]').count()==1 else 'ŹLE','opis zostaje otwarty')
+    pg.click(f"#sx{nr('Blok i dotknięcie')} [data-a=prz]");print('timer',pg.inner_text('#timer').replace('\n',' '));sh(6);pg.click('#ts')
+    w=nr('Wyciskanie żołnierskie');print('OK ' if not pg.is_visible(f'#sx{w} .czs') else 'ŹLE','ocena ukryta bez kg');pg.fill(f'#f{w}_0','22,5');pg.click(f'#sx{w} [data-a=cz][data-v=lekko]');v=pg.evaluate('JSON.stringify(sub(cur).vals)');print('OK ' if '22,5 kg' in v else 'ŹLE','wynik zapis:',v)
+    pg.click(f'#sx{w} summary');pg.click(f'#sx{w} [data-a=plalt]');sh(7);pg.click('[data-a=shx]')
+    pg.click('#pl .ft .main');print('OK ' if pg.locator('.zrl .on').count()==pg.evaluate("view(cur).ex.filter(e=>!e.skip).length") else 'ŹLE','na starcie zaznaczone wszystko')
+    m=pg.evaluate("w=>prog(view(cur).ex[w]).n",w);pg.click(f'.zrl [data-n="{w}"]')
+    for _ in range(pg.evaluate("prog(view(cur).ex[0]).n")):pg.click('.zrl [data-n="0"]')
+    pg.click('[data-a=savef]');print('brak:',pg.inner_text('#toast'));pg.click('[data-k=rpe][data-v="8"]');pg.click("[data-a=f][data-k=szlo][data-v=\"4\"]");pg.click("[data-a=f][data-k=bol][data-v=\"1\"]");pg.click("[data-a=fg][data-v=palec]");pg.click('[data-k=energia][data-v="4"]');pg.fill('#note','Statyka siadła');sh(8);pg.click('[data-a=savef]');pg.wait_for_timeout(300);sh(9);c=pg.evaluate('rec(cur).koniec.cw');print('OK ' if c[w]['d']==m-1 and c[0]['d']==0 and all(q['d']==q['t'] for i,q in enumerate(c) if i not in(0,w) and not q['s']) and pg.evaluate("!('zr' in rec(cur).koniec)") else 'ŹLE','zapisane dokładnie to, co w podsumowaniu')
     pg.click('#fin [data-a=copy]');pg.wait_for_timeout(200);print(pg.evaluate('navigator.clipboard.readText()'));pg.click('[data-a=finx]')
     # historia do wykresów
     pg.evaluate("""()=>{for(let k=1;k<=9;k++){const i=add(today(),-k*2);S.days[i]={koniec:{rpe:5+k%4,palec:k%3,energia:3,min:70+k*5,at:Date.now()-k*1e6,notatka:'',sesja:'Limit + siłka A',stan:'Dobry dzień',tydz:'T1',cw:[{n:'Palce z pinem',z:'',s:false,p:'3 × 5',t:3,d:3,v:`L ${30-k} / P ${32-k} kg`,cz:'ok'},{n:'Test: waga i rozkrok',z:'',s:false,p:'max',t:1,d:1,v:'Waga s 3 / Rozkrok cm 165',cz:''}]}}};['7B','7C','7C','7C+','8A','8A','8A+'].forEach((w,j)=>S.baldy.push({id:j+1,d:add(today(),-j),n:'Bald '+j,w,r:j%3?'top':'projekt',p:j+1,g:'Kilter',st:[STYL[j%6]],o:''}));save()}""")
