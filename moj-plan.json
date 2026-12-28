@@ -18,14 +18,14 @@
    "nazwa": "Testy",
    "blok": "Testy",
    "krok": 4,
-   "cel": "Testy i rozbieg. Ściana luźno, na dużych chwytach. Na krawądce tylko lekkie Abrahangi. Testy zawsze przed ścianą."
+   "cel": "Rozbieg, nie zajazd. Ściana luźno, na dużych chwytach. Na krawądce tylko lekkie Abrahangi. Test zawsze przed ścianą."
   },
   {
    "start": "2027-01-04",
    "nazwa": "T1",
    "blok": "SIŁA",
    "krok": 1,
-   "cel": "Lekki start. Wybierz 3 stałe baldy. Palce ok. 50%, ustal kg z zapasem."
+   "cel": "Lekki start. Wybierz 3 stałe baldy. Palce ok. 50%. Na siłce ustal kg z zapasem."
   },
   {
    "start": "2027-01-11",
@@ -154,7 +154,7 @@
   "2026-12-31": "wolne",
   "2027-01-01": "wolne",
   "2027-01-02": "TEST 2: przyblok, podciąganie",
-  "2027-01-03": "TEST 3: żelazo",
+  "2027-01-03": "Luźna ściana",
   "2027-01-04": "wolne",
   "2027-01-05": "Stałe baldy + siłka A",
   "2027-01-06": "wolne",
@@ -1423,7 +1423,7 @@
    "grupa": "Palce",
    "stale": "N",
    "przerwa": "3–4 min",
-   "jak": "Warunek: palec czysty przez T2–T4. Czujesz go? Bierzesz pin z zamienników. Listwa ok. 20 mm przy ścianie, łokieć zablokowany. Przez 5 s ciągniesz samymi palcami na maksa, 5 s luzu, to jedno powtórzenie. Siłę budujesz płynnie, bez szarpnięcia. Przed pierwszą serią 2 lżejsze: na połowę i na 80%. Ciągniesz wyraźnie słabiej? Koniec.",
+   "jak": "Warunek: palec czysty przez T2–T4. Czujesz go? Bierzesz pin z zamienników. Listwa ok. 20 mm przy ścianie, łokieć zablokowany. Przez 5 s ciągniesz samymi palcami na maksa, 5 s luzu, to jedno powtórzenie. Nie szarpiesz mimo nazwy: siła narasta przez 2–3 s, potem trzymasz mocno. Half crimp albo open, bez zapinania kciukiem. Przed pierwszą serią 2 lżejsze: na połowę i na 80%. Ciągniesz wyraźnie słabiej? Koniec.",
    "zrodlo": "MATI, cykl 2 (3 × 5, 4 × 5, 5 × 5). Skrót do 3 tygodni, warunek palca i lżejsze serie ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -1830,7 +1830,7 @@
    "grupa": "Palce",
    "stale": "N",
    "przerwa": "3–5 min",
-   "jak": "Przenośna krawądka 20 mm, pin i talerze. Prosta ręka, aktywny bark, podnosisz nogami kilka cm i trzymasz ok. 3 s. Ręce na zmianę. T1: ok. 50% szacowanego maksa, ma być łatwo. Od T2 cięższe tylko, gdy palec jest czysty w trakcie i następnego dnia, wtedy zostaw 1 powtórzenie zapasu. Czujesz palec? Zostajesz na lekko albo odpuszczasz. Od T5 zmiana bodźca: zrywanie.",
+   "jak": "Przenośna krawądka 20 mm, pin i talerze. Prosta ręka, aktywny bark. Half crimp albo open, bez zapinania kciukiem. Najpierw przez 2–3 s napinasz palce, dopiero potem nogami odrywasz talerze o kilka cm i trzymasz ok. 3 s. Bez wyrywania z ziemi. Ręce na zmianę. T1: ok. 50% szacowanego maksa, ma być łatwo. Od T2 cięższe tylko, gdy palec jest czysty w trakcie i następnego dnia, wtedy zostaw 1 powtórzenie zapasu. Czujesz palec? Zostajesz na lekko albo odpuszczasz. Od T5 zmiana bodźca: zrywanie.",
    "zrodlo": "HÖRST (3 × 5, ok. 3 s), HOOPER (start od 50%), warunek palca ⚠",
    "Brak sił": "X",
    "Mało czasu": "CALE",
@@ -2206,7 +2206,7 @@
    "Boli łokieć lub bark": "X",
    "Chory": "X",
    "przerwa": "50 s",
-   "jak": "Najpierw tendon glides 10 na rękę i dwa bardzo lekkie ciągnięcia. Potem stopy cały czas na ziemi, powoli dokładasz ciężar na palce, 10 s trzymasz, 50 s luzu. Seria 1: half crimp na 20 mm. Seria 2: trzy palce open na dużej krawądce. Ma być lekko, ok. połowy tego, co umiesz. Czujesz palec? Koniec na dziś.",
+   "jak": "Najpierw tendon glides 10 na rękę i dwa bardzo lekkie ciągnięcia. Potem stopy cały czas na ziemi, ciężar narasta przez 2–3 s, bez szarpnięcia. Razem 10 s, potem 50 s luzu. Seria 1: half crimp na 20 mm. Seria 2: trzy palce open na dużej krawądce. Bez zapinania kciukiem. Ma być lekko, ok. połowy tego, co umiesz. Czujesz palec? Koniec na dziś.",
    "zrodlo": "EMIL ABRAHAMSSON (10 s i 50 s luzu, 3 razy na chwyt). Tylko 2 chwyty, 20 mm i ok. 50% zamiast 80% ⚠",
    "ile": [
     [
