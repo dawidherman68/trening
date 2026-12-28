@@ -16,4 +16,4 @@ Wspinaczkowa appka treningowa: check-in, tryb treningu, timer na chwyto, sezon, 
 ## Testy
 Potrzebny Playwright: `pip install playwright` i `playwright install chromium`, do tego pełna historia gita (nie płytki klon). Klikają prawdziwą appkę w przeglądarce: aktualizacja nie gubi wpisów, dawki się zgadzają, ból blokuje palce, token nie wycieka. Wpisy i tokeny w testach są zmyślone. Prawdziwych kopii tu nie wrzucamy. Zrzuty ekranu: `ZRZUTY=/jakis/katalog python3 src/testy/uruchom.py`.
 
-Czcionki Archivo i Courier Prime (OFL), ikony Lucide (ISC). Grafika skały: własny render (`src/glaz.c`, potem `src/post.py`).
+Czcionka systemowa, ikony Lucide (ISC). Pliki `font/`, `src/glaz.c`, `src/post.py` i `img/` poza `start.webp` to stary wygląd, appka ich nie używa (testy biorą `img/moc.webp`).

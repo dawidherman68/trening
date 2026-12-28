@@ -11,8 +11,8 @@ try:
       pg.set_viewport_size({'width':vp,'height':844})
       for k,(t,s) in enumerate(V):
         pg.evaluate("([t,s])=>{tab=t;if(s)seg[t]=s;render()}",[t,s]);n=pg.locator('.tlo img').count()
-        if n!=1 or pg.evaluate('document.documentElement.scrollWidth>innerWidth'):w.append((vp,t,s,n))
+        if n!=(t=='dzis') or pg.evaluate('document.documentElement.scrollWidth>innerWidth'):w.append((vp,t,s,n))
         if vp==390:pg.wait_for_timeout(120);pg.screenshot(path=TMP+f's{50+k}.png')
     print('ŹLE' if w else 'OK ',w)
-    pg.evaluate("foto=null;tab='plan';seg.plan='tydz';render()");print('głaz bez zdjęcia:',pg.locator('.tlo').count(),pg.locator('.hero.sm image').count(),'błędy',err)
+    pg.evaluate("foto=null;tab='plan';seg.plan='tydz';render()");print('bez zdjęcia:',pg.locator('.tlo').count(),pg.locator('.hero image').count(),'błędy',err)
 finally:srv.kill()
