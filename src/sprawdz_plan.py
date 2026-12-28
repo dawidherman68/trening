@@ -88,6 +88,9 @@ for g,l in P.get('bodzce',{}).items():
     naz=[n for _,x in l for n in x]
     for z in P['zamienniki']:
         if z[0]==g and naz.count(z[1])!=1:E(f'zamiennik {z[1]}: ma mieć dokładnie jeden bodziec')
+for x in P.get('szybkie',[]):
+    if x.get('sesja') and x['sesja'] not in S:E(f"szybka {x['n']}: nieznana sesja")
+    if not x.get('sesja') and not x.get('stan'):E(f"szybka {x['n']}: nic nie robi")
 # 4. co się zmieniło
 if len(sys.argv)==2:
     O=json.load(open(sys.argv[1]))

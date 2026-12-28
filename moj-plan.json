@@ -1240,6 +1240,89 @@
     "20#min",
     "20#min"
    ]
+  ],
+  "Szybka: łatwe baldy": [
+   [
+    "Rozgrzewka bez ściany",
+    "15#min",
+    "15#min",
+    "15#min",
+    "15#min"
+   ],
+   [
+    "Luźne baldy",
+    "30#min",
+    "30#min",
+    "30#min",
+    "30#min"
+   ],
+   [
+    "Biodra krótko",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
+  ],
+  "Szybka: krótki Kudziu": [
+   [
+    "Rozgrzewka bez ściany",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ],
+   [
+    "Martwy ciąg",
+    "3#× 4",
+    "3#× 4",
+    "3#× 4",
+    "3#× 4"
+   ],
+   [
+    "Wiosłowanie hantlem",
+    "3#× 8 na rękę",
+    "3#× 8 na rękę",
+    "3#× 8 na rękę",
+    "3#× 8 na rękę"
+   ],
+   [
+    "Hip thrust jednonóż",
+    "2#× 8 na nogę",
+    "2#× 8 na nogę",
+    "2#× 8 na nogę",
+    "2#× 8 na nogę"
+   ],
+   [
+    "Rotacja zewnętrzna",
+    "2#× 12 na rękę",
+    "2#× 12 na rękę",
+    "2#× 12 na rękę",
+    "2#× 12 na rękę"
+   ]
+  ],
+  "Szybka: w domu": [
+   [
+    "Rower albo spacer",
+    "5#min",
+    "5#min",
+    "5#min",
+    "5#min"
+   ],
+   [
+    "Podciąganie co minutę",
+    "10#× 3–5",
+    "10#× 3–5",
+    "10#× 3–5",
+    "10#× 3–5"
+   ],
+   [
+    "Biodra krótko",
+    "10#min",
+    "10#min",
+    "10#min",
+    "10#min"
+   ]
   ]
  },
  "cwiczenia": {
@@ -2226,6 +2309,46 @@
      "50 s"
     ]
    ]
+  },
+  "Wiosłowanie hantlem": {
+   "grupa": "Wiosło",
+   "stale": "N",
+   "przerwa": "2 min",
+   "odniesienie": "",
+   "Brak sił": "X",
+   "Mało czasu": "CALE",
+   "Boli palec": "CALE",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "jak": "Kolano i ręka na ławce, plecy proste. Najpierw łopatka do kręgosłupa, potem łokieć do biodra. Pełne rozciągnięcie na dole. Paski na nadgarstki, żeby palce miały wolne.",
+   "zrodlo": "ŁUKASZ KUDŁA, trening A (tam 4 × 8). 3 serie to skrót ⚠"
+  },
+  "Rotacja zewnętrzna": {
+   "grupa": "BHP",
+   "stale": "T",
+   "przerwa": "1 min",
+   "odniesienie": "",
+   "Brak sił": "CALE",
+   "Mało czasu": "CALE",
+   "Boli palec": "CALE",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "jak": "Linka albo guma na wysokości łokcia. Łopatki spięte, łokieć przy boku, obracasz przedramię na zewnątrz. Lekko, masz czuć tył barku.",
+   "zrodlo": "ŁUKASZ KUDŁA (tam 3 × 12, lekko), HÖRST. 2 serie to skrót ⚠"
+  },
+  "Podciąganie co minutę": {
+   "grupa": "Podciąganie",
+   "stale": "N",
+   "przerwa": "reszta minuty",
+   "min": 1,
+   "odniesienie": "",
+   "Brak sił": "X",
+   "Mało czasu": "CALE",
+   "Boli palec": "X",
+   "Boli łokieć lub bark": "X",
+   "Chory": "X",
+   "jak": "Włączasz stoper. Na początku każdej minuty 3–5 czystych podciągnięć na drążku całą dłonią, resztę minuty odpoczywasz. 10 minut. Ma być lekko do końca, bez walki.",
+   "zrodlo": "BEASTMAKING, quick sessions. 3–5 powtórzeń ⚠"
   }
  },
  "zamienniki": [
@@ -3968,6 +4091,18 @@
   "Lekko: palce i mobility": {
    "g": "Dom, chwytotablica",
    "j": "Lekkie palce ze stopami na ziemi, potem biodra. Zero mocnego ciągnięcia."
+  },
+  "Szybka: łatwe baldy": {
+   "g": "Dowolna ściana",
+   "j": "8–10 łatwych baldów, zero limitu. Wychodzisz z niedosytem."
+  },
+  "Szybka: krótki Kudziu": {
+   "g": "Siłka",
+   "j": "Cztery ćwiczenia, palce mają wolne. Paski do martwego i wiosła."
+  },
+  "Szybka: w domu": {
+   "g": "Dom, drążek",
+   "j": "25 minut i po sprawie."
   }
  },
  "rano": {
@@ -4107,5 +4242,71 @@
     ]
    ]
   ]
- }
+ },
+ "szybkie": [
+  {
+   "id": "glowne",
+   "n": "Tylko główne ćwiczenie",
+   "min": 35,
+   "kiedy": [
+    "czas",
+    "ok"
+   ],
+   "o": "Rozgrzewka i najważniejsze z dzisiejszej sesji.",
+   "stan": "Mało czasu"
+  },
+  {
+   "id": "baldy",
+   "n": "Łatwe baldy",
+   "min": 55,
+   "kiedy": [
+    "glowa"
+   ],
+   "o": "8–10 łatwych, zero limitu. Na czyszczenie głowy.",
+   "sesja": "Szybka: łatwe baldy"
+  },
+  {
+   "id": "kudziu",
+   "n": "Krótki Kudziu",
+   "min": 50,
+   "kiedy": [
+    "palce"
+   ],
+   "o": "Martwy, wiosło, hip thrust, rotacja. Palce i skóra odpoczywają.",
+   "sesja": "Szybka: krótki Kudziu",
+   "bol": [
+    "palec",
+    "nadgarstek"
+   ]
+  },
+  {
+   "id": "dom",
+   "n": "W domu",
+   "min": 25,
+   "kiedy": [
+    "czas"
+   ],
+   "o": "Podciąganie co minutę przez 10 min i biodra.",
+   "sesja": "Szybka: w domu"
+  },
+  {
+   "id": "mob",
+   "n": "Mobility",
+   "min": 40,
+   "kiedy": [
+    "glowa",
+    "padaka",
+    "bol"
+   ],
+   "o": "Spacer i biodra. Nic nie ciągniesz.",
+   "sesja": "Mobility",
+   "bol": [
+    "palec",
+    "nadgarstek",
+    "lokiec",
+    "bark",
+    "kark"
+   ]
+  }
+ ]
 }
