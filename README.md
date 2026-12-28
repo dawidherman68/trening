@@ -10,6 +10,10 @@ Wspinaczkowa appka treningowa: check-in, tryb treningu, timer na chwyto, sezon, 
 ## Zmiana appki
 1. Popraw `src/app.js`, `src/app.css` albo `src/core.js`.
 2. `python3 src/build.py` składa `index.html`.
-3. Podbij numer cache w `sw.js`, inaczej telefon nie zobaczy zmian.
+3. `python3 src/testy/uruchom.py` puszcza wszystkie testy (ok. 2 min). Nie przechodzą = nie wrzucamy.
+4. Podbij numer cache w `sw.js`, inaczej telefon nie zobaczy zmian.
+
+## Testy
+Potrzebny Playwright: `pip install playwright` i `playwright install chromium`, do tego pełna historia gita (nie płytki klon). Klikają prawdziwą appkę w przeglądarce: aktualizacja nie gubi wpisów, dawki się zgadzają, ból blokuje palce, token nie wycieka. Wpisy i tokeny w testach są zmyślone. Prawdziwych kopii tu nie wrzucamy. Zrzuty ekranu: `ZRZUTY=/jakis/katalog python3 src/testy/uruchom.py`.
 
 Czcionki Archivo i Courier Prime (OFL), ikony Lucide (ISC). Grafika skały: własny render (`src/glaz.c`, potem `src/post.py`).
