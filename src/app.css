@@ -145,3 +145,4 @@ main{position:relative}.tlo{position:absolute;z-index:-1;top:0;left:0;right:0;he
 .item h3,.item p,.hero h1,dl.k dd{overflow-wrap:anywhere}
 
 .kroki{margin:0 0 16px;padding-left:22px}.kroki li{margin:8px 0;padding-left:4px}
+#pl .hd .tt{flex:1;min-width:0;padding:0 10px;text-align:center;font-size:15px;line-height:1.25;color:var(--dim,#b4b2aa)}

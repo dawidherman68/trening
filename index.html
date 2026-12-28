@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-OIVaQniajvhje0F5fe72zhUKx8WROto1dTtTVZIy6Eg='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.github.com/repos/dawidherman68/trening-dane https://api.github.com/repos/dawidherman68/trening-dane/; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-masUdw1HIwo3xPLZaxF7N8BPDWu9EORRUEiUCTfT8H8='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.github.com/repos/dawidherman68/trening-dane https://api.github.com/repos/dawidherman68/trening-dane/; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#121211">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -160,6 +160,7 @@ main{position:relative}.tlo{position:absolute;z-index:-1;top:0;left:0;right:0;he
 .item h3,.item p,.hero h1,dl.k dd{overflow-wrap:anywhere}
 
 .kroki{margin:0 0 16px;padding-left:22px}.kroki li{margin:8px 0;padding-left:4px}
+#pl .hd .tt{flex:1;min-width:0;padding:0 10px;text-align:center;font-size:15px;line-height:1.25;color:var(--dim,#b4b2aa)}
 </style>
 </head>
 <body data-m="sila">
@@ -356,7 +357,7 @@ function slownie(e){const m=e.dose.match(/^(\d+) × (\d+)/);if(e.skip||e.sub||!m
 const tabIle=e=>{const t=(S.plan.cwiczenia[e.name]||{}).ile;return e.skip||e.sub||!Array.isArray(t)?'':`<h2>Ile dokładnie</h2><dl class="cgj ile">${t.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>`};
 function kroki(t){const a=t.split(/(?:^|\s)\d\. /).map(x=>x.trim()).filter(Boolean);return a.length>2?a:null}
 function vPL(keep){const v=view(cur),ex=v.ex,e=ex[PL];if(!e)return closePL();const x=sub(cur),{n,d}=prog(e),z=!e.skip&&d>=n,t=exTimer(e),y=keep&&$('#pl .bd')?$('#pl .bd').scrollTop:0,nx=dalej(ex,PL),kr=kroki(e.how),p=pola(e),f=((x.f||{})[e.nr])||((x.vals||{})[e.nr]?liczby(x.vals[e.nr]):[]),l=lastVal(e.name,cur)||e.ref,tp=tip(e),st=rec(cur).start,done=rec(cur).koniec;
-  let h=`<div class="hd"><div class="r"><button data-a="plx" aria-label="Zamknij trening">${ic('chevron-down')}</button><span class="num" id="el">${st&&!done?Math.floor((Date.now()-st)/6e4)+' min':esc(v.ses)}</span><button data-a="plalt" aria-label="Co zamiast?" ${e.opts.length?'':'disabled'}>${ic('shuffle')}</button></div><div class="segs">${ex.map((q,i)=>`<button data-a="pl" data-n="${i}" aria-label="${esc(q.name)}" class="${i===PL?'n':q.skip?'o':isDone(q)?'z':''}"><i></i></button>`).join('')}</div></div><div class="bd"><h1>${esc(e.sub||e.name)}</h1>${e.sub?`<p class="dim">Zamiast: ${esc(e.name)}</p>`:''}<div class="dose ${e.dose.length>12?'long':''}">${e.skip?'Dziś odpuść':esc(e.dose)}</div>${slownie(e)?`<p style="margin:4px 0 6px"><b>${slownie(e)}</b></p>`:''}${e.rest?`<p class="dim">Przerwa ${esc(e.rest)}</p>`:''}`;
+  let h=`<div class="hd"><div class="r"><button data-a="plx" aria-label="Zamknij trening">${ic('chevron-down')}</button><span class="tt">${esc(v.ses)}</span><button data-a="plalt" aria-label="Co zamiast?" ${e.opts.length?'':'disabled'}>${ic('shuffle')}</button></div><div class="segs">${ex.map((q,i)=>`<button data-a="pl" data-n="${i}" aria-label="${esc(q.name)}" class="${i===PL?'n':q.skip?'o':isDone(q)?'z':''}"><i></i></button>`).join('')}</div></div><div class="bd"><h1>${esc(e.sub||e.name)}</h1>${e.sub?`<p class="dim">Zamiast: ${esc(e.name)}</p>`:''}<div class="dose ${e.dose.length>12?'long':''}">${e.skip?'Dziś odpuść':esc(e.dose)}</div>${slownie(e)?`<p style="margin:4px 0 6px"><b>${slownie(e)}</b></p>`:''}${e.rest?`<p class="dim">Przerwa ${esc(e.rest)}</p>`:''}`;
   if(!e.skip){h+='<div class="sets">';for(let k=1;k<=n;k++)h+=`<button class="set ${k<=d?'on':''}" data-a="set" data-n="${e.nr}" data-v="${k}" aria-pressed="${k<=d}" aria-label="Seria ${k}">${k<=d?ic('check'):k}</button>`;h+=`<button class="set plus" data-a="plus" data-n="${e.nr}" aria-label="Dodaj serię">${ic('plus')}</button></div>`;
     if(tp)h+=`<div class="tip">${ic(tp[0])}<span>${tp[1]}</span></div>`;
     if(p)h+=`<div class="flds">${[0,1].filter(i=>p[i]).map(i=>`<div><label for="f${i}">${p[1]?(p[i]==='L'?'Lewa':p[i]==='P'?'Prawa':p[i]):p[i]}${p[2]?', '+p[2]:''}</label><input id="f${i}" data-c="fld" data-i="${i}" inputmode="text" maxlength="12" autocomplete="off" value="${esc(f[i])}"></div>`).join('')}</div>${l?`<p class="dim" style="margin-top:6px">Ostatnio: ${esc(l)}</p>`:''}`;
@@ -571,7 +572,7 @@ const C54=2*Math.PI*23,C90=2*Math.PI*46;
 function tick(){const now=Date.now();
   if(T){const left=Math.ceil((T.end-now)/1000),end=left<=0;if(end&&!T.done){T.done=true;beep(1100,.5);setTimeout(()=>beep(1100,.5),600)}$('#timer').className=end?'end':'';$('#tl').textContent=end?'Przerwa minęła':'Przerwa: '+T.l;$('#tt').textContent=end?'Jedziesz':mmss(left);$('#tr').setAttribute('stroke-dashoffset',C54*(1-Math.max(0,Math.min(1,(T.end-now)/1000/T.s))))}
   if(R&&!R.pause){const i0=R.i;while(R&&now>=R.end)if(!nextPh(now,true))return;if(R.i!==i0)beep(R.f[R.i].k==='work'?1200:600,.35);drawRun(now)}
-  const el=$('#el');if(el&&PL!==null&&rec(cur).start&&!rec(cur).koniec)el.textContent=Math.floor((now-rec(cur).start)/6e4)+' min'}
+}
 function drawRun(now){const p=R.f[R.i],left=Math.max(0,Math.ceil((R.end-now)/1000)),nx=R.f[R.i+1],c=R.c;if(left<=3&&left>0&&left<R.last&&p.s>3&&R.last<99)beep(880,.09);R.last=left;
   $('#run').style.setProperty('--rc',{prep:'#ffc65a',work:'#7fd08a',rest:'#5aa4ff',long:'#cfcdc4'}[p.k]);$('#rs').textContent=p.ser?`Seria ${p.ser} z ${c.s}`:c.n;$('#ra').textContent=p.rep&&c.p>1?`${p.rep} z ${c.p}`:'';$('#rl').textContent=p.l;$('#rt').textContent=left>=60?mmss(left):left;$('#rt').className=left>=60?'min':'';$('#rn').textContent=nx?`Potem: ${nx.l.toLowerCase()}, ${fmt(nx.s)}`:'To już ostatnie';$('#rb').setAttribute('stroke-dashoffset',C90*(1-(R.end-now)/1000/p.s))}
 setInterval(()=>{tick();if(shown!==today()){const busy=PL!==null||R||shOn||cfg;if(cur===shown&&!busy)cur=today();shown=today();if(!busy)render(true)}},200);

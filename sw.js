@@ -1,4 +1,4 @@
-const C='trening-v24',F=['./','index.html','manifest.webmanifest','icon.png','font/archivo.woff2','font/archivo-ext.woff2','font/courier.woff2','font/courier-ext.woff2','img/start.webp','img/sila.webp','img/moc.webp','img/symulacje.webp','img/taper.webp','img/forma.webp'];
+const C='trening-v25',F=['./','index.html','manifest.webmanifest','icon.png','font/archivo.woff2','font/archivo-ext.woff2','font/courier.woff2','font/courier-ext.woff2','img/start.webp','img/sila.webp','img/moc.webp','img/symulacje.webp','img/taper.webp','img/forma.webp'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('trening-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // najpierw pamięć (działa bez zasięgu), w tle pobiera nowszą wersję strony
