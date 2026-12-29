@@ -1380,7 +1380,7 @@
    "grupa": "Rozkrok",
    "stale": "N",
    "przerwa": "30–60 s",
-   "jak": "Po kolei: Cossack 3 × 4, półszpagat 3 × 30 s na stronę, horse stance 3 × 30 s, szeroki rozkrok 3 × 30 s, Copenhagen 2 × 2 × 15 s. T1–T4 bez ciężaru, Copenhagen z ugiętym kolanem. Od T5 lekki ciężar w horse stance i Copenhagen na prostej nodze, jeśli nic nie kłuje. Masz w planie 10 min? Rób pierwsze dwa ćwiczenia, resztę załatwia mobilka rano.",
+   "jak": "Po kolei: Cossack 3 × 4, półszpagat 3 × 30 s na stronę, horse stance 3 × 30 s, szeroki rozkrok 3 × 30 s, Copenhagen 2 × 2 × 15 s. T1–T4 bez ciężaru, Copenhagen z ugiętym kolanem. Od T5 lekki ciężar w horse stance i Copenhagen na prostej nodze, jeśli nic nie kłuje. Masz w planie 10 min? Rób pierwsze dwa ćwiczenia, resztę załatwia mobilka wieczorem.",
    "zrodlo": "LATTICE",
    "Brak sił": "X",
    "Mało czasu": "X",
@@ -4099,33 +4099,95 @@
   }
  },
  "rano": {
-  "n": "Mobilka rano",
-  "min": 8,
+  "n": "Rano: rozruch",
+  "min": 5,
   "cel": 5,
-  "opis": "8 minut, 5 razy w tygodniu, przez 8 tygodni to samo. Rano jesteś sztywny, więc bez szarpania. Ciągnie tak, boli nie. Zrobiona rano? Wieczorem możesz odpuścić Biodra krótko.",
-  "zr": "CLIMBING DOCTOR, HÖRST, LATTICE, HOOPER. Zestaw i 5 razy w tygodniu ⚠",
+  "opis": "5 minut na start dnia, bez szarpania. Wypadło? Trudno, ważniejszy jest wieczór.",
+  "zr": "HÖRST, HOOPER. Zestaw i 5 razy w tygodniu ⚠",
   "lista": [
    [
-    "Rozruch",
-    "10 przysiadów, 10 krążeń bioder na stronę"
+    "Przysiady",
+    "10 razy, spokojnie"
    ],
    [
-    "Żaba",
-    "3 × 30 s, biodra do tyłu, plecy proste"
-   ],
-   [
-    "Motylek",
-    "10 s, chwila luzu, 30 s"
-   ],
-   [
-    "Wysoka noga",
-    "2 × 30 s na stronę, stopa wysoko, biodro do ściany"
+    "Krążenia",
+    "biodra 10 na stronę, ramiona 10 w każdą stronę"
    ],
    [
     "Palce",
-    "10 razy na rękę: pięść, haczyk, litera L, wyprost"
+    "10 razy na rękę: czubki do góry dłoni, do środka, do nadgarstka. Po każdym pełny wyprost",
+    "https://www.hoopersbeta.com/library/proper-warm-up-for-climbers"
    ]
   ]
+ },
+ "wieczor": {
+  "a": {
+   "n": "Wieczór A: ta dziwna",
+   "min": 8,
+   "cel": 1,
+   "dni": [
+    0
+   ],
+   "opis": "W niedzielę robisz to zamiast Biodra krótko. Bez ciężaru, mogą być zakwasy. Po 2 tygodniach może wejść drugi raz w tygodniu. Na 2 dni przed próbami w skale odpuść. Ciągnie tak, kłuje w kolanie albo pachwinie = koniec.",
+   "zr": "LATTICE (Bare Minimum), CLIMBING DOCTOR. Składanka ⚠",
+   "lista": [
+    [
+     "Żaba",
+     "3 × 30 s. Kolana szeroko, biodra do tyłu, plecy proste",
+     "https://www.youtube.com/watch?v=U7QbL4_7xw4&t=937s",
+     "zaba"
+    ],
+    [
+     "Horse stance",
+     "2 × 6. Szeroki rozkrok, 2 s w dół, 2 s stop, 2 s w górę. Na dole pchasz kolana na zewnątrz",
+     "https://www.youtube.com/watch?v=mKUle2yBYq0&t=152s",
+     "horse"
+    ],
+    [
+     "Długi wykrok",
+     "2 × 6 na stronę. Tylne kolano dotyka ziemi, potem prostujesz tylną nogę. Biodra zostają nisko",
+     "https://www.youtube.com/watch?v=mKUle2yBYq0&t=482s",
+     "wykrok"
+    ]
+   ]
+  },
+  "b": {
+   "n": "Wieczór B: Aidan",
+   "min": 10,
+   "cel": 3,
+   "dni": [
+    1,
+    3,
+    5
+   ],
+   "opis": "3 rundy, po 30 s na ćwiczenie, bez przerw. Ma być lekko. Masz dziś biodra w planie? Tej nie robisz.",
+   "zr": "LATTICE (Aidan Roberts). 3 razy w tygodniu ⚠",
+   "lista": [
+    [
+     "Pancake",
+     "30 s. Siad w szerokim rozkroku, skłon z bioder, plecy proste",
+     "https://www.youtube.com/watch?v=kE9r9kteF4M&t=227s",
+     "pancake"
+    ],
+    [
+     "Skręt na bok pleców",
+     "30 s na stronę. Skręcasz tułów, ma ciągnąć bok pleców. Ułożenie podejrzyj w filmie",
+     "https://www.youtube.com/watch?v=kE9r9kteF4M&t=236s"
+    ],
+    [
+     "Żaba",
+     "30 s. Kolana szeroko, biodra do tyłu, plecy proste",
+     "https://www.youtube.com/watch?v=kE9r9kteF4M&t=244s",
+     "zaba"
+    ],
+    [
+     "Gołąb na plecach",
+     "30 s na stronę. Leżysz, kostka na drugim kolanie, przyciągasz udo do siebie",
+     "https://www.youtube.com/watch?v=kE9r9kteF4M&t=252s",
+     "golab"
+    ]
+   ]
+  }
  },
  "rdzen": {
   "Limit + siłka A": [

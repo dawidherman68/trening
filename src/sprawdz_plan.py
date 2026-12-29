@@ -35,6 +35,9 @@ for n,c in C.items():
     if c['grupa'] in('Statyka','Limit','Haczenia','Interwały','Symulacja','Blok') and not c.get('ile'):E(f'{n}: ściana bez liczby ruchów, prób i przerw')
 R=P.get('rano')
 if not R or not R.get('zr') or not R.get('lista'):E('Mobilka rano bez listy albo źródła')
+for k in 'ab':
+    R=P.get('wieczor',{}).get(k)
+    if not R or not R.get('zr') or not R.get('lista') or not R.get('dni'):E(f'Mobilka wieczór {k}: brak listy, dni albo źródła')
 for n,x in P.get('rdzen',{}).items():
     for q in x:
         if n not in S or q not in [r[0] for r in S[n]]:E(f'{n}: najważniejsze ćwiczenie {q} nie jest w sesji')

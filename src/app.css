@@ -194,3 +194,6 @@ nav{background:rgba(36,36,38,.94)}.tlo:after{background:linear-gradient(rgba(0,0
 .scale button{border-radius:10px}.scale .on.pickd{background:var(--acc);color:var(--on)}
 .idz .w{white-space:nowrap;font-size:14px}.idz{grid-template-columns:minmax(0,1fr) 60px 104px}
 dialog .tile{background:var(--s2)}
+/* mobilka: rysunek, opis i link do filmu */
+.rano+.rano{margin-top:8px}.rano li{display:flex;gap:14px;align-items:flex-start;padding:12px 0}.rano li>div{flex:1;min-width:0}.rano li>div>span{display:block}.rano li .btn{margin-top:8px;min-height:44px;padding:8px 14px;font-size:15px}
+.fig{width:92px;flex:none;margin-top:4px;fill:none;stroke:var(--txt);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.fig .z{stroke:var(--dim);stroke-width:1.5}.fig .k{stroke:var(--dim);stroke-width:2.5;stroke-dasharray:4 5}
