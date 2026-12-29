@@ -78,6 +78,7 @@ const vStart=()=>`<div style="padding-top:calc(40px + var(--st))"><h1>Pobieram p
 function strip(){const m=monday(cur);let h='<div class="strip">';for(let k=0;k<7;k++){const i=add(m,k),s=session(i),z=rec(i).koniec;h+=`<button data-a="day" data-v="${i}" class="${i===cur?'sel':''} ${i===today()?'tod':''}" ${i===cur?'aria-current="date"':''} aria-label="${dayName(i)} ${dm(i)}, ${esc(s)}${z?', zrobione':''}">${dayName(i)}<b>${+i.slice(8)}</b><i class="${z?'z':s===WOLNE?'':lekki(i)?'t l':'t'}"></i></button>`}return h+'</div>'}
 function vDay(){const v=view(cur),r=rec(cur),w=v.w,i=wIdx(w),rest=v.ses===WOLNE,todo=v.ex.filter(e=>!e.skip),dn=todo.filter(isDone).length,left=v.ex.reduce((a,e)=>{const p=prog(e);return a+mins(e,p.n-p.d)},0);
   let h=`<header class="hero">${foto?plama(w):sciana(i,mood(w),300,.84,'d')}<div class="topb"><span>${w?esc(blokN(w).startsWith(w.nazwa)?blokN(w):w.nazwa+', '+blokN(w).replace(/: deload.*/i,'')):'Poza planem'}</span>${lekki(cur)?`<span class="dl">${ic('leaf')}${lekki(cur)}</span>`:''}<button class="cam" data-a="foto" aria-label="Twoje zdjęcie">${ic('camera')}</button></div><div class="in"><h1>${rest?'Wolne':esc(v.ses)}</h1><div class="facts">${isT()?'<span>Dziś</span>':`<span>${dayName(cur)} ${dm(cur)}</span>`}${rest?'<span>Odpoczynek też robi formę</span>':`<span>${ic('clock')}${r.koniec?(r.koniec.min?r.koniec.min+' min':'zrobione'):'ok. '+round5(left||planMin(cur))+' min'}</span><span>${ic('layers')}${r.koniec?dn+' z '+todo.length:ile(todo.length,'ćwiczenie','ćwiczenia','ćwiczeń')}</span>`}</div></div></header>${strip()}`;
+  if(isT())h+=vMob('rano')+vMob('wa')+vMob('wb');
   if(!isT())h+=`<button class="ghost" data-a="today">${ic('undo-2')}Wróć do dziś</button>`;
   if(wypadl(cur))h+=brakQ(cur,'Czemu wypadło?');else if(isT()&&pytaj())h+=brakQ(pytaj(),'Czemu wypadło?');
   if(isT())h+=vPo();
@@ -156,7 +157,6 @@ const FIG={zaba:['z góry','<circle cx="60" cy="9" r="6"/><path d="M60 15V38M60 
 const fig=k=>Object.hasOwn(FIG,k||'')?`<svg class="fig" viewBox="0 0 120 70" role="img" aria-label="Rysunek, widok ${FIG[k][0]}">${FIG[k][1]}</svg>`:'';
 function vMob(k){const R=MOB[k](S.plan);if(!R||!Array.isArray(R.lista))return'';const t=today(),z=rec(t)[k],n=mob7(monday(t),k),dz=Array.isArray(R.dni)&&R.dni.includes(D(t).getDay()),bio=k==='wb'&&(S.plan.sesje[session(t)]||[]).some(x=>x[0].startsWith('Biodra'));
   return`<details class="rano ${k}" data-k="${k}" ${mobOn===k?'open':''}><summary>${ic(z?'check':MIK[k])}<span>${esc(R.n)}<br><small>${z?'zrobione, ':bio?'dziś biodra są w planie, ':(dz?'dziś, ':'')+esc(R.min)+' min, '}${n} z ${esc(R.cel)} w tym tygodniu</small></span>${ic('chevron-down')}</summary><ul>${R.lista.map(([a,b,l,f])=>`<li>${fig(f)}<div><b>${esc(a)}</b><span>${esc(b)}</span>${okLink(l)?`<a class="btn" href="${esc(l)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(a)}: zobacz, jak to zrobić">${ic('play')}Zobacz</a>`:''}</div></li>`).join('')}</ul><p class="dim" style="margin-top:10px">${esc(R.opis)}</p><p class="dim" style="margin-top:6px">Źródło: ${esc(R.zr)}</p><button class="wide" data-a="mob" data-v="${k}">${z?'Cofnij':'Zrobione'}</button></details>`}
-const vMobilki=()=>['rano','wa','wb'].map(vMob).join('')||'<p class="empty">W tym planie nie ma mobilki.</p>';
 let mobOn='';
 /* ---- czemu trening wypadł ---- */
 const BRAK={czas:'Brak czasu',sily:'Zmęczenie',palec:'Palec',chory:'Choroba',skaly:'Byłem w skale',inne:'Inne'};
@@ -167,7 +167,7 @@ const brakQ=(i,t)=>`<section class="ci"><h3>${t}</h3><p class="dim">${dayName(i)
 /* na Dziś pytamy tylko o ostatni wypadnięty trening i tylko przez 3 dni */
 const pytaj=()=>[1,2,3].map(k=>add(today(),-k)).find(i=>wypadl(i)&&!brak(i))||'';
 /* ---- plan: tydzień i sezon ---- */
-function vPlan(){return tabsy('plan',[['tydz','Tydzień'],['kal','Kalendarz'],['sezon','Sezon'],['mob','Mobilka']])+(seg.plan==='mob'?vMobilki():seg.plan==='tydz'?vWeek():seg.plan==='kal'?vKal():vSezon())}
+function vPlan(){return tabsy('plan',[['tydz','Tydzień'],['kal','Kalendarz'],['sezon','Sezon']])+(seg.plan==='tydz'?vWeek():seg.plan==='kal'?vKal():vSezon())}
 /* ---- kalendarz: co, gdzie, jak ---- */
 const MIES=['Styczeń','Luty','Marzec','Kwiecień','Maj','Czerwiec','Lipiec','Sierpień','Wrzesień','Październik','Listopad','Grudzień'];
 const LEG=[['gauge','Test'],['flame','Limit'],['hand-grab','Statyka'],['dumbbell','Siłka i palce'],['repeat','Interwały'],['mountain','Skała'],['leaf','Lekko']];
